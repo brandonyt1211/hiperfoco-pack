@@ -132,3 +132,5 @@ https://modrinth.com/mod/yungs-better-strongholds/version/yV6hn0bB  # YUNG's Bet
 https://modrinth.com/mod/yungs-better-witch-huts/version/lYpHN3iF  # YUNG's Better Witch Huts 1.20-Fabric-3.0.3
 https://modrinth.com/mod/zombie-awareness/version/nkFcvMt7  # Zombie Awareness 1.20.1-1.13.1
 https://modrinth.com/resourcepack/fresh-animations/version/HC1XRKGD -> resourcepacks/FreshAnimations_v1.11.2_1.20.zip  # Fresh Animations 1.11.2
+https://modrinth.com/mod/bountiful # Bountiful
+https://modrinth.com/mod/kambrik # Kambrik
