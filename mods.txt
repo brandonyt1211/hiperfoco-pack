@@ -142,6 +142,7 @@ https://modrinth.com/mod/paradise-lost/version/DGp36Qov  # Paradise Lost 2.2.6-b
 https://modrinth.com/mod/levelz/version/gYSnmSW4  # LevelZ 1.4.13+1.20.1
 https://modrinth.com/mod/betterend/version/CUsOiyHa  # BetterEnd 4.0.14
 https://modrinth.com/mod/betternether/version/Bsjj579o  # BetterNether 9.0.13
+https://modrinth.com/mod/artifacts/version/9.5.17
 
 # --- Dependencias agregadas solas (las necesita otro mod) ---
 https://modrinth.com/mod/huge-structure-blocks/version/8o1KUG7Q  # Huge Structure Blocks 1.20.1-1.1.10
