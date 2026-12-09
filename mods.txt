@@ -142,7 +142,7 @@ https://modrinth.com/mod/paradise-lost/version/DGp36Qov  # Paradise Lost 2.2.6-b
 https://modrinth.com/mod/levelz/version/gYSnmSW4  # LevelZ 1.4.13+1.20.1
 https://modrinth.com/mod/betterend/version/CUsOiyHa  # BetterEnd 4.0.14
 https://modrinth.com/mod/betternether/version/Bsjj579o  # BetterNether 9.0.13
-https://modrinth.com/mod/artifacts/version/9.5.17
+https://modrinth.com/mod/artifacts/version/txBP6ArM  # Artifacts 9.5.17
 
 # --- Dependencias agregadas solas (las necesita otro mod) ---
 https://modrinth.com/mod/huge-structure-blocks/version/8o1KUG7Q  # Huge Structure Blocks 1.20.1-1.1.10
@@ -150,4 +150,4 @@ https://modrinth.com/mod/ranged-weapon-api/version/7VQ4OHzQ  # Ranged Weapon API
 https://modrinth.com/mod/accessories/version/BmhkZr5J  # Accessories 1.0.0-beta.47+1.20.1
 https://modrinth.com/mod/attributefix/version/9PvB3nqH  # AttributeFix 21.0.5
 https://modrinth.com/mod/bclib/version/t2JmkvrM  # BCLib 3.0.18
-https://modrinth.com/mod/libz/version/BEPAjfEE  # LibZ 1.0.3+1.20.1 (la necesita LevelZ)
+https://modrinth.com/mod/libz/version/BEPAjfEE  # LibZ 1.0.3+1.20.1
