@@ -28,7 +28,7 @@ UA = 'brandonyt1211/hiperfoco-pack (tools/armar_pack.py)'
 CARPETA_DE_TIPO = {'mod': 'mods', 'resourcepack': 'resourcepacks', 'shader': 'shaderpacks'}
 CARPETAS_PERMITIDAS = ('mods/', 'resourcepacks/', 'shaderpacks/')
 ID_RE = re.compile(r'^[A-Za-z0-9]{8}$')
-IGNORAR = {'.gitkeep', 'desktop.ini', 'Thumbs.db', '.DS_Store', 'resourceful-config-web.json'}  # el último guarda un token: nunca va al repo público
+IGNORAR = {'.gitkeep', 'LEEME.txt', 'desktop.ini', 'Thumbs.db', '.DS_Store', 'resourceful-config-web.json'}  # el último guarda un token: nunca va al repo público
 MARCA_DEPS = '# --- Dependencias agregadas solas (las necesita otro mod) ---'
 
 API = 'https://api.modrinth.com/v2'
