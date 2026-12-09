@@ -21,5 +21,11 @@
     "config/voicechat/voicechat-client.properties",
     "options.txt",
     "servers.dat"
+  ],
+  "dependenciasOmitidas": [
+    "farmers-delight-fabric",
+    "cardinal-components-api",
+    "playeranimator",
+    "forge-config-api-port"
   ]
 }

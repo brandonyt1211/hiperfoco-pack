@@ -267,6 +267,10 @@ def agregar_dependencias(lineas, mc, lock):
     """Si un mod necesita otro que no esta en la lista, lo agrega solo."""
     agregadas = []
     de_extra = ids_extra()
+    try:
+        omitir = set(json.load(open(os.path.join(RAIZ, 'pack.json'), encoding='utf-8')).get('dependenciasOmitidas', []))
+    except Exception:
+        omitir = set()
     for _ in range(6):  # dependencias de dependencias
         presentes = set()
         ids_de_mods = set(de_extra)
@@ -297,6 +301,8 @@ def agregar_dependencias(lineas, mc, lock):
             if not p:
                 avisos.append(f'{quien} necesita un proyecto que ya no existe en Modrinth ({pid}).')
                 continue
+            if p['slug'] in omitir or pid in omitir:
+                continue  # el pack ya la trae de otra forma (pack.json: dependenciasOmitidas)
             if p['slug'] in ids_de_mods or p['slug'].replace('-', '_') in ids_de_mods:
                 continue  # ya viene como archivo directo (por ejemplo desde CurseForge)
             v = http_json(f'{API}/version/{q(vid)}') if vid else None

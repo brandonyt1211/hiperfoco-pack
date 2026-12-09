@@ -132,9 +132,3 @@ https://modrinth.com/mod/yungs-better-strongholds/version/yV6hn0bB  # YUNG's Bet
 https://modrinth.com/mod/yungs-better-witch-huts/version/lYpHN3iF  # YUNG's Better Witch Huts 1.20-Fabric-3.0.3
 https://modrinth.com/mod/zombie-awareness/version/nkFcvMt7  # Zombie Awareness 1.20.1-1.13.1
 https://modrinth.com/resourcepack/fresh-animations/version/HC1XRKGD -> resourcepacks/FreshAnimations_v1.11.2_1.20.zip  # Fresh Animations 1.11.2
-
-# --- Dependencias agregadas solas (las necesita otro mod) ---
-https://modrinth.com/mod/farmers-delight-fabric/version/QXYNitXw  # [Deprecated] Farmer's Delight [Fabric] 1.4.3 (la necesita Festive Delight - Christmas eve)
-https://modrinth.com/mod/cardinal-components-api/version/Ielhod3p  # Cardinal Components API 5.2.3 (la necesita Bosses of Mass Destruction)
-https://modrinth.com/mod/playeranimator/version/yDqYTUaf  # playerAnimator 1.0.2-rc1+1.20-fabric (la necesita Better Combat)
-https://modrinth.com/mod/forge-config-api-port/version/HvR3IdRE  # Forge Config API Port v8.0.3-1.20.1-Fabric (la necesita Illager Invasion)
