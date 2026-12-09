@@ -1,9 +1,9 @@
 {
  "formato": 2,
  "name": "Hiperfoco",
- "packVersion": "2026.12.09-e26418a",
- "commit": "e26418a2728a2b6953d2a2a9f5419f065dc33e38",
- "generado": "2026-12-09T12:49:10Z",
+ "packVersion": "2026.12.09-c376e78",
+ "commit": "c376e78836004eb470f3b73c79f94584b6bde01c",
+ "generado": "2026-12-09T12:59:13Z",
  "minecraft": "1.20.1",
  "loader": {
   "version": "0.20.1",
@@ -26,6 +26,16 @@
  },
  "files": [
   {
+   "path": "mods/accessories-fabric-1.0.0-beta.47+1.20.1.jar",
+   "sha1": "b2290b215a8f7e9a2676b87ac1192271eae7467d",
+   "sha512": "244ea99f50d8ebce665264e78d6468676af8a5639af82e2725c4ffd992cd3347e6d814ed29d89416d70138281a15aca2e5c17cab6cbc8b186e6c2ac139ff162c",
+   "size": 763896,
+   "urls": [
+    "https://cdn.modrinth.com/data/jtmvUHXj/versions/BmhkZr5J/accessories-fabric-1.0.0-beta.47%2B1.20.1.jar"
+   ],
+   "nombre": "Accessories 1.0.0-beta.47+1.20.1"
+  },
+  {
    "path": "mods/adventurez-1.4.20.jar",
    "sha1": "a727891db0b750fda3c4e6f15e2781b89c490647",
    "sha512": "9d39505877fba9f1655ec5655715f5a579acabc525c0a25832942389ad5ecb3807e6ae59e43aca57e9897cf65a82f157d070df20a429df6f9f6e37b6459ba1c1",
@@ -34,6 +44,16 @@
     "https://cdn.modrinth.com/data/defK2XM3/versions/mBYmRou0/adventurez-1.4.20.jar"
    ],
    "nombre": "AdventureZ 1.4.20+1.20.1"
+  },
+  {
+   "path": "mods/aether-1.20.1-1.5.2-beta.9-fabric.jar",
+   "sha1": "c758410ffc1b0ec7c92120a6a86ac91d3d7df662",
+   "sha512": "8cc896d25ed7d8ed77f9260fb66fdbffa2d3cb6db4bc06fac2c9f4f9f3609b8c7f3cbbc06b5c0e9dfa3e14ed36595a185b3717d69670124d254c55d38cf06b6b",
+   "size": 51365899,
+   "urls": [
+    "https://cdn.modrinth.com/data/YhmgMVyu/versions/d0gCQ3in/aether-1.20.1-1.5.2-beta.9-fabric.jar"
+   ],
+   "nombre": "The Aether 1.20.1-1.5.2-beta.9-fabric"
   },
   {
    "path": "mods/alloy-forgery-2.1.2+1.20.jar",
@@ -77,6 +97,16 @@
    "nombre": "AppleSkin 2.5.2+mc1.20.1"
   },
   {
+   "path": "mods/Aquamirae-6.jar",
+   "sha1": "13feb2c346d372b3bec57f1ad2e151d87f65e5d6",
+   "sha512": "c047063fb7b54cf107554992a9341470c622c178a89a1135c9204b347034bf9dfc757f09f1f96fcc20852868c0c11fb18ca7151ec0e2b87556f516011b0f59b1",
+   "size": 16111383,
+   "urls": [
+    "https://cdn.modrinth.com/data/k23mNPhZ/versions/ouUaC54p/Aquamirae-6.jar"
+   ],
+   "nombre": "Aquamirae 6.0.0"
+  },
+  {
    "path": "mods/architectury-9.2.14-fabric.jar",
    "sha1": "4fa65e32dbf63a871a30fe8ec6fbff9a4b8d007d",
    "sha512": "4cb8f009fd522d68a795d2cf5a657bdbe248b32ba7c33cd968f5ab521e9d60e198f8a3f6c50e7d960a2b8f50375116be0db1fd44b5710ea758697d8ea70d15de",
@@ -85,6 +115,16 @@
     "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WbL7MStR/architectury-9.2.14-fabric.jar"
    ],
    "nombre": "Architectury API 9.2.14+fabric"
+  },
+  {
+   "path": "mods/AttributeFix-Fabric-1.20.1-21.0.5.jar",
+   "sha1": "181c94abb434890b4d1422544b8e400b73b6f8c6",
+   "sha512": "b81d4823077acc00a669a359ec2f1c49c3f42bc765e96c1a793ceed2f41517600aea29548bde8a2f5a8f5bcddd95f6ff8e49a64062a6148b12dfaa85c5781b2c",
+   "size": 17550,
+   "urls": [
+    "https://cdn.modrinth.com/data/lOOpEntO/versions/9PvB3nqH/AttributeFix-Fabric-1.20.1-21.0.5.jar"
+   ],
+   "nombre": "AttributeFix 21.0.5"
   },
   {
    "path": "mods/azurelib-fabric-1.20.1-3.2.9.jar",
@@ -589,6 +629,16 @@
    "nombre": "The Graveyard (Fabric/Neoforge) 4.0.1+mc1.20.1-fabric"
   },
   {
+   "path": "mods/huge-structure-blocks-fabric-1.1.10.jar",
+   "sha1": "1868d9c0df5b2fec163455e14f3409b6de2dfa51",
+   "sha512": "39c6974ca383d481ac97c57d9484ebb52054ba6addb3b5a07faeedbd562109213438dfe1114b31c7335ab962b5dc0f475e37f3ddc0e032908b7f70004b1435bc",
+   "size": 101626,
+   "urls": [
+    "https://cdn.modrinth.com/data/AMLtKGdJ/versions/8o1KUG7Q/huge-structure-blocks-fabric-1.1.10.jar"
+   ],
+   "nombre": "Huge Structure Blocks 1.20.1-1.1.10"
+  },
+  {
    "path": "mods/IllagerInvasion-v8.0.7-1.20.1-Fabric.jar",
    "sha1": "e1df7999cd75bb05141b86c7c97e6a69ae84e8ae",
    "sha512": "832aa0607bc0d4e778a86051cadc9a41cfd46bb5335f66e05cb5b8821a56e37cfd8fbd0848221650d819478eb6a1e3fc085119a05c3547308abd535ce52e3aa9",
@@ -846,6 +896,16 @@
    "lado": "cliente"
   },
   {
+   "path": "mods/Obscure-API-16.jar",
+   "sha1": "0272d0e5ddddd63a57b27130f3e317efb60ef509",
+   "sha512": "f0998d69174063420078fe96ff904665a33f3950475536c8ca8f0bda45417ef94a75598d417af4302e92d6a59ead1ea7e6721062b538f981f5f4dd16e8c1c5b1",
+   "size": 405700,
+   "urls": [
+    "https://cdn.modrinth.com/data/fU7jbFHc/versions/IWDYxZre/Obscure-API-16.jar"
+   ],
+   "nombre": "Obscure API 16"
+  },
+  {
    "path": "mods/owo-lib-0.11.2+1.20.jar",
    "sha1": "be88938ca5df78271e64bc9f85c3575754f33e2a",
    "sha512": "807e4a3daf493e92c5ff0d5657efbba2a4e0cd2a9b753f2d6f153422629415f189345842a6dd258c87d4c02ebf38950a517bcd8a7ed929af6ed6485ae46cf77e",
@@ -875,6 +935,16 @@
     "https://edge.forgecdn.net/files/9037/916/quantified%20api-omni-2.2.4.jar"
    ],
    "nombre": "quantified api-omni-2.2.4.jar"
+  },
+  {
+   "path": "mods/ranged_weapon_api-fabric-2.3.4+1.20.1.jar",
+   "sha1": "4d746baec038cc9bd445877232e16136678e3a1f",
+   "sha512": "8499d17cd31dc86abf44967b369d064bfd70148337d0db29ba513a3f884630ddd90e208aa79b59c4c5d4717ffe31fc35b0c8e3ba87799f06ecc8ac6f213d29f2",
+   "size": 161017,
+   "urls": [
+    "https://cdn.modrinth.com/data/AqaIIO6D/versions/7VQ4OHzQ/ranged_weapon_api-fabric-2.3.4%2B1.20.1.jar"
+   ],
+   "nombre": "Ranged Weapon API 2.3.4+1.20.1-fabric"
   },
   {
    "path": "mods/resourcefulconfig-fabric-1.20.1-2.1.3.jar",
@@ -990,6 +1060,26 @@
     "https://edge.forgecdn.net/files/7341/57/sophisticatedcore-1.20.1-1.2.7.15.166.jar"
    ],
    "nombre": "sophisticatedcore-1.20.1-1.2.7.15.166.jar"
+  },
+  {
+   "path": "mods/Souls_Like_Bosses_Alternate_3_2_Forge+Fabric_1_20_1.jar",
+   "sha1": "3e7172354e2d0bbf5baf3d00c35f0c010657bcce",
+   "sha512": "a0003e380e0037558ee91d9e8d39501ce124dd781282dd6f5bbae08e56177657f510afb250427077c9ceec0859abf9e2fcf0394421b537f1dd99283e3b41306b",
+   "size": 248396467,
+   "urls": [
+    "https://cdn.modrinth.com/data/uC6jPxzB/versions/kmp193h5/Souls_Like_Bosses_Alternate_3_2_Forge%2BFabric_1_20_1.jar"
+   ],
+   "nombre": "Souls Like Bosses 3.2"
+  },
+  {
+   "path": "mods/soulslike-weaponry-1.4.10-1.20.1-fabric.jar",
+   "sha1": "b5ade1d1183d031872fcb0954667841ec0e1bdf7",
+   "sha512": "2f9222c8dfba99f592ecd634f91b5dde0cb9de5a2df68b68ec91618423ef3b77df94974cf68d44ebbf284139c899247c87279f79f0aa335d6b037af18ccf0fd0",
+   "size": 54415226,
+   "urls": [
+    "https://cdn.modrinth.com/data/oX6SohLj/versions/LY1MhWN0/soulslike-weaponry-1.4.10-1.20.1-fabric.jar"
+   ],
+   "nombre": "Marium's Soulslike Weaponry 1.4.10-1.20.1-fabric"
   },
   {
    "path": "mods/sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
@@ -1270,2017 +1360,2017 @@
    "sha1": "b515f5f656c706236cf3740cb5355b3ab0ef217a",
    "size": 301,
    "policy": "once",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/options.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/options.txt"
   },
   {
    "path": "servers.dat",
    "sha1": "6eba04e5b9ceaef422eda8e05e2bd91b69337c2b",
    "size": 70,
    "policy": "once",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/servers.dat"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/servers.dat"
   },
   {
    "path": "config/MouseTweaks.cfg",
    "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794",
    "size": 135,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/MouseTweaks.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/MouseTweaks.cfg"
   },
   {
    "path": "config/adventurez.json5",
    "sha1": "411df58575234dbb93e95105b9fe5f2d8d5a23b7",
    "size": 1597,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/adventurez.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/adventurez.json5"
   },
   {
    "path": "config/amendments-client.json",
    "sha1": "a1fd17ad4e695f3c3c994cdd26ae251d2626d74b",
    "size": 1960,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/amendments-client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/amendments-client.json"
   },
   {
    "path": "config/amendments-common.json",
    "sha1": "fd0e9affb5f7e26329ed16871341913c73bb3c83",
    "size": 2375,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/amendments-common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/amendments-common.json"
   },
   {
    "path": "config/appleskin.json5",
    "sha1": "4994b8afdf50b6412aa302a70c31a9f04bfb73fa",
    "size": 1327,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/appleskin.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/appleskin.json5"
   },
   {
    "path": "config/azurelib.json",
    "sha1": "9b664f0a5d48fb8a25dfd7f5d1c5bd731b5e93c5",
    "size": 509,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/azurelib.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/azurelib.json"
   },
   {
    "path": "config/betterdeserttemples-fabric-1_20.toml",
    "sha1": "984d1b7f376bc2095f80cfea7d631e5dc93ed94c",
    "size": 66,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterdeserttemples-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterdeserttemples-fabric-1_20.toml"
   },
   {
    "path": "config/betterdungeons-fabric-1_20.toml",
    "sha1": "07c62f3883fd98b998a6a8f61408dfdc2ab136dc",
    "size": 418,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterdungeons-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterdungeons-fabric-1_20.toml"
   },
   {
    "path": "config/betterfortresses-fabric-1_20.toml",
    "sha1": "bfdf06660a4a3f3905f008643632c9cce5dba9c6",
    "size": 42,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterfortresses-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterfortresses-fabric-1_20.toml"
   },
   {
    "path": "config/betterjungletemples-fabric-1_20.toml",
    "sha1": "e42bea2a9396acb277430855d3c485efcd419032",
    "size": 65,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterjungletemples-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterjungletemples-fabric-1_20.toml"
   },
   {
    "path": "config/bettermineshafts-fabric-1_20.toml",
    "sha1": "10ed3ebb8f0798c7a148af56256f8a05cf99c1a2",
    "size": 595,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/bettermineshafts-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/bettermineshafts-fabric-1_20.toml"
   },
   {
    "path": "config/betteroceanmonuments-fabric-1_20.toml",
    "sha1": "c95152c4df0456f2bc8ca6272fee45873af4ef6b",
    "size": 41,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betteroceanmonuments-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betteroceanmonuments-fabric-1_20.toml"
   },
   {
    "path": "config/betterstrongholds-fabric-1_20.toml",
    "sha1": "34d67ce716672a9f111927b64d98126074ca52f3",
    "size": 145,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds-fabric-1_20.toml"
   },
   {
    "path": "config/betterwitchhuts-fabric-1_20.toml",
    "sha1": "2406cb4135c28a7ce234ec470a274a8995ecf3e5",
    "size": 41,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterwitchhuts-fabric-1_20.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterwitchhuts-fabric-1_20.toml"
   },
   {
    "path": "config/bosses_of_mass_destruction.json5",
    "sha1": "e5607f4671e197dbb342ee1b6e51198b2cbce41d",
    "size": 1482,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/bosses_of_mass_destruction.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/bosses_of_mass_destruction.json5"
   },
   {
    "path": "config/cardinal-components-api.properties",
    "sha1": "fa888bcbf7e935bdae5567d26ffad1ac2f93b35c",
    "size": 273,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/cardinal-components-api.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/cardinal-components-api.properties"
   },
   {
    "path": "config/carryon-client.json",
    "sha1": "6da1e21e217a6a82ccdbbd3442a2ec74f1f1157d",
    "size": 676,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/carryon-client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/carryon-client.json"
   },
   {
    "path": "config/carryon-common.json",
    "sha1": "39e43931a604185c86bfa17257885aad240ee840",
    "size": 8921,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/carryon-common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/carryon-common.json"
   },
   {
    "path": "config/comforts-server.toml",
    "sha1": "28ab4c7c925eff47d552dc3ef7eb404ddfc6336f",
    "size": 1852,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/comforts-server.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/comforts-server.toml"
   },
   {
    "path": "config/creeperoverhaul.jsonc",
    "sha1": "30337e1524fbd4e0fe7e303cc1a8b37afc84cc7b",
    "size": 1850,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/creeperoverhaul.jsonc"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/creeperoverhaul.jsonc"
   },
   {
    "path": "config/decorationx_christmas_mobs.properties",
    "sha1": "c8e754162d551b8b25fa95b7a5c0cec2c7e599a2",
    "size": 349,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/decorationx_christmas_mobs.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/decorationx_christmas_mobs.properties"
   },
   {
    "path": "config/decorationx_christmas_mobs_client.properties",
    "sha1": "acf668d50187871926c722a2b16fd36abb4ac221",
    "size": 182,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/decorationx_christmas_mobs_client.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/decorationx_christmas_mobs_client.properties"
   },
   {
    "path": "config/decorationx_christmas_snowball.json",
    "sha1": "3cd9c966efaf9d7ea1616381e804cdc97853abce",
    "size": 41,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/decorationx_christmas_snowball.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/decorationx_christmas_snowball.json"
   },
   {
    "path": "config/deeperdarker.json5",
    "sha1": "646d75b9b0e4d339a4a9cc420492917e2c9a9e56",
    "size": 924,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/deeperdarker.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/deeperdarker.json5"
   },
   {
    "path": "config/dynamic_fps.json",
    "sha1": "5f36b2ea290645ee34d943220a14b54ee5ea5be5",
    "size": 3,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/dynamic_fps.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/dynamic_fps.json"
   },
   {
    "path": "config/emotecraft.json",
    "sha1": "5b1606e26aba96e96d89a601b3caa8328f9cba4e",
    "size": 1102,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/emotecraft.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/emotecraft.json"
   },
   {
    "path": "config/emotecraft_emote_map.json",
    "sha1": "be63473ca7f8286a8827f2e151fff6ce4016ff4d",
    "size": 117,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/emotecraft_emote_map.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/emotecraft_emote_map.json"
   },
   {
    "path": "config/enchdesc.json",
    "sha1": "171e9e9bf1c0eb070d19730bf2eb2a2e049bfbbb",
    "size": 189,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/enchdesc.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/enchdesc.json"
   },
   {
    "path": "config/endermanoverhaul-client.jsonc",
    "sha1": "48bce33baf967eefbd1aac8cdd7761d668c54f56",
    "size": 39,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/endermanoverhaul-client.jsonc"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/endermanoverhaul-client.jsonc"
   },
   {
    "path": "config/endermanoverhaul.jsonc",
    "sha1": "a8a9709d7edfb0bc8dc99d3d0c83654ee13eb35a",
    "size": 930,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/endermanoverhaul.jsonc"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/endermanoverhaul.jsonc"
   },
   {
    "path": "config/entity_model_features.json",
    "sha1": "067ba1f9805b8421b20b708dbafddf3459c717e5",
    "size": 1293,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/entity_model_features.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/entity_model_features.json"
   },
   {
    "path": "config/entity_texture_features.json",
    "sha1": "5fc3d7567c74811f362b997baa24dc25c2163b6e",
    "size": 1452,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/entity_texture_features.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/entity_texture_features.json"
   },
   {
    "path": "config/entityculling.json",
    "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b",
    "size": 2248,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/entityculling.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/entityculling.json"
   },
   {
    "path": "config/etf_warnings.json",
    "sha1": "1573fc320a363b30a1a5e4cae1d4596ec177085d",
    "size": 28,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/etf_warnings.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/etf_warnings.json"
   },
   {
    "path": "config/farmersdelight-client.toml",
    "sha1": "649ffb20a99fa6a43ce25a5207c5461fee9f135d",
    "size": 476,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/farmersdelight-client.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/farmersdelight-client.toml"
   },
   {
    "path": "config/farmersdelight-common.toml",
    "sha1": "710b47e731e95c71f491e47cf73eaa16fdf4027a",
    "size": 3926,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/farmersdelight-common.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/farmersdelight-common.toml"
   },
   {
    "path": "config/ferritecore.mixin.properties",
    "sha1": "69e297dba67843f367101f4efc5d27bbcda27c1e",
    "size": 1525,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/ferritecore.mixin.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/ferritecore.mixin.properties"
   },
   {
    "path": "config/firstperson.json",
    "sha1": "55267bb6ab68f555c50522997ff88d3dae99df15",
    "size": 593,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/firstperson.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/firstperson.json"
   },
   {
    "path": "config/forgeconfigapiport.toml",
    "sha1": "37d9782f7c1a42a52bee3b6702eede79663518db",
    "size": 1580,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/forgeconfigapiport.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/forgeconfigapiport.toml"
   },
   {
    "path": "config/friendsandfoes.json",
    "sha1": "42ef53c3c156986065aa08ccf4bd714cde6706b1",
    "size": 3209,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/friendsandfoes.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/friendsandfoes.json"
   },
   {
    "path": "config/immediatelyfast.json",
    "sha1": "adcb21b0ad5f7f1c124517ff64fc701a737e4ea1",
    "size": 1060,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/immediatelyfast.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/immediatelyfast.json"
   },
   {
    "path": "config/immersive_weathering-client.json",
    "sha1": "70c121e0358360ee053cbd8c38e03a69e7cb6dd2",
    "size": 388,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/immersive_weathering-client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/immersive_weathering-client.json"
   },
   {
    "path": "config/immersive_weathering-common.json",
    "sha1": "9137c6fd0f666fb493af90cf418a70906064392d",
    "size": 1912,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/immersive_weathering-common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/immersive_weathering-common.json"
   },
   {
    "path": "config/indium-renderer.properties",
    "sha1": "25a9230923c22ea37447d65e5b9a416828fd4bd8",
    "size": 116,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/indium-renderer.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/indium-renderer.properties"
   },
   {
    "path": "config/lithium.properties",
    "sha1": "d4d30939d76f2e3e7ab2736e9649be0abcc310c0",
    "size": 430,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/lithium.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/lithium.properties"
   },
   {
    "path": "config/lootr.json",
    "sha1": "030172b1d2dea6da1b2dfca65f01d55d6e069528",
    "size": 1214,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/lootr.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/lootr.json"
   },
   {
    "path": "config/mobs_of_mythology.properties",
    "sha1": "77c510bd46d89f99e7bdcfb0bd3862be0630bd65",
    "size": 2198,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mobs_of_mythology.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mobs_of_mythology.properties"
   },
   {
    "path": "config/modernfix-mixins.properties",
    "sha1": "05cadbf095376b57d1bb186565ab8f40620559fa",
    "size": 4418,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/modernfix-mixins.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/modernfix-mixins.properties"
   },
   {
    "path": "config/moonlight-client.json",
    "sha1": "879039abb2c775ff94f6f9b212a69eaa634eec30",
    "size": 286,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/moonlight-client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/moonlight-client.json"
   },
   {
    "path": "config/moonlight-common.json",
    "sha1": "56e2bb2981a0ba49c9aeb8c3327bd5e68da591b4",
    "size": 340,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/moonlight-common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/moonlight-common.json"
   },
   {
    "path": "config/mutantmonsters-common.toml",
    "sha1": "622c3676e28b5b9ad10bacba4f711bf0a923bd85",
    "size": 955,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mutantmonsters-common.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mutantmonsters-common.toml"
   },
   {
    "path": "config/mythicmetals-config.json5",
    "sha1": "8da87d007ab484e680ef77e09c7abde4ae0fed26",
    "size": 854,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mythicmetals-config.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mythicmetals-config.json5"
   },
   {
    "path": "config/notenoughanimations.json",
    "sha1": "94adfc50f01a8c0719b38b1c55818984ee8831a8",
    "size": 3273,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/notenoughanimations.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/notenoughanimations.json"
   },
   {
    "path": "config/skinlayers.json",
    "sha1": "9552e0366319f47881639dbcb36713bbfad98a58",
    "size": 497,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/skinlayers.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/skinlayers.json"
   },
   {
    "path": "config/snowyspirit-client.json",
    "sha1": "2bc8ef7c0ade35acaa52e577f730c2d1b98dbfae",
    "size": 202,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/snowyspirit-client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/snowyspirit-client.json"
   },
   {
    "path": "config/snowyspirit-common.json",
    "sha1": "a051910c6265ef3e9a7edf9bd30de1364ff22fcd",
    "size": 1353,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/snowyspirit-common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/snowyspirit-common.json"
   },
   {
    "path": "config/sodium-mixins.properties",
    "sha1": "b1fdf3038060accec696177db699276ed074a6d2",
    "size": 265,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sodium-mixins.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sodium-mixins.properties"
   },
   {
    "path": "config/sodium-options.json",
    "sha1": "ec80b098cc66d77092a0869ad4bed3799972c45d",
    "size": 632,
    "policy": "once",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sodium-options.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sodium-options.json"
   },
   {
    "path": "config/sophisticatedbackpacks-common.toml",
    "sha1": "faab0a1537b5377ed89cf1a2f6e660116a15891b",
    "size": 118,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sophisticatedbackpacks-common.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sophisticatedbackpacks-common.toml"
   },
   {
    "path": "config/sophisticatedcore-client.toml",
    "sha1": "bacf52e9027f1445547a4370fdde9575ce5b9a6c",
    "size": 347,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sophisticatedcore-client.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sophisticatedcore-client.toml"
   },
   {
    "path": "config/sophisticatedcore-common.toml",
    "sha1": "0ddcea0a35ee417e6bff20c476199b9e3b790469",
    "size": 2977,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sophisticatedcore-common.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sophisticatedcore-common.toml"
   },
   {
    "path": "config/supplementaries-client.json",
    "sha1": "57b128ed1410c6bc1fe6b2035959d16500e83b04",
    "size": 3656,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/supplementaries-client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/supplementaries-client.json"
   },
   {
    "path": "config/supplementaries-common.json",
    "sha1": "d2ee0d5071f49774e50794fd626c972157313e54",
    "size": 10210,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/supplementaries-common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/supplementaries-common.json"
   },
   {
    "path": "config/transition.json",
    "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
    "size": 97,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/transition.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/transition.json"
   },
   {
    "path": "config/travelersbackpack.json5",
    "sha1": "767e590abdfcac0f714ca37a9ad4e8e7db3a4f84",
    "size": 12512,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/travelersbackpack.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/travelersbackpack.json5"
   },
   {
    "path": "config/trender.json",
    "sha1": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76",
    "size": 44,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/trender.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/trender.json"
   },
   {
    "path": "config/variantsandventures.json",
    "sha1": "fec38242533a8369647b1c41af411138b262525d",
    "size": 1019,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/variantsandventures.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/variantsandventures.json"
   },
   {
    "path": "config/vibrativevoice.toml",
    "sha1": "62e8de82ea1fdf102e0d7ae53fe9a0fd3d056632",
    "size": 1772,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/vibrativevoice.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/vibrativevoice.toml"
   },
   {
    "path": "config/waveycapes.json",
    "sha1": "ca3f4ea13f70bdcbee4c9bf761a448fec5466067",
    "size": 212,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/waveycapes.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/waveycapes.json"
   },
   {
    "path": "config/waystones-common.toml",
    "sha1": "51a6db17e79dba7fecece4e541921b7b14bcbd01",
    "size": 6669,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/waystones-common.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/waystones-common.toml"
   },
   {
    "path": "config/yigd.json",
    "sha1": "32b8b00a406c0ec432aacb4c62e3bf4afe0d90c6",
    "size": 455,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/yigd.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/yigd.json"
   },
   {
    "path": "config/CoroUtil/General.toml",
    "sha1": "a9f705a2e6e3f8d8e21aaebca406863d872005d4",
    "size": 129,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/CoroUtil/General.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/CoroUtil/General.toml"
   },
   {
    "path": "config/QuantifiedAPI/quantified_config.json",
    "sha1": "d13b968f91813071e72bb6257054f8b9d239e112",
    "size": 5919,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/QuantifiedAPI/quantified_config.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/QuantifiedAPI/quantified_config.json"
   },
   {
    "path": "config/bettercombat/client.json5",
    "sha1": "f80eb0aee4b780834fb53b67d81d0888f1e82e1b",
    "size": 554,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/bettercombat/client.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/bettercombat/client.json5"
   },
   {
    "path": "config/bettercombat/fallback_compatibility.json",
    "sha1": "8efde77c49f6cd7c4035ee3f554c25f63532335a",
    "size": 2995,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/bettercombat/fallback_compatibility.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/bettercombat/fallback_compatibility.json"
   },
   {
    "path": "config/bettercombat/server.json5",
    "sha1": "78014c28e4cdac421da611e2bd86ec19d1425f89",
    "size": 5268,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/bettercombat/server.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/bettercombat/server.json5"
   },
   {
    "path": "config/betterdeserttemples/README.txt",
    "sha1": "e9aa15b807f311961f737cd9c19fcf1028a69de3",
    "size": 722,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterdeserttemples/README.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterdeserttemples/README.txt"
   },
   {
    "path": "config/betterdeserttemples/fabric-1_20/README.txt",
    "sha1": "80a9d927f4978590ec21d5ae2e2a8e68b16f3277",
    "size": 1683,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterdeserttemples/fabric-1_20/README.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterdeserttemples/fabric-1_20/README.txt"
   },
   {
    "path": "config/betterdeserttemples/fabric-1_20/armorstands.json",
    "sha1": "d0c42d585c192a15b970824a05719d067957d9df",
    "size": 1104,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterdeserttemples/fabric-1_20/armorstands.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterdeserttemples/fabric-1_20/armorstands.json"
   },
   {
    "path": "config/betterdeserttemples/fabric-1_20/itemframes.json",
    "sha1": "8d12fc182c62115d5045a130892e4adb716e58a9",
    "size": 614,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterdeserttemples/fabric-1_20/itemframes.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterdeserttemples/fabric-1_20/itemframes.json"
   },
   {
    "path": "config/betterfortresses/README.txt",
    "sha1": "ee9390a52c06710114e95c37236335e1ec03ee83",
    "size": 875,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterfortresses/README.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterfortresses/README.txt"
   },
   {
    "path": "config/betterfortresses/fabric-1_20/README.txt",
    "sha1": "abaeda3856b09c5dd80e1b5ada9aaf171d038995",
    "size": 1339,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterfortresses/fabric-1_20/README.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterfortresses/fabric-1_20/README.txt"
   },
   {
    "path": "config/betterfortresses/fabric-1_20/itemframes.json",
    "sha1": "1783f3e1144760fa940a5e18972ddc99ba3d6c63",
    "size": 901,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterfortresses/fabric-1_20/itemframes.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterfortresses/fabric-1_20/itemframes.json"
   },
   {
    "path": "config/bettermobcombat/server.json5",
    "sha1": "7a1a62d3e52d9b90246bd04afec073e312ae0ec9",
    "size": 6492,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/bettermobcombat/server.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/bettermobcombat/server.json5"
   },
   {
    "path": "config/betterstrongholds/README.txt",
    "sha1": "c998f33867863c69c0ee99af679ecfad189513bd",
    "size": 706,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds/README.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds/README.txt"
   },
   {
    "path": "config/betterstrongholds/fabric-1_20/README.txt",
    "sha1": "e9770e9a6a550871594e7e57326c26a97f912fac",
    "size": 2817,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds/fabric-1_20/README.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds/fabric-1_20/README.txt"
   },
   {
    "path": "config/betterstrongholds/fabric-1_20/armorstands.json",
    "sha1": "f1032496293adf61a5e4342967c0b5e142691f36",
    "size": 1131,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds/fabric-1_20/armorstands.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds/fabric-1_20/armorstands.json"
   },
   {
    "path": "config/betterstrongholds/fabric-1_20/itemframes.json",
    "sha1": "6e347b67896a31690d41892cab6cbf0fce9c7325",
    "size": 680,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds/fabric-1_20/itemframes.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds/fabric-1_20/itemframes.json"
   },
   {
    "path": "config/betterstrongholds/fabric-1_20/ores.json",
    "sha1": "f0ab71ea682fd161766c43fda78a1122bb174c2d",
    "size": 346,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds/fabric-1_20/ores.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds/fabric-1_20/ores.json"
   },
   {
    "path": "config/betterstrongholds/fabric-1_20/rareblocks.json",
    "sha1": "eb635c11d6cacf18d5220d643c31833bf7b0d9c3",
    "size": 238,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/betterstrongholds/fabric-1_20/rareblocks.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/betterstrongholds/fabric-1_20/rareblocks.json"
   },
   {
    "path": "config/corgilib/announcement_config.json5",
    "sha1": "d8cae15454eb34eed393b769633140d2896b2750",
    "size": 362,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/corgilib/announcement_config.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/corgilib/announcement_config.json5"
   },
   {
    "path": "config/cristellib/minecraftED.json5",
    "sha1": "ad903b25383fecd3031d215cf420d4eca8423185",
    "size": 1476,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/cristellib/minecraftED.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/cristellib/minecraftED.json5"
   },
   {
    "path": "config/cristellib/minecraftP.json5",
    "sha1": "dfa2d954a36b6dc938e63c8a3a0ecefd9d468033",
    "size": 1752,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/cristellib/minecraftP.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/cristellib/minecraftP.json5"
   },
   {
    "path": "config/drippyloadingscreen/options.txt",
    "sha1": "b6ec017b397032d3d7fb9d8e030c4ba85e73fd1e",
    "size": 598,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/drippyloadingscreen/options.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/drippyloadingscreen/options.txt"
   },
   {
    "path": "config/easy_npc/custom_skin.cfg",
    "sha1": "eaf2219c031254b1190e6e9203079db5efab9e3f",
    "size": 611,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/custom_skin.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/custom_skin.cfg"
   },
   {
    "path": "config/easy_npc/dialog_client.cfg",
    "sha1": "db4e073c48a931625868e35d5928c202397f3c2d",
    "size": 280,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/dialog_client.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/dialog_client.cfg"
   },
   {
    "path": "config/easy_npc/dialog_options.cfg",
    "sha1": "dd0feabcb79f08072f8be3892be8178bafee03e8",
    "size": 476,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/dialog_options.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/dialog_options.cfg"
   },
   {
    "path": "config/easy_npc/highlight_client.cfg",
    "sha1": "c5b7a9742097cef4aa70b7647ea9c8a47d7d3a87",
    "size": 193,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/highlight_client.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/highlight_client.cfg"
   },
   {
    "path": "config/easy_npc/name_tag_client.cfg",
    "sha1": "900ce7fc9f676b110425addc3a631dde803ab0d9",
    "size": 466,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/name_tag_client.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/name_tag_client.cfg"
   },
   {
    "path": "config/easy_npc/npc_base.cfg",
    "sha1": "45568d8425266681c4ff1c471e2f8c9247418d5b",
    "size": 572,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/npc_base.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/npc_base.cfg"
   },
   {
    "path": "config/easy_npc/remote_texture.cfg",
    "sha1": "ed5ff083213a5627e1987c15dcbe0688761b93f1",
    "size": 248,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/remote_texture.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/remote_texture.cfg"
   },
   {
    "path": "config/easy_npc/render_entity_type_support.cfg",
    "sha1": "a78c69419ee6688102e25959967a00dec406f1a4",
    "size": 31657,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/render_entity_type_support.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/render_entity_type_support.cfg"
   },
   {
    "path": "config/easy_npc/security.cfg",
    "sha1": "5ec3c2efe7e9da03e180869277b37230bd78bc93",
    "size": 4432,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/security.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/security.cfg"
   },
   {
    "path": "config/easy_npc/spawner_type.cfg",
    "sha1": "72cd2e18e814c395a6311807da7b228e98222cd1",
    "size": 1187,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/spawner_type.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/spawner_type.cfg"
   },
   {
    "path": "config/easy_npc/speech_bubble_client.cfg",
    "sha1": "bde806e4d7a40784ef84552c15749e6f0f4330c9",
    "size": 875,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/speech_bubble_client.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/speech_bubble_client.cfg"
   },
   {
    "path": "config/easy_npc/storage.cfg",
    "sha1": "2f60cd1dfeee469332e1c7c3c22b648c15891f29",
    "size": 1147,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/storage.cfg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/storage.cfg"
   },
   {
    "path": "config/easy_npc/skin/allay/allay_template.png",
    "sha1": "1151704465feb6c1a7bd61f0ff8494e704df3926",
    "size": 246,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/allay/allay_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/allay/allay_template.png"
   },
   {
    "path": "config/easy_npc/skin/cat/cat_template.png",
    "sha1": "f981ae83c4147058677a8cf18e108c6d9a55b157",
    "size": 283,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/cat/cat_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/cat/cat_template.png"
   },
   {
    "path": "config/easy_npc/skin/chicken/chicken_template.png",
    "sha1": "de1a6a0b5a157df1d58d00f8ce4ba5306272631b",
    "size": 287,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/chicken/chicken_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/chicken/chicken_template.png"
   },
   {
    "path": "config/easy_npc/skin/creeper/creeper_template.png",
    "sha1": "1bd7ae2462edc3b96764f0790162f87961ee6d2e",
    "size": 255,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/creeper/creeper_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/creeper/creeper_template.png"
   },
   {
    "path": "config/easy_npc/skin/ender_man/ender_man_template.png",
    "sha1": "624941707c02dc7b46282c2a411cbded82b77dd1",
    "size": 276,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/ender_man/ender_man_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/ender_man/ender_man_template.png"
   },
   {
    "path": "config/easy_npc/skin/fairy/fairy_template.png",
    "sha1": "dedd04b716203978bcdbcebfb901f0b753f912e7",
    "size": 434,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/fairy/fairy_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/fairy/fairy_template.png"
   },
   {
    "path": "config/easy_npc/skin/fox/fox_template.png",
    "sha1": "6d042f9a9b7969386b634f9aa9320abf389f8f13",
    "size": 335,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/fox/fox_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/fox/fox_template.png"
   },
   {
    "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
    "sha1": "87c4ab5f89cbefc8680e76aabf68582c66b5698b",
    "size": 360,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/humanoid/humanoid_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/humanoid/humanoid_template.png"
   },
   {
    "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
    "sha1": "0cffa4769a12c1f8e83a40e0216572e2320e8b12",
    "size": 384,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
   },
   {
    "path": "config/easy_npc/skin/husk/husk_template.png",
    "sha1": "fa8b868467e44763e80eadad2b40532ccd333119",
    "size": 531,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/husk/husk_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/husk/husk_template.png"
   },
   {
    "path": "config/easy_npc/skin/illager/illager_template.png",
    "sha1": "9c5cf8d7b514c33e6c4d1ae99a0223b2733aff2e",
    "size": 300,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/illager/illager_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/illager/illager_template.png"
   },
   {
    "path": "config/easy_npc/skin/iron_golem/iron_golem_template.png",
    "sha1": "5fbc0225ac05828ab84aca26548e872be296e186",
    "size": 451,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/iron_golem/iron_golem_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/iron_golem/iron_golem_template.png"
   },
   {
    "path": "config/easy_npc/skin/orc/orc_template.png",
    "sha1": "b494c4efeff9a3e6f3118dbb2e5780975f40b986",
    "size": 521,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/orc/orc_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/orc/orc_template.png"
   },
   {
    "path": "config/easy_npc/skin/pig/pig_template.png",
    "sha1": "5c3a096c8cad3612f63cdf2f8875a785970de9cb",
    "size": 270,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/pig/pig_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/pig/pig_template.png"
   },
   {
    "path": "config/easy_npc/skin/piglin/piglin_template.png",
    "sha1": "4d412fe70936217cf0c212dcf165c47290a12bc9",
    "size": 361,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/piglin/piglin_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/piglin/piglin_template.png"
   },
   {
    "path": "config/easy_npc/skin/skeleton/skeleton_template.png",
    "sha1": "7046abde4ca1fec60b6825974ba1cff520586c26",
    "size": 259,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/skeleton/skeleton_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/skeleton/skeleton_template.png"
   },
   {
    "path": "config/easy_npc/skin/spider/spider_template.png",
    "sha1": "885cba971843e569bbeced599d59f2c67e8af629",
    "size": 308,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/spider/spider_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/spider/spider_template.png"
   },
   {
    "path": "config/easy_npc/skin/stray/stray_template.png",
    "sha1": "fa8b868467e44763e80eadad2b40532ccd333119",
    "size": 531,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/stray/stray_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/stray/stray_template.png"
   },
   {
    "path": "config/easy_npc/skin/vex/vex_template.png",
    "sha1": "c2b16be9372168b1e9687b0a3f70ce576787f571",
    "size": 247,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/vex/vex_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/vex/vex_template.png"
   },
   {
    "path": "config/easy_npc/skin/villager/villager_template.png",
    "sha1": "15dba09fac0d202181e73bb319b423498da8abff",
    "size": 357,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/villager/villager_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/villager/villager_template.png"
   },
   {
    "path": "config/easy_npc/skin/villager/villager_without_hat_template.png",
    "sha1": "0a2bb149580640d4f38e56ba665862a550abc6a7",
    "size": 331,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/villager/villager_without_hat_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/villager/villager_without_hat_template.png"
   },
   {
    "path": "config/easy_npc/skin/witch/witch_template.png",
    "sha1": "e73ef43416ca972aa3438cb2f29128ce86c65d55",
    "size": 431,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/witch/witch_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/witch/witch_template.png"
   },
   {
    "path": "config/easy_npc/skin/wolf/wolf_template.png",
    "sha1": "06f7e51f5c125d869f6fe85b626b9ec14d1039b1",
    "size": 321,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/wolf/wolf_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/wolf/wolf_template.png"
   },
   {
    "path": "config/easy_npc/skin/zombie/zombie_template.png",
    "sha1": "77daf16b4c1284869ab5d7bb3d1e0afb369f7937",
    "size": 292,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/zombie/zombie_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/zombie/zombie_template.png"
   },
   {
    "path": "config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
    "sha1": "423c2f3c668b7aff01b292fc7939cdaa61966e35",
    "size": 356,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
   },
   {
    "path": "config/epicknights/armor.json5",
    "sha1": "c9b29e24eb45d66074b89ebbcd54f47d42679d9b",
    "size": 12687,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/epicknights/armor.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/epicknights/armor.json5"
   },
   {
    "path": "config/epicknights/general.json5",
    "sha1": "3352660b9e6b17d04a0b566f6b468fdbebd8f455",
    "size": 1915,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/epicknights/general.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/epicknights/general.json5"
   },
   {
    "path": "config/epicknights/mobs_equipment.json5",
    "sha1": "05f856c098bb6c49f360edc0b2b30b3c1592369c",
    "size": 1991,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/epicknights/mobs_equipment.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/epicknights/mobs_equipment.json5"
   },
   {
    "path": "config/epicknights/shields.json5",
    "sha1": "27bd5e72b9108027e199029e342d7122b2ae8f7f",
    "size": 1781,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/epicknights/shields.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/epicknights/shields.json5"
   },
   {
    "path": "config/epicknights/weapons.json5",
    "sha1": "eb599aac0e79611ce682c0288cbefa4cf8894482",
    "size": 9918,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/epicknights/weapons.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/epicknights/weapons.json5"
   },
   {
    "path": "config/fabric/indigo-renderer.properties",
    "sha1": "3b2077cba42f9e97a04ed5eb3ddac57c4a5eec6c",
    "size": 291,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fabric/indigo-renderer.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fabric/indigo-renderer.properties"
   },
   {
    "path": "config/fancymenu/customizablemenus.txt",
    "sha1": "a830a8cb6e51453cd60b3a689976a9c82556bb0d",
    "size": 156,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/customizablemenus.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/customizablemenus.txt"
   },
   {
    "path": "config/fancymenu/options.txt",
    "sha1": "285d034e0b9050c483d1f3cd091618a37433b0c0",
    "size": 1049,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/options.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/options.txt"
   },
   {
    "path": "config/fancymenu/assets/boton.png",
    "sha1": "c8142bfd6d96c893c248afc21ab92b30a13bbb3c",
    "size": 293,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/boton.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/boton.png"
   },
   {
    "path": "config/fancymenu/assets/boton_hover.png",
    "sha1": "8061b219209b517fcb2fb84db6e157d318b02932",
    "size": 281,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/boton_hover.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/boton_hover.png"
   },
   {
    "path": "config/fancymenu/assets/boton_inactivo.png",
    "sha1": "12ff06ece09824f150d0601abf7183f55f178201",
    "size": 281,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/boton_inactivo.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/boton_inactivo.png"
   },
   {
    "path": "config/fancymenu/assets/hiperfoco_emblema.png",
    "sha1": "fb0efac966237cdcbeeb570174d86d4d15b4dadc",
    "size": 123576,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/hiperfoco_emblema.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/hiperfoco_emblema.png"
   },
   {
    "path": "config/fancymenu/assets/hiperfoco_fondo.png",
    "sha1": "31257cdf5cf08c9b6ab581bfcacc8ae93fdc362b",
    "size": 4277494,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/hiperfoco_fondo.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/hiperfoco_fondo.png"
   },
   {
    "path": "config/fancymenu/assets/hiperfoco_fondo_estatico.png",
    "sha1": "19bff2cdbc20767c9f0ab26eb2392a8ea0ac2e98",
    "size": 47095,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/hiperfoco_fondo_estatico.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/hiperfoco_fondo_estatico.png"
   },
   {
    "path": "config/fancymenu/assets/hiperfoco_logo.png",
    "sha1": "78728178e415694d088e2ca9ba05816942cdbca4",
    "size": 58690,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/hiperfoco_logo.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/hiperfoco_logo.png"
   },
   {
    "path": "config/fancymenu/assets/icono128.png",
    "sha1": "9af74088dfdf552a54307e5d6672fe8cf0974b47",
    "size": 31369,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/icono128.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/icono128.png"
   },
   {
    "path": "config/fancymenu/assets/icono16.png",
    "sha1": "33aadbd6bf81d5ced33b9303001f797973f6fddd",
    "size": 1005,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/icono16.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/icono16.png"
   },
   {
    "path": "config/fancymenu/assets/icono32.png",
    "sha1": "c08e08f75bf5801f95e7080e028e1e140f871bbb",
    "size": 3076,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/icono32.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/icono32.png"
   },
   {
    "path": "config/fancymenu/assets/menu_boton.png",
    "sha1": "82c0daf5f6261801d93eeb5db99c9c96cf03b952",
    "size": 210,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_boton.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_boton.png"
   },
   {
    "path": "config/fancymenu/assets/menu_boton_hover.png",
    "sha1": "650d02d5084ac38fc0cdac89b639191688e272b8",
    "size": 210,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_boton_hover.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_boton_hover.png"
   },
   {
    "path": "config/fancymenu/assets/menu_boton_inactivo.png",
    "sha1": "3fb5b6abb4d5dead1bf6067bf60ff8d0d0ce1464",
    "size": 219,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_boton_inactivo.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_boton_inactivo.png"
   },
   {
    "path": "config/fancymenu/assets/menu_click.ogg",
    "sha1": "e8c433d88bd6806b733e0965a1be950b79e07cd8",
    "size": 4783,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_click.ogg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_click.ogg"
   },
   {
    "path": "config/fancymenu/assets/menu_hover.ogg",
    "sha1": "8537bc1919431c1f84679aa0cfea589f29cd8e43",
    "size": 4057,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_hover.ogg"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_hover.ogg"
   },
   {
    "path": "config/fancymenu/assets/menu_linea.png",
    "sha1": "3a6ed9aa19dcd8c0ad59386a6fc8a0c75f9d25cc",
    "size": 173,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_linea.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_linea.png"
   },
   {
    "path": "config/fancymenu/assets/menu_panel.png",
    "sha1": "5beff26704bea4a88a99fcd8302bcebbd501029d",
    "size": 209,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/assets/menu_panel.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/assets/menu_panel.png"
   },
   {
    "path": "config/fancymenu/customization/hiperfoco_carga.txt",
    "sha1": "ca37a281cbb6d646eb826b11e41975fefb806756",
    "size": 1494,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/customization/hiperfoco_carga.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/customization/hiperfoco_carga.txt"
   },
   {
    "path": "config/fancymenu/customization/hiperfoco_pausa.txt",
    "sha1": "a26781ab884197e42819312dc2f51665452865fd",
    "size": 652,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/customization/hiperfoco_pausa.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/customization/hiperfoco_pausa.txt"
   },
   {
    "path": "config/fancymenu/customization/hiperfoco_titulo.txt",
    "sha1": "ca1c371787d0380d1896e4c23160e835c38d0747",
    "size": 8918,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/customization/hiperfoco_titulo.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/customization/hiperfoco_titulo.txt"
   },
   {
    "path": "config/fancymenu/slideshows/hiperfoco/properties.txt",
    "sha1": "4285bb1cfd8dbbbef3139719b4177855964e4850",
    "size": 156,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/slideshows/hiperfoco/properties.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/slideshows/hiperfoco/properties.txt"
   },
   {
    "path": "config/fancymenu/slideshows/hiperfoco/images/01_castillo.png",
    "sha1": "f51b532a291ffed212bf3474f2c5da75115b4bde",
    "size": 600617,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/slideshows/hiperfoco/images/01_castillo.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/slideshows/hiperfoco/images/01_castillo.png"
   },
   {
    "path": "config/fancymenu/slideshows/hiperfoco/images/02_aldea.png",
    "sha1": "a809f8a7ff7cf2da0bb8f218404ce42b7da6ac68",
    "size": 676982,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/slideshows/hiperfoco/images/02_aldea.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/slideshows/hiperfoco/images/02_aldea.png"
   },
   {
    "path": "config/fancymenu/slideshows/hiperfoco/images/03_aurora.png",
    "sha1": "8c1896d419cd772b5821d46655b515020a768ca3",
    "size": 701538,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/slideshows/hiperfoco/images/03_aurora.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/slideshows/hiperfoco/images/03_aurora.png"
   },
   {
    "path": "config/fancymenu/slideshows/hiperfoco/images/04_amanecer.png",
    "sha1": "68db8f2c0137bb1b632577d1745ae2b56b89f33e",
    "size": 730007,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fancymenu/slideshows/hiperfoco/images/04_amanecer.png"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fancymenu/slideshows/hiperfoco/images/04_amanecer.png"
   },
   {
    "path": "config/fzzy_config/keybinds.toml",
    "sha1": "f808afa706d9a4934612b20e1efd513416a0e8f1",
    "size": 6403,
    "policy": "once",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/fzzy_config/keybinds.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/fzzy_config/keybinds.toml"
   },
   {
    "path": "config/graveyard/graveyard.json5",
    "sha1": "bddeb53783d014a374da906b63f0217eb7f9828f",
    "size": 13497,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/graveyard/graveyard.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/graveyard/graveyard.json5"
   },
   {
    "path": "config/improvedmobs/client.json",
    "sha1": "6d2660c2345d3d44ec60570e9842c7eeca6359cd",
    "size": 1002,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/improvedmobs/client.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/improvedmobs/client.json"
   },
   {
    "path": "config/improvedmobs/common.json",
    "sha1": "2d78316c6fd3cd043753c6bea4b9183495648663",
    "size": 19621,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/improvedmobs/common.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/improvedmobs/common.json"
   },
   {
    "path": "config/jade/hide-blocks.json",
    "sha1": "8b3297cc5db5ed84dd48d2905fb21ee3063e0e25",
    "size": 191,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jade/hide-blocks.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jade/hide-blocks.json"
   },
   {
    "path": "config/jade/hide-entities.json",
    "sha1": "548656ff89ad489730a4b5fdf071a6e98fcd5033",
    "size": 325,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jade/hide-entities.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jade/hide-entities.json"
   },
   {
    "path": "config/jade/jade.json",
    "sha1": "2fb491dec13b7ad7d2f47f6b4a5a177efb31031c",
    "size": 974,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jade/jade.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jade/jade.json"
   },
   {
    "path": "config/jade/plugins.json",
    "sha1": "0e6c51412f797b6d471c25277943d32eb2ef06dc",
    "size": 1807,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jade/plugins.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jade/plugins.json"
   },
   {
    "path": "config/jade/sort-order.json",
    "sha1": "c07c93bdc8cab4a2cd51c90629ec1f17d4394866",
    "size": 1672,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jade/sort-order.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jade/sort-order.json"
   },
   {
    "path": "config/jei/blacklist.json",
    "sha1": "7a9c83de081216d9061bffda2d30114104ef6ee3",
    "size": 19,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/blacklist.json"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/blacklist.json"
   },
   {
    "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
    "sha1": "ba76d7b9193c6d4396029641df392c9356ce9833",
    "size": 768,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/ingredient-list-mod-sort-order.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/ingredient-list-mod-sort-order.ini"
   },
   {
    "path": "config/jei/client/ingredient-list-type-sort-order.ini",
    "sha1": "5a4b10bb30485c6a516f2efb6dcf308e2af92505",
    "size": 111,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/ingredient-list-type-sort-order.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/ingredient-list-type-sort-order.ini"
   },
   {
    "path": "config/jei/client/recipe-category-sort-order.ini",
    "sha1": "ca157db71c29291aeca2d6941c68ae1de0ce2359",
    "size": 479,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/recipe-category-sort-order.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/recipe-category-sort-order.ini"
   },
   {
    "path": "config/jei/client/default/jei-client.ini",
    "sha1": "4920613ec2328b4b11b2fc10427c6ad4ae302d17",
    "size": 16999,
    "policy": "once",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/default/jei-client.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/default/jei-client.ini"
   },
   {
    "path": "config/jei/client/default/jei-colors.ini",
    "sha1": "1044f6310eb4e62253c9d9e1ba3a9313599b310e",
    "size": 1655,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/default/jei-colors.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/default/jei-colors.ini"
   },
   {
    "path": "config/jei/client/default/jei-debug.ini",
    "sha1": "d02dc7d7cf1c8ced3ef1f9253a0bbadb6580d56d",
    "size": 1174,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/default/jei-debug.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/default/jei-debug.ini"
   },
   {
    "path": "config/jei/client/default/jei-mod-id-format.ini",
    "sha1": "6106cc9c99906ea9da4854730887379ec1e8b256",
    "size": 863,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/jei/client/default/jei-mod-id-format.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/jei/client/default/jei-mod-id-format.ini"
   },
   {
    "path": "config/mezz_config/client/default/settings.ini",
    "sha1": "37c6c10d605efbf78119e1fea0d6d0b06ba9ca77",
    "size": 1452,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mezz_config/client/default/settings.ini"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mezz_config/client/default/settings.ini"
   },
   {
    "path": "config/mob-ai-tweaks/general_config.txt",
    "sha1": "9b22e32c3af280f17de53fff577d39c14cf753e2",
    "size": 6275,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/general_config.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/general_config.txt"
   },
   {
    "path": "config/mob-ai-tweaks/blacklists/allay_weapons.txt",
    "sha1": "12aa98a6cba97b1f3b9399b9de23d5b5350c6ed8",
    "size": 108,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/blacklists/allay_weapons.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/blacklists/allay_weapons.txt"
   },
   {
    "path": "config/mob-ai-tweaks/blacklists/hostiles_that_can_sit.txt",
    "sha1": "fc44c732f16a35454cf479748ed000b145875843",
    "size": 116,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/blacklists/hostiles_that_can_sit.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/blacklists/hostiles_that_can_sit.txt"
   },
   {
    "path": "config/mob-ai-tweaks/blacklists/modded_bows_and_crossbows.txt",
    "sha1": "89153841bd99ac8e222196a2e4c06afcd89196aa",
    "size": 305,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/blacklists/modded_bows_and_crossbows.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/blacklists/modded_bows_and_crossbows.txt"
   },
   {
    "path": "config/mob-ai-tweaks/client/hostiles_visual_sit_height_offset.txt",
    "sha1": "5344f837622e3cbe2890a69cc7c7f2caccac50e7",
    "size": 184,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/client/hostiles_visual_sit_height_offset.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/client/hostiles_visual_sit_height_offset.txt"
   },
   {
    "path": "config/mob-ai-tweaks/ranged_mobs/mob_secondary_weapons.txt",
    "sha1": "77687680e35e6fd6e6e07472aa19bcec012b4584",
    "size": 306,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/ranged_mobs/mob_secondary_weapons.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/ranged_mobs/mob_secondary_weapons.txt"
   },
   {
    "path": "config/mob-ai-tweaks/ranged_mobs/override_attack_intervals.txt",
    "sha1": "a85991a75a42ab162d1c5c21b35b8cae0ff57a65",
    "size": 315,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/ranged_mobs/override_attack_intervals.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/ranged_mobs/override_attack_intervals.txt"
   },
   {
    "path": "config/mob-ai-tweaks/sniffer/item_to_biome.txt",
    "sha1": "078ab5852866098268b9bfd7f2232afa3aea1e8b",
    "size": 698,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/sniffer/item_to_biome.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/sniffer/item_to_biome.txt"
   },
   {
    "path": "config/mob-ai-tweaks/whitelists/enabled_enchantments_from_mod.txt",
    "sha1": "9a35f3b39c5a7da65bb58e423b66056c327d6584",
    "size": 259,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/whitelists/enabled_enchantments_from_mod.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/whitelists/enabled_enchantments_from_mod.txt"
   },
   {
    "path": "config/mob-ai-tweaks/whitelists/seats_hostiles_can_escape.txt",
    "sha1": "9fd8db27c33d025433d2f77d8bc55e8c45132a1b",
    "size": 200,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mob-ai-tweaks/whitelists/seats_hostiles_can_escape.txt"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mob-ai-tweaks/whitelists/seats_hostiles_can_escape.txt"
   },
   {
    "path": "config/mobplayeranimator/client.json5",
    "sha1": "3fe7687006e73a1cff298b810799d74f6a02faa8",
    "size": 1616,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/mobplayeranimator/client.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/mobplayeranimator/client.json5"
   },
   {
    "path": "config/simplyswords/compatibility.toml",
    "sha1": "5040fe9878b3effc19a554a449de633aed6dd0cf",
    "size": 11974,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/compatibility.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/compatibility.toml"
   },
   {
    "path": "config/simplyswords/gem_powers.toml",
    "sha1": "568e9210b1e95509d9d8ff2639f6d64502a7a02a",
    "size": 3651,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/gem_powers.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/gem_powers.toml"
   },
   {
    "path": "config/simplyswords/general.toml",
    "sha1": "d2fefc65cc6bb3fde306b657918babb64b2cf538",
    "size": 873,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/general.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/general.toml"
   },
   {
    "path": "config/simplyswords/gui.toml",
    "sha1": "69205c83e7995a6e5c7f0722da1b85d9e808430e",
    "size": 106,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/gui.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/gui.toml"
   },
   {
    "path": "config/simplyswords/loot.toml",
    "sha1": "06ae15d9c0b56021316983f0ef82f5c64a4e152b",
    "size": 1314,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/loot.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/loot.toml"
   },
   {
    "path": "config/simplyswords/status_effects.toml",
    "sha1": "acad40876fdc4838448733d488bd5fe6031984cc",
    "size": 85,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/status_effects.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/status_effects.toml"
   },
   {
    "path": "config/simplyswords/unique_effects.toml",
    "sha1": "8103096cd41be491bb2e256c0510191c536b9f06",
    "size": 16376,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/unique_effects.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/unique_effects.toml"
   },
   {
    "path": "config/simplyswords/weapon_attributes.toml",
    "sha1": "3d94fbb2bac9951c2e067f38d5cdd81c42f7eab2",
    "size": 4777,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplyswords/weapon_attributes.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplyswords/weapon_attributes.toml"
   },
   {
    "path": "config/simplytooltips/config.toml",
    "sha1": "e97dfa580a08b305de4470027b69d28ba2862584",
    "size": 342,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/simplytooltips/config.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/simplytooltips/config.toml"
   },
   {
    "path": "config/smartvillagers/config.toml",
    "sha1": "68c0ce055409003017574950425610e14e7f7f80",
    "size": 2886,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/smartvillagers/config.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/smartvillagers/config.toml"
   },
   {
    "path": "config/sound_physics_remastered/occlusion.properties",
    "sha1": "63e8843f243c38bc7aa44d99ce4f562991890350",
    "size": 4831,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sound_physics_remastered/occlusion.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sound_physics_remastered/occlusion.properties"
   },
   {
    "path": "config/sound_physics_remastered/reflectivity.properties",
    "sha1": "95feb43eb67757038518212b08739cb39bb9763e",
    "size": 4713,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sound_physics_remastered/reflectivity.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sound_physics_remastered/reflectivity.properties"
   },
   {
    "path": "config/sound_physics_remastered/sound_rates.properties",
    "sha1": "37b2c46d264fc880e365e28f920e0565fd896496",
    "size": 92830,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sound_physics_remastered/sound_rates.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sound_physics_remastered/sound_rates.properties"
   },
   {
    "path": "config/sound_physics_remastered/soundphysics.properties",
    "sha1": "d28f5f62aebcbe96ce0ad333b8cb8298776d20f8",
    "size": 5104,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/sound_physics_remastered/soundphysics.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/sound_physics_remastered/soundphysics.properties"
   },
   {
    "path": "config/soundattract/awareness.toml",
    "sha1": "628e1a60a558d3a3d6b9a4b5fae7c1e0a4bdddcc",
    "size": 633,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/awareness.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/awareness.toml"
   },
   {
    "path": "config/soundattract/debug_logging.toml",
    "sha1": "e60a87c7f7fe8a3e1993e2633fc5986175d41cdd",
    "size": 979,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/debug_logging.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/debug_logging.toml"
   },
   {
    "path": "config/soundattract/general.toml",
    "sha1": "451ed35b5b333dffd10fc395028a185be1a9dca2",
    "size": 62929,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/general.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/general.toml"
   },
   {
    "path": "config/soundattract/guns.toml",
    "sha1": "6429d1e6f6f2871fbe6a878aa56bd113aebeeb90",
    "size": 6622,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/guns.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/guns.toml"
   },
   {
    "path": "config/soundattract/integration.toml",
    "sha1": "5e1bcd73f5fe547dc6ffa116ff29fb0b37aab1b9",
    "size": 5384,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/integration.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/integration.toml"
   },
   {
    "path": "config/soundattract/living_wall.toml",
    "sha1": "e0291700cfd1042923f22cec1d316d7d6b12d7ce",
    "size": 5015,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/living_wall.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/living_wall.toml"
   },
   {
    "path": "config/soundattract/pathfinding.toml",
    "sha1": "81ecc4070e148c0b948cb9c277461687c7f29935",
    "size": 1116,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/pathfinding.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/pathfinding.toml"
   },
   {
    "path": "config/soundattract/performance.toml",
    "sha1": "c66c427f5431a8d99d5c938e940c6d9d00eb18be",
    "size": 2769,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/performance.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/performance.toml"
   },
   {
    "path": "config/soundattract/raid.toml",
    "sha1": "111408ace59b7411d6bc3ff353edfa44809dcad9",
    "size": 2743,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/raid.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/raid.toml"
   },
   {
    "path": "config/soundattract/scent.toml",
    "sha1": "89113b848c3182493af90aa6297b2a2da6c89cee",
    "size": 4965,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/scent.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/scent.toml"
   },
   {
    "path": "config/soundattract/stealth.toml",
    "sha1": "b2ae0841d4601cf926d3cfb4476aef51ba9980d0",
    "size": 9999,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/stealth.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/stealth.toml"
   },
   {
    "path": "config/soundattract/voice.toml",
    "sha1": "0145eebe1664291ffad7641f4af5ad8dc1b0b8a8",
    "size": 1291,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/soundattract/voice.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/soundattract/voice.toml"
   },
   {
    "path": "config/towns_and_towers/structure_enable_or_disable_new.json5",
    "sha1": "69fded703016a69d9451990d422682cdd3267eeb",
    "size": 3088,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/towns_and_towers/structure_enable_or_disable_new.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/towns_and_towers/structure_enable_or_disable_new.json5"
   },
   {
    "path": "config/towns_and_towers/structure_rarity_new.json5",
    "sha1": "9e1c0a0a380d2256a79ea6b2a6af45842e02e16e",
    "size": 1581,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/towns_and_towers/structure_rarity_new.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/towns_and_towers/structure_rarity_new.json5"
   },
   {
    "path": "config/villagertradingplus/villagertradingplus-1.0-config.json5",
    "sha1": "920ba2a06d5646e6f3c7a01a77323224e6e6fa9b",
    "size": 3092,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/villagertradingplus/villagertradingplus-1.0-config.json5"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/villagertradingplus/villagertradingplus-1.0-config.json5"
   },
   {
    "path": "config/voicechat/category-volumes.properties",
    "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
    "size": 46,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/voicechat/category-volumes.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/voicechat/category-volumes.properties"
   },
   {
    "path": "config/voicechat/player-volumes.properties",
    "sha1": "c77eeb6fb16c2844e9bbcf19667d30c9401212d5",
    "size": 44,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/voicechat/player-volumes.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/voicechat/player-volumes.properties"
   },
   {
    "path": "config/voicechat/translations.properties",
    "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
    "size": 1182,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/voicechat/translations.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/voicechat/translations.properties"
   },
   {
    "path": "config/voicechat/voicechat-client.properties",
    "sha1": "342d8c5b3dff8c0b2962b809a475426ff749740b",
    "size": 5149,
    "policy": "once",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/voicechat/voicechat-client.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/voicechat/voicechat-client.properties"
   },
   {
    "path": "config/voicechat/voicechat-server.properties",
    "sha1": "4d24b1dea6c3fe109ce7282637d3dc7e73ae4c49",
    "size": 3072,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/voicechat/voicechat-server.properties"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/voicechat/voicechat-server.properties"
   },
   {
    "path": "config/zombieawareness/ClientConfig.toml",
    "sha1": "70096de123aeab1ac5c4fcae5c6524f1dc7b77b7",
    "size": 107,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/zombieawareness/ClientConfig.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/zombieawareness/ClientConfig.toml"
   },
   {
    "path": "config/zombieawareness/Features.toml",
    "sha1": "0f3214f1570864f9fa7a2ff35b06d98ff521f5e5",
    "size": 1561,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/zombieawareness/Features.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/zombieawareness/Features.toml"
   },
   {
    "path": "config/zombieawareness/General.toml",
    "sha1": "9a3855ea3c69794681e97961e3939793256c90cf",
    "size": 2895,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/zombieawareness/General.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/zombieawareness/General.toml"
   },
   {
    "path": "config/zombieawareness/MobLists.toml",
    "sha1": "bdbd42334f2b382eebdad5c4535535b0522f7fd9",
    "size": 3136,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/zombieawareness/MobLists.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/zombieawareness/MobLists.toml"
   },
   {
    "path": "config/zombieawareness/PlayerRulesAndLists.toml",
    "sha1": "3d187d2dea0b82215b4f024dd18f61d59533fab8",
    "size": 408,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/config/zombieawareness/PlayerRulesAndLists.toml"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/config/zombieawareness/PlayerRulesAndLists.toml"
   },
   {
    "path": "emotes/67.emotecraft",
    "sha1": "ea3b802aca53290761d33daa17b30be6b17f10c7",
    "size": 54153,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/67.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/67.emotecraft"
   },
   {
    "path": "emotes/AMOGUS.emotecraft",
    "sha1": "4f59a60f6d73bd64ebd1d6711d28465c0241b618",
    "size": 1991759,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/AMOGUS.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/AMOGUS.emotecraft"
   },
   {
    "path": "emotes/Apologize on your knees.emotecraft",
    "sha1": "11fcee56b7c5bfa789f485f2622e53243ea5c614",
    "size": 57949,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Apologize%20on%20your%20knees.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Apologize%20on%20your%20knees.emotecraft"
   },
   {
    "path": "emotes/Beat Jock (Multiverse) (Friday Night Funkin).emotecraft",
    "sha1": "a0e1a54243b28f526fbeea1af5bca58c91ec2a6b",
    "size": 83118,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Beat%20Jock%20%28Multiverse%29%20%28Friday%20Night%20Funkin%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Beat%20Jock%20%28Multiverse%29%20%28Friday%20Night%20Funkin%29.emotecraft"
   },
   {
    "path": "emotes/Breakdance Flare.emotecraft",
    "sha1": "edd0947cd2ae5f7aac392fe2f8ea36ad812e0a7f",
    "size": 612862,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Breakdance%20Flare.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Breakdance%20Flare.emotecraft"
   },
   {
    "path": "emotes/ByeByeBye.emotecraft",
    "sha1": "8ca8e8cf20850643ad126921806ddba5f1037c6a",
    "size": 962755,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/ByeByeBye.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/ByeByeBye.emotecraft"
   },
   {
    "path": "emotes/California Girls (Dance).emotecraft",
    "sha1": "4fc061c7b5efab4d45265e13e34c8f0fcad163da",
    "size": 58305,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/California%20Girls%20%28Dance%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/California%20Girls%20%28Dance%29.emotecraft"
   },
   {
    "path": "emotes/Depression.emotecraft",
    "sha1": "0ce222c82a8c8f72e05109ab9b14ca9bb0fa58c4",
    "size": 52428,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Depression.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Depression.emotecraft"
   },
   {
    "path": "emotes/Family Guy Death.emotecraft",
    "sha1": "7f34fc7c2c75eb2e7f8c26e3b666287d65eeafe6",
    "size": 38103,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Family%20Guy%20Death.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Family%20Guy%20Death.emotecraft"
   },
   {
    "path": "emotes/Fight on penis swords.emotecraft",
    "sha1": "a4cc0ace4b28a2bd88b102359ceb8944ddf111ad",
    "size": 82255,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Fight%20on%20penis%20swords.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Fight%20on%20penis%20swords.emotecraft"
   },
   {
    "path": "emotes/Flying on the sword (Movement).emotecraft",
    "sha1": "9cb5d3adaca73f22fe66ca3153f3777648b2e50d",
    "size": 82069,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Flying%20on%20the%20sword%20%28Movement%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Flying%20on%20the%20sword%20%28Movement%29.emotecraft"
   },
   {
    "path": "emotes/Gang Torture Dance (Dance) (Multiverse) (JoJo).emotecraft",
    "sha1": "d9133cbb4bb28e9633550ee8938839743cc1fde7",
    "size": 89099,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Gang%20Torture%20Dance%20%28Dance%29%20%28Multiverse%29%20%28JoJo%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Gang%20Torture%20Dance%20%28Dance%29%20%28Multiverse%29%20%28JoJo%29.emotecraft"
   },
   {
    "path": "emotes/Get the Griddy.emotecraft",
    "sha1": "ad878eba46da76648515f1afbfde839afea35bad",
    "size": 3366,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Get%20the%20Griddy.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Get%20the%20Griddy.emotecraft"
   },
   {
    "path": "emotes/Hands behind the back.emotecraft",
    "sha1": "fc3fb254e65e185af9fc00018087c74dddd6b489",
    "size": 36512,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Hands%20behind%20the%20back.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Hands%20behind%20the%20back.emotecraft"
   },
   {
    "path": "emotes/Headpat.emotecraft",
    "sha1": "28f7b8fade7f4c7c324b93f9bb661cc272e2ce25",
    "size": 71756,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Headpat.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Headpat.emotecraft"
   },
   {
    "path": "emotes/Helicopter.emotecraft",
    "sha1": "6ee913a6db47c6beba8d7d12abe76c8cf5c0a467",
    "size": 164815,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Helicopter.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Helicopter.emotecraft"
   },
   {
    "path": "emotes/Hug.emotecraft",
    "sha1": "3f23147ad7b60d982e2658073e178affdb1ce6e3",
    "size": 73152,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Hug.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Hug.emotecraft"
   },
   {
    "path": "emotes/Jotaro Kujo Pose (Multiverse) (JoJo).emotecraft",
    "sha1": "9ad4dee02a47e30ea39b80fb78106cc4c207b32b",
    "size": 71420,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Jotaro%20Kujo%20Pose%20%28Multiverse%29%20%28JoJo%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Jotaro%20Kujo%20Pose%20%28Multiverse%29%20%28JoJo%29.emotecraft"
   },
   {
    "path": "emotes/Lay on side.emotecraft",
    "sha1": "506a8b13317ddb31f24e0e8ddc561584b9d5e2cb",
    "size": 53743,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Lay%20on%20side.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Lay%20on%20side.emotecraft"
   },
   {
    "path": "emotes/Lay on your belly.emotecraft",
    "sha1": "b6a69e810bae84b2530eb9cbdbd299f7dc416f65",
    "size": 59740,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Lay%20on%20your%20belly.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Lay%20on%20your%20belly.emotecraft"
   },
   {
    "path": "emotes/Lean on block.emotecraft",
    "sha1": "2b27587a2ce0ce17eff222f2e6dc612e8a54a7e0",
    "size": 77196,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Lean%20on%20block.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Lean%20on%20block.emotecraft"
   },
   {
    "path": "emotes/Leek_Left.emotecraft",
    "sha1": "623e2f555fdf55fbd8e438b9a08746b2b9854164",
    "size": 51648,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Leek_Left.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Leek_Left.emotecraft"
   },
   {
    "path": "emotes/Leek_Right.emotecraft",
    "sha1": "8b6c2828ec7e5b35219291db5c644370838d6a4f",
    "size": 52725,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Leek_Right.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Leek_Right.emotecraft"
   },
   {
    "path": "emotes/Lethal Company.emotecraft",
    "sha1": "8f9d9ac7f64f3a6b7d2fa110630ca529c37ddd02",
    "size": 149402,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Lethal%20Company.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Lethal%20Company.emotecraft"
   },
   {
    "path": "emotes/Lie with hands behind a head.emotecraft",
    "sha1": "8c22beb534dfd91a7653b5557ccd7e7c3727a46b",
    "size": 43865,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Lie%20with%20hands%20behind%20a%20head.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Lie%20with%20hands%20behind%20a%20head.emotecraft"
   },
   {
    "path": "emotes/Love.emotecraft",
    "sha1": "d38496ec4db94aeb87a1cc6bc79936e6fc61bed2",
    "size": 63423,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Love.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Love.emotecraft"
   },
   {
    "path": "emotes/Macarena (Dance).emotecraft",
    "sha1": "9754fde7eec6878b73dc91f2f56e22d1c19c9194",
    "size": 41712,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Macarena%20%28Dance%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Macarena%20%28Dance%29.emotecraft"
   },
   {
    "path": "emotes/Meditar.emotecraft",
    "sha1": "ae86b50bb8a3f657ac55dfab106b57155c109352",
    "size": 57836,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Meditar.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Meditar.emotecraft"
   },
   {
    "path": "emotes/Mouse-Sosisk.emotecraft",
    "sha1": "ab22b2d89227b8fa85395862fb0bce7fe62e757c",
    "size": 44600,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Mouse-Sosisk.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Mouse-Sosisk.emotecraft"
   },
   {
    "path": "emotes/OmniMan Thicc Sit Permanent.emotecraft",
    "sha1": "ea522325281b5ea2967a36ed5af7eef73ca83974",
    "size": 120492,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/OmniMan%20Thicc%20Sit%20Permanent.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/OmniMan%20Thicc%20Sit%20Permanent.emotecraft"
   },
   {
    "path": "emotes/PoPiPo.emotecraft",
    "sha1": "4051c9be115a9fc23b18e05a24209d4441e1ca8e",
    "size": 226653,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/PoPiPo.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/PoPiPo.emotecraft"
   },
   {
    "path": "emotes/PopularVibe.emotecraft",
    "sha1": "d5779f098f7b8e5dd1787876cef0bd8849dcfec5",
    "size": 167886,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/PopularVibe.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/PopularVibe.emotecraft"
   },
   {
    "path": "emotes/Proxima Creature.emotecraft",
    "sha1": "f0ded9fcd9a2a9395b5b0e00b8b0994d5e2b1db3",
    "size": 31307,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Proxima%20Creature.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Proxima%20Creature.emotecraft"
   },
   {
    "path": "emotes/Push-ups (Sport).emotecraft",
    "sha1": "4ea4e5e91d26302050fd95fc267c38e4e08271fa",
    "size": 67509,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Push-ups%20%28Sport%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Push-ups%20%28Sport%29.emotecraft"
   },
   {
    "path": "emotes/Rat Dance 1.2.emotecraft",
    "sha1": "52c0abe05f99f27e9e201832720e998d4c0003f5",
    "size": 75993,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Rat%20Dance%201.2.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Rat%20Dance%201.2.emotecraft"
   },
   {
    "path": "emotes/Rat Dance 1.2.wav",
    "sha1": "d398b03a4143adf11870c74a9e01bb16f05997fc",
    "size": 5225126,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Rat%20Dance%201.2.wav"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Rat%20Dance%201.2.wav"
   },
   {
    "path": "emotes/Sit on the throne.emotecraft",
    "sha1": "83c3cd079b32ce8240e716db5e505b0ddd8db40b",
    "size": 86100,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Sit%20on%20the%20throne.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Sit%20on%20the%20throne.emotecraft"
   },
   {
    "path": "emotes/Sit relaxed.emotecraft",
    "sha1": "c0258d5710ec41e1e90fb01001281402cd493024",
    "size": 102635,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Sit%20relaxed.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Sit%20relaxed.emotecraft"
   },
   {
    "path": "emotes/Sit suggestively.emotecraft",
    "sha1": "457d79af97e4b1636888c2209090a941d450e226",
    "size": 79327,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Sit%20suggestively.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Sit%20suggestively.emotecraft"
   },
   {
    "path": "emotes/Sitting by the campfire (Multiverse) (Dark Souls).emotecraft",
    "sha1": "db7b05ea451be43776031bbffa15bec0989946db",
    "size": 89883,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Sitting%20by%20the%20campfire%20%28Multiverse%29%20%28Dark%20Souls%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Sitting%20by%20the%20campfire%20%28Multiverse%29%20%28Dark%20Souls%29.emotecraft"
   },
   {
    "path": "emotes/Sitting legs out.emotecraft",
    "sha1": "e8400d1ef6cc59819244f45b822671e46c778e54",
    "size": 60698,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Sitting%20legs%20out.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Sitting%20legs%20out.emotecraft"
   },
   {
    "path": "emotes/Sobbing.emotecraft",
    "sha1": "57118f4c3a4acc9a7d28c38afd20356514373945",
    "size": 59249,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Sobbing.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Sobbing.emotecraft"
   },
   {
    "path": "emotes/Spin the sword.emotecraft",
    "sha1": "68d6a02bce47287180d1f236da7679c4c8fa39d7",
    "size": 86980,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Spin%20the%20sword.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Spin%20the%20sword.emotecraft"
   },
   {
    "path": "emotes/Stretch.emotecraft",
    "sha1": "c000c7f7a54dda0800ee8915b90a6511d729e6f3",
    "size": 35510,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Stretch.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Stretch.emotecraft"
   },
   {
    "path": "emotes/The Honored One (levitation).emotecraft",
    "sha1": "4360617e39a880cbf19922a35ce9e57d38ef09f7",
    "size": 1016290,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/The%20Honored%20One%20%28levitation%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/The%20Honored%20One%20%28levitation%29.emotecraft"
   },
   {
    "path": "emotes/Twerk (Dance).emotecraft",
    "sha1": "8735487a5665f4844485486532f8c629b47c6216",
    "size": 59234,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Twerk%20%28Dance%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Twerk%20%28Dance%29.emotecraft"
   },
   {
    "path": "emotes/Waltz (Dance) (1st Partner) (Paired emote).emotecraft",
    "sha1": "71ede200921c78b7324e47c598f4849747357c36",
    "size": 73010,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Waltz%20%28Dance%29%20%281st%20Partner%29%20%28Paired%20emote%29.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Waltz%20%28Dance%29%20%281st%20Partner%29%20%28Paired%20emote%29.emotecraft"
   },
   {
    "path": "emotes/Yamcha's death pose.emotecraft",
    "sha1": "99be8c6cd28616994ee9ee386922062fad0d336b",
    "size": 1018151,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/Yamcha%27s%20death%20pose.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/Yamcha%27s%20death%20pose.emotecraft"
   },
   {
    "path": "emotes/blow kiss.emotecraft",
    "sha1": "d7013a2742771c9f73c1d23eb43c5ae6c8e6c89d",
    "size": 268490,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/blow%20kiss.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/blow%20kiss.emotecraft"
   },
   {
    "path": "emotes/cool sit.emotecraft",
    "sha1": "b1e0ea87f4fcecaffccf19a5e9245dad1f13971b",
    "size": 32018,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/cool%20sit.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/cool%20sit.emotecraft"
   },
   {
    "path": "emotes/get griddy.emotecraft",
    "sha1": "561418a034dc939308e3a3061c0fe62f3734de98",
    "size": 697612,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/get%20griddy.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/get%20griddy.emotecraft"
   },
   {
    "path": "emotes/lean.emotecraft",
    "sha1": "cc7d586102cf2b5a2e35b2c59cfbac0ef144cc67",
    "size": 31008,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/lean.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/lean.emotecraft"
   },
   {
    "path": "emotes/skeleton shield meme.emotecraft",
    "sha1": "f3d2c1a25b0fae83b8971ebfc33007b53b56f003",
    "size": 2147007,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/skeleton%20shield%20meme.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/skeleton%20shield%20meme.emotecraft"
   },
   {
    "path": "emotes/stock dance.emotecraft",
    "sha1": "402303066a7dbe168a1e0fe9e78d09064ef57364",
    "size": 1809765,
    "policy": "always",
-   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/e26418a2728a2b6953d2a2a9f5419f065dc33e38/overrides/emotes/stock%20dance.emotecraft"
+   "url": "https://raw.githubusercontent.com/brandonyt1211/hiperfoco-pack/c376e78836004eb470f3b73c79f94584b6bde01c/overrides/emotes/stock%20dance.emotecraft"
   }
  ],
- "huella": "87f990eaec48597b66355f5c03a2a2c61d03b668"
+ "huella": "3ee9b94dfab3115623bbf7d43c6814922d930920"
 }
