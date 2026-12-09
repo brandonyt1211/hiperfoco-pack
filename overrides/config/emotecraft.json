@@ -1,0 +1,41 @@
+{
+  "config_version": 4,
+  "loadbuiltin": true,
+  "quark": false,
+  "dark": true,
+  "oldChooseWheel": false,
+  "perspective": true,
+  "default3rdPersonFront": false,
+  "showicon": true,
+  "enableNSFW": false,
+  "alwaysOpenScreen": true,
+  "debug": true,
+  "validate": false,
+  "validationThreshold": 8.0,
+  "emotesFolderOnLogicalServer": false,
+  "emotesDirectory": "emotes",
+  "autoFixEmoteStop": true,
+  "alwaysValidateEmote": false,
+  "playersafety": true,
+  "stopthreshold": 0.99663067,
+  "yratio": 0.75,
+  "showHiddenConfig": false,
+  "neverRemoveBadIcon": false,
+  "exportBuiltin": false,
+  "hideWarning": false,
+  "fastmenu": {
+    "0": {
+      "4": "966032ce-0000-0000-0000-000000000000",
+      "5": "0c4e83db-9165-4faf-b587-8bf886e98720",
+      "6": "1fac5d45-0000-0000-0000-000000000000",
+      "7": "f9f6669d-f1b3-4170-8bc5-475a9a600439"
+    }
+  },
+  "keys": {},
+  "crouchCancel": {
+    "966032ce-0000-0000-0000-000000000000": false,
+    "f9f6669d-f1b3-4170-8bc5-475a9a600439": false,
+    "1fac5d45-0000-0000-0000-000000000000": false,
+    "0c4e83db-9165-4faf-b587-8bf886e98720": false
+  }
+}

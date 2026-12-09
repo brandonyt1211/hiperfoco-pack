@@ -1,0 +1,25 @@
+{
+  "name": "Hiperfoco",
+  "minecraft": "1.20.1",
+  "loader": {
+    "version": "0.20.1",
+    "profileId": "fabric-loader-0.20.1-1.20.1"
+  },
+  "server": {
+    "name": "Hiperfoco",
+    "address": "luminis.dathost.net:17086"
+  },
+  "ramDefaultGB": 8,
+  "profile": {
+    "key": "hiperfoco",
+    "name": "Hiperfoco"
+  },
+  "soloUnaVez": [
+    "config/fzzy_config/keybinds.toml",
+    "config/jei/client/default/jei-client.ini",
+    "config/sodium-options.json",
+    "config/voicechat/voicechat-client.properties",
+    "options.txt",
+    "servers.dat"
+  ]
+}

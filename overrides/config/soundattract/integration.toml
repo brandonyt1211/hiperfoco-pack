@@ -1,0 +1,128 @@
+#Settings for other mod integrations
+[integration]
+	enableQuantifiedIntegration = true
+	enableSmartBrainLibIntegration = true
+	enableCustomNpcsIntegration = true
+	enableQuantifiedCacheIntegration = true
+	#Range: 0 ~ 65536
+	quantifiedCacheMemoryLimitMB = 256
+	disableQuantifiedCacheOnMemoryPressure = true
+	triggerQuantifiedCacheCleanupOnMemoryPressure = true
+	enableQuantifiedSoundScoreSliceCache = true
+	quantifiedSoundScoreSliceCachePersistent = false
+	#Range: 1 ~ 72000
+	quantifiedSoundScoreSliceCacheTtlTicks = 20
+	#Range: 64 ~ 1000000
+	quantifiedSoundScoreSliceCacheMaxEntries = 4096
+
+[enhanced_ai_inspired]
+	enableBlockBreaking = false
+	#Range: -1.0 ~ 100.0
+	blockBreakingTimeMultiplier = 1.5
+	blockBreakingToolOnly = false
+	blockBreakingProperToolOnly = false
+	enableTeleportToSound = false
+	#Range: 0.0 ~ 1.0
+	teleportChance = 0.35
+	#Range: 0 ~ 72000
+	teleportCooldownTicks = 300
+	#Entity type tag for mobs that can teleport another mob toward a sound.
+	teleportCanTeleportTag = "soundattract:mobs/teleport_to_target/can_teleport"
+	#Entity type tag for mobs that may be teleported toward a sound.
+	teleportCanBeTeleportedTag = "soundattract:mobs/teleport_to_target/can_be_teleported"
+	#Enable special AI: mobs with the specified tag can pick up another mob and throw it toward the sound location.
+	enablePickUpAndThrowToSound = false
+	#Chance [0..1] for a thrower mob to attempt the pick-up-and-throw behavior.
+	#Range: 0.0 ~ 1.0
+	pickUpChance = 0.05
+	#Cooldown (in ticks) after a throw action.
+	#Range: 0 ~ 72000
+	pickUpCooldownTicks = 600
+	#Minimum distance from the sound for the mob to consider picking up a target.
+	#Range: 0 ~ 1024
+	pickUpMinDistanceToPickUp = 5
+	#Max distance to the sound within which the mob will release/throw the picked-up mob.
+	#Range: 0 ~ 1024
+	pickUpMaxDistanceToThrow = 24
+	#Speed modifier applied to the mob while approaching the pick-up target.
+	#Range: 0.0 ~ 10.0
+	pickUpSpeedModifier = 1.25
+	#Entity type tag for mobs that can pick up and throw another mob.
+	pickUpCanPickUpTag = "soundattract:mobs/pick_up_and_throw/can_pick_up"
+	#Entity type tag for mobs that may be picked up and thrown.
+	pickUpCanBePickedUpTag = "soundattract:mobs/pick_up_and_throw/can_be_picked_up"
+	#Enable XRAY targeting compat: mobs in the apply_xray tag can detect players through walls up to a configured range.
+	enableXrayTargeting = false
+	#EntityType tag used to decide which mobs can have XRAY detection. Defaults to EnhancedAI's tag.
+	xrayApplyTag = "enhancedai:mobs/targeting/apply_xray"
+	#Require the mob to also be in the Better Nearby Targeting tag to apply XRAY (mirrors EnhancedAI behavior).
+	xrayRequireBetterNearby = false
+	#EntityType tag for Better Nearby Targeting. Used only if xrayRequireBetterNearby is true.
+	xrayBetterNearbyTag = "enhancedai:mobs/targeting/better_nearby_targeting"
+	#Minimum XRAY follow range (blocks) for fallback when EnhancedAI is not present. 0..128
+	#Range: 0 ~ 128
+	xrayMinRange = 16
+	#Maximum XRAY follow range (blocks). 0 disables XRAY fallback.
+	#Range: 0 ~ 128
+	xrayMaxRange = 24
+	#Chance [0..1] for a mob in the XRAY tag to get the XRAY range (fallback when EnhancedAI is not present).
+	#Range: 0.0 ~ 1.0
+	xrayChance = 0.5
+
+[relentless_undead_inspired]
+	enableRelentlessClimbing = false
+	relentlessEligibleMobs = ["minecraft:zombie", "minecraft:husk", "minecraft:drowned"]
+	zombiesIgnoreHeight = false
+	zombiesCanStack = true
+	#Range: 0.0 ~ 10.0
+	zombieFallDamageMultiplier = 0.5
+
+[immersive_melodies]
+	#Enable integration with Immersive Melodies: playing instruments attracts mobs.
+	enableImmersiveMelodiesIntegration = true
+	#How often (in ticks) to check if a player is playing an instrument. A higher value reduces overhead and increases the gap in the sound trail.
+	#Range: 1 ~ 1200
+	immersiveMelodiesPollInterval = 40
+	#Default attraction range for instruments.
+	#Range: 0.0 ~ 512.0
+	immersiveMelodiesDefaultRange = 48.0
+	#Default weight for instruments.
+	#Range: 0.0 ~ 100.0
+	immersiveMelodiesDefaultWeight = 30.0
+	#List of instrument item IDs and their weight multipliers (e.g. 'immersive_melodies:drum:2.0').
+	immersiveMelodiesInstrumentMultipliers = ["immersive_melodies:drum:1.5"]
+	#List of melody IDs and their custom range:weight (e.g. 'immersive_melodies:test_melody:32.0:3.0').
+	immersiveMelodiesMelodyOverrides = []
+
+[spoiled]
+	enableSpoiledFoodScent = true
+	#Range: 0.0 ~ 100.0
+	spoiledFoodOdorPerItem = 1.0
+
+[tough_as_nails]
+	enableToughAsNailsIntegration = true
+	#Range: 1 ~ 24000
+	toughAsNailsPollIntervalTicks = 40
+	temperatureScentMultipliers = ["ICY;0.75", "COLD;0.90", "NEUTRAL;1.00", "WARM;1.20", "HOT;1.50"]
+	#Range: 0.0 ~ 100.0
+	hyperthermiaScentMultiplier = 1.4
+	#Range: 0.0 ~ 100.0
+	hyperthermiaSoundMultiplier = 1.15
+	#Range: 0.0 ~ 100.0
+	thirstScentMultiplierAtEmpty = 1.25
+	#Range: 0.0 ~ 100.0
+	thirstSoundMultiplierAtEmpty = 1.1
+	#Range: 0.0 ~ 100.0
+	woolArmorSoundMultiplierPerPiece = 0.92
+	#Range: 0.0 ~ 100.0
+	woolArmorMinimumSoundMultiplier = 0.7
+	#Range: 0.0 ~ 100.0
+	woolWarmScentMultiplierPerPiece = 1.05
+	#Range: 0.0 ~ 100.0
+	woolHotScentMultiplierPerPiece = 1.1
+	#Range: 0.0 ~ 100.0
+	woolHeatMaximumScentMultiplier = 1.6
+	#Range: 0.0 ~ 100.0
+	leafArmorScentMultiplierPerPiece = 0.97
+	#Range: 0.0 ~ 100.0
+	leafArmorMinimumScentMultiplier = 0.9

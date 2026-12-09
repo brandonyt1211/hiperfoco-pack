@@ -1,0 +1,72 @@
+{
+ "https://mediafilez.forgecdn.net/files/4983/906/DungeonsArise-1.20.x-2.1.58-fabric-release.jar": {
+  "archivo": "DungeonsArise-1.20.x-2.1.58-fabric-release.jar",
+  "sha1": "9a10b4e3b7b3f69bd9a2ff1560fe0a22d87d9f09",
+  "sha512": "4531edd9a1b6f2f592ec6fd76febbf5f183fd230c271a8c650e8eef8a390ded734ab641a57d309b0334cb5d203eeed86523c8b1f6ae3737b5771f5e26af52822",
+  "size": 9189206,
+  "modIds": [
+   "dungeons_arise"
+  ],
+  "modrinthProyecto": null
+ },
+ "https://mediafilez.forgecdn.net/files/5351/581/Structory_1.20.x_v1.3.5.jar": {
+  "archivo": "Structory_1.20.x_v1.3.5.jar",
+  "sha1": "88c1d90ac79c98a50e3e4bd3a93c70431c716dd5",
+  "sha512": "e583bb081bea1c8638deffae5c12b3548f86651641dd78f2655ccca78b2658dd5847db2bd9081e913b8755818de2e15501dd24963d8f6f67ebabc155e4fc94ff",
+  "size": 1286460,
+  "modIds": [
+   "structory"
+  ],
+  "modrinthProyecto": null
+ },
+ "https://mediafilez.forgecdn.net/files/5654/969/SmartBrainLib-fabric-1.20.1-1.15.jar": {
+  "archivo": "SmartBrainLib-fabric-1.20.1-1.15.jar",
+  "sha1": "6abaa9601d02c9941134fa310a7a3665d9bad285",
+  "sha512": "46b3c3bacee55e371d3d64630e35411bf7184fc164bde05150348a8a6d444b47c09aaa3dc2aea442da5166ed40ed4c2f21e932346c9317eebd6898024e325169",
+  "size": 359760,
+  "modIds": [
+   "smartbrainlib"
+  ],
+  "modrinthProyecto": null
+ },
+ "https://mediafilez.forgecdn.net/files/7147/929/sophisticatedbackpacks-1.20.1-3.23.4.5.110.jar": {
+  "archivo": "sophisticatedbackpacks-1.20.1-3.23.4.5.110.jar",
+  "sha1": "a4f49de0f9df379cb151dde440467b90e8923724",
+  "sha512": "d222bf86d2a29fa11925b5df9ab6cc5301025777884058bd4fab1e7f8154a040581951ceaa3a3b8815ad4f6ba849fc37ad956f3dc0e90b57681c5cd6e949336b",
+  "size": 986101,
+  "modIds": [
+   "sophisticatedbackpacks"
+  ],
+  "modrinthProyecto": null
+ },
+ "https://mediafilez.forgecdn.net/files/7341/57/sophisticatedcore-1.20.1-1.2.7.15.166.jar": {
+  "archivo": "sophisticatedcore-1.20.1-1.2.7.15.166.jar",
+  "sha1": "3d32bdf672b33b90ac38dc9572f9af6a6afae82e",
+  "sha512": "e88bf754373fc3291eabde732bdecaadd7bf50f0cb14b5ac88cb1e5645e25ff37378021f9feac05dcc5a8d8eb56787b57e7f4c8877d7602d5cb91e65a38ee004",
+  "size": 2858683,
+  "modIds": [
+   "sophisticatedcore"
+  ],
+  "modrinthProyecto": null
+ },
+ "https://mediafilez.forgecdn.net/files/8832/852/mobs_of_mythology-fabric-3.1.0.jar": {
+  "archivo": "mobs_of_mythology-fabric-3.1.0.jar",
+  "sha1": "dc62a223079c0f8310aae7fc76c94faaddb95883",
+  "sha512": "cfc4e658ed1c21bf1b2730a16a8c3112cf0dbdfdc1441e8c2543244a0b7421bfb886643dbe99d1a1032a0b56de066102a22db7409db6dd2f0fa530c662722481",
+  "size": 1223369,
+  "modIds": [
+   "mobs_of_mythology"
+  ],
+  "modrinthProyecto": null
+ },
+ "https://mediafilez.forgecdn.net/files/9037/916/quantified%20api-omni-2.2.4.jar": {
+  "archivo": "quantified api-omni-2.2.4.jar",
+  "sha1": "b0da726a7b5d6729102d26c219b2187945df0d4c",
+  "sha512": "d5ff4ea02f3b8ec9b8db850dab1e576f2e74d41e6b4d4bd4c75f75bb3f3f57e66bbc0e2c85ee0f1ec18f7deecaec404309be818321f996132a2b588432846fba",
+  "size": 9578100,
+  "modIds": [
+   "quantified"
+  ],
+  "modrinthProyecto": null
+ }
+}

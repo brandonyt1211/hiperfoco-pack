@@ -1,0 +1,13 @@
+version:3465
+lang:es_cl
+resourcePacks:["vanilla","fabric","file/FreshAnimations_v1.11.2_1.20.zip"]
+incompatibleResourcePacks:[]
+guiScale:0
+renderDistance:12
+simulationDistance:10
+maxFps:144
+graphicsMode:1
+skipMultiplayerWarning:true
+joinedFirstServer:true
+onboardAccessibility:false
+tutorialStep:none

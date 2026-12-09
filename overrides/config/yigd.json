@@ -1,0 +1,21 @@
+{
+  "extraFeatures": {
+    "graveKeys": {
+      "enabled": true,
+      "rebindable": true,
+      "required": false,
+      "receiveOnRespawn": true,
+      "obtainableFromGui": false,
+      "targeting": "PLAYER_GRAVE"
+    },
+    "deathScroll": {
+      "enabled": true,
+      "rebindable": true,
+      "receiveOnRespawn": true,
+      "clickFunction": "TELEPORT_TO_LOCATION",
+      "consumeOnUse": true,
+      "useTime": 0,
+      "useCooldown": 0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Contiene un token del editor web de Resourceful Config: nunca subir
+overrides/config/resourceful-config-web.json

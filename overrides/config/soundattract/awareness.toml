@@ -1,0 +1,33 @@
+[awareness_hud]
+	enabled = false
+	#Range: 0.5 ~ 2.0
+	scale = 1.0
+	#Range: 40 ~ 255
+	opacity = 190
+	anchor = "AIR_LEVEL"
+	#Allowed Values: BOTTOM_LEFT, BOTTOM_RIGHT
+	position = "BOTTOM_LEFT"
+	#Range: 0 ~ 4096
+	offsetX = 0
+	#Range: 0 ~ 4096
+	offsetY = 0
+	reducedAnimation = false
+	showVisibility = true
+	showEnvironmentalNoise = true
+	showScent = true
+	showWindShield = true
+
+[mob_alerts]
+	enabled = true
+	#Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Range: 0.0 ~ 4.0
+	heightOffset = 0.45
+	#Range: 1.0 ~ 48.0
+	maxDistance = 48.0
+	showProximity = true
+	showDetected = true
+	showNearMiss = true
+	showScent = true
+	showRaid = true
+	showOther = true

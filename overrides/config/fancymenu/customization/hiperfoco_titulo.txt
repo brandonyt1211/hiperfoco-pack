@@ -1,0 +1,321 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796769705952
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = slideshow
+  instance_identifier = hf_fondo_presentacion
+  show_background = true
+  slideshow_name = hiperfoco
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+decoration_overlay {
+  overlay_type = fireflies
+  instance_identifier = hf_luciernagas
+  firefly_follow_mouse = true
+  firefly_color_hex = #FFE08A
+}
+
+element {
+  element_type = image
+  instance_identifier = hf_panel
+  source = [source:local]/config/fancymenu/assets/menu_panel.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  x = 0
+  y = 0
+  width = 230
+  height = %guiheight%
+  anchor_point = top-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 2.2
+}
+
+element {
+  element_type = image
+  instance_identifier = hf_logo
+  source = [source:local]/config/fancymenu/assets/hiperfoco_logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  x = 18
+  y = -78
+  width = 176
+  height = 42
+  anchor_point = mid-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.15
+  enable_parallax = true
+  parallax_intensity_x = 0.04
+  parallax_intensity_y = 0.04
+}
+
+element {
+  element_type = image
+  instance_identifier = hf_linea
+  source = [source:local]/config/fancymenu/assets/menu_linea.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  x = 26
+  y = -50
+  width = 160
+  height = 1
+  anchor_point = mid-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.3
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = hf_jugar
+  button_element_executable_block_identifier = hf_jugar_bloque
+  [executable_block:hf_jugar_bloque][type:generic] = [executables:hf_jugar_accion;]
+  [executable_action_instance:hf_jugar_accion][action_type:joinserver] = luminis.dathost.net:17086
+  label = ▶  JUGAR
+  hoverlabel = §e▶  JUGAR
+  description = Entra directo al servidor Hiperfoco
+  backgroundnormal = [source:local]/config/fancymenu/assets/menu_boton.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/menu_boton_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/menu_boton_inactivo.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/menu_hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/menu_click.ogg
+  hover_sound = [source:local]/config/fancymenu/assets/menu_hover.ogg
+  click_sound = [source:local]/config/fancymenu/assets/menu_click.ogg
+  label_hover_color = #FFE27A
+  label_shadow = true
+  label_scale = 1.0
+  underline_label_on_hover = false
+  transparent_background = false
+  navigatable = true
+  x = 18
+  y = -28
+  width = 176
+  height = 26
+  anchor_point = mid-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.35
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = hf_config
+  button_element_executable_block_identifier = hf_config_bloque
+  [executable_block:hf_config_bloque][type:generic] = [executables:hf_config_accion;]
+  [executable_action_instance:hf_config_accion][action_type:opengui] = options_screen
+  label = ⚙  CONFIGURACIÓN
+  hoverlabel = §e⚙  CONFIGURACIÓN
+  description = Video, sonido, controles y más
+  backgroundnormal = [source:local]/config/fancymenu/assets/menu_boton.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/menu_boton_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/menu_boton_inactivo.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/menu_hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/menu_click.ogg
+  hover_sound = [source:local]/config/fancymenu/assets/menu_hover.ogg
+  click_sound = [source:local]/config/fancymenu/assets/menu_click.ogg
+  label_hover_color = #FFE27A
+  label_shadow = true
+  label_scale = 1.0
+  underline_label_on_hover = false
+  transparent_background = false
+  navigatable = true
+  x = 18
+  y = 4
+  width = 176
+  height = 26
+  anchor_point = mid-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.45
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = hf_salir
+  button_element_executable_block_identifier = hf_salir_bloque
+  [executable_block:hf_salir_bloque][type:generic] = [executables:hf_salir_accion;]
+  [executable_action_instance:hf_salir_accion][action_type:quitgame] = quit
+  label = ✖  SALIR
+  hoverlabel = §e✖  SALIR
+  description = Cierra Minecraft
+  backgroundnormal = [source:local]/config/fancymenu/assets/menu_boton.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/menu_boton_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/menu_boton_inactivo.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 5
+  hoversound = [source:local]/config/fancymenu/assets/menu_hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/menu_click.ogg
+  hover_sound = [source:local]/config/fancymenu/assets/menu_hover.ogg
+  click_sound = [source:local]/config/fancymenu/assets/menu_click.ogg
+  label_hover_color = #FFE27A
+  label_shadow = true
+  label_scale = 1.0
+  underline_label_on_hover = false
+  transparent_background = false
+  navigatable = true
+  x = 18
+  y = 36
+  width = 176
+  height = 26
+  anchor_point = mid-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.55
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = hf_estado
+  source = §7Servidor Hiperfoco%n%{"placeholder":"serverstatus","values":{"ip":"luminis.dathost.net:17086"}} §8· §f{"placeholder":"serverplayercount","values":{"ip":"luminis.dathost.net:17086"}} §7jugadores
+  source_mode = direct
+  scale = 1.0
+  auto_line_wrapping = true
+  interactable = false
+  x = 20
+  y = 68
+  width = 190
+  height = 24
+  anchor_point = mid-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.7
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = hf_version
+  source = §8Hiperfoco · Minecraft 1.20.1
+  source_mode = direct
+  scale = 1.0
+  auto_line_wrapping = true
+  interactable = false
+  x = 8
+  y = -4
+  width = 220
+  height = 10
+  anchor_point = bottom-left
+  sticky_anchor = true
+  stay_on_screen = false
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.8
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_playdemo_button
+  is_hidden = true
+}
