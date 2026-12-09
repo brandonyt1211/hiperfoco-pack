@@ -106,6 +106,7 @@ class Linea:
         self.proyecto = None     # modrinth: slug o id del proyecto
         self.version = None      # modrinth: id o numero de version (None = la ultima)
         self.auto = False        # agregada sola como dependencia
+        self.lado = None         # 'cliente' = el servidor no la instala
         self.resultado = None    # dict con lo resuelto
         s = texto.strip()
         if not s:
@@ -114,6 +115,9 @@ class Linea:
             self.tipo = 'comentario'
             return
         s = re.split(r'\s#', s, maxsplit=1)[0].strip()
+        if re.search(r'\s@cliente$', s):
+            self.lado = 'cliente'
+            s = re.sub(r'\s+@cliente$', '', s)
         if '->' in s:
             s, destino = s.split('->', 1)
             s, destino = s.strip(), destino.strip().replace('\\', '/')
@@ -378,7 +382,7 @@ def resolver_directos(lineas, lock):
 def archivos_extra(repo, commit):
     out = []
     base = os.path.join(RAIZ, 'extra')
-    for carpeta in ('mods', 'resourcepacks', 'shaderpacks'):
+    for carpeta, destino, lado in (('mods', 'mods', None), ('mods-cliente', 'mods', 'cliente'), ('resourcepacks', 'resourcepacks', None), ('shaderpacks', 'shaderpacks', None)):
         d = os.path.join(base, carpeta)
         if not os.path.isdir(d):
             continue
@@ -388,9 +392,12 @@ def archivos_extra(repo, commit):
                 continue
             datos = open(full, 'rb').read()
             rel = f'extra/{carpeta}/{fn}'
-            out.append({'path': f'{carpeta}/{fn}', 'sha1': hashlib.sha1(datos).hexdigest(),
-                        'sha512': hashlib.sha512(datos).hexdigest(), 'size': len(datos),
-                        'urls': [raw_url(repo, commit, rel)], 'nombre': fn})
+            e = {'path': f'{destino}/{fn}', 'sha1': hashlib.sha1(datos).hexdigest(),
+                 'sha512': hashlib.sha512(datos).hexdigest(), 'size': len(datos),
+                 'urls': [raw_url(repo, commit, rel)], 'nombre': fn}
+            if lado:
+                e['lado'] = lado
+            out.append(e)
     return out
 
 
@@ -445,6 +452,8 @@ def escribir_mods(ruta, lineas):
         url = l.resultado.get('canonico', l.url)
         if l.destino:
             url += f' -> {l.destino}'
+        if l.lado:
+            url += ' @cliente'
         out.append(f'{url}  # {l.resultado["comentario"]}')
     nuevo = '\n'.join(out).rstrip('\n') + '\n'
     viejo = open(ruta, encoding='utf-8', newline='').read()  # tal cual, con saltos de Windows si los tiene
@@ -459,7 +468,7 @@ def huella(m):
     contenido = {
         'minecraft': m['minecraft'], 'loader': m['loader'], 'server': m['server'], 'profile': m['profile'],
         'ramDefaultGB': m['ramDefaultGB'], 'launcher': m.get('launcher'),
-        'files': [[f['path'], f['sha1'], f['size']] for f in m['files']],
+        'files': [[f['path'], f['sha1'], f['size'], f.get('lado')] for f in m['files']],
         'overrides': [[o['path'], o['sha1'], o['policy']] for o in m['overrides']],
     }
     return hashlib.sha1(json.dumps(contenido, sort_keys=True).encode()).hexdigest()
@@ -501,7 +510,13 @@ def main():
     resolver_modrinth(lineas, mc)
     agregadas = agregar_dependencias(lineas, mc, lock)
 
-    archivos = [l.resultado['archivo'] for l in lineas if l.tipo in ('modrinth', 'directo')]
+    archivos = []
+    for l in lineas:
+        if l.tipo in ('modrinth', 'directo'):
+            a_ = l.resultado['archivo']
+            if l.lado:
+                a_['lado'] = l.lado
+            archivos.append(a_)
     archivos += archivos_extra(args.repo, args.commit)
     vistos = {}
     for f in archivos:
