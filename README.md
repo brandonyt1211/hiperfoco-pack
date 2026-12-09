@@ -23,6 +23,18 @@ Al guardar, una GitHub Action (pestaña *Actions*) regenera `manifest.json` en 1
 
 Todo lo que esté en `overrides/` se copia a la carpeta del juego (`config/`, `emotes/`, `options.txt`, ...). Se reescribe en cada actualización, salvo lo listado en `soloUnaVez` de `pack.json` (opciones personales como `options.txt`, que solo se ponen la primera vez).
 
+## El servidor también se sincroniza
+
+El mod `Hiperfoco Sync` (en el servidor) lee este mismo repo cada vez que el servidor arranca: agrega, actualiza y quita mods, y si hubo cambios se reinicia solo una vez para cargarlos. Cada vez que cambies mods, reinicia el servidor desde el panel de DatHost.
+
+Para que un mod **no** se instale en el servidor (shaders, minimapa, etc.), agrega `@cliente` al final de su línea en `mods.txt`:
+
+```
+https://modrinth.com/mod/sodium  @cliente
+```
+
+Para un `.jar` propio solo de cliente, súbelo a `extra/mods-cliente/`.
+
 ## Qué toca el launcher
 
 Solo lo que él mismo instaló. Los mods que un jugador agregue por su cuenta no se borran ni se modifican.
@@ -34,7 +46,8 @@ Solo lo que él mismo instaló. Los mods que un jugador agregue por su cuenta no
 | `mods.txt` | lista de mods (lo único que normalmente editas) |
 | `pack.json` | nombre, versión de Minecraft/Fabric, servidor, RAM por defecto |
 | `overrides/` | configuraciones |
-| `extra/` | jars alojados aquí |
+| `extra/` | jars alojados aquí (`mods/`, `mods-cliente/`, `resourcepacks/`, `shaderpacks/`) |
+| `servidor/` | el mod Hiperfoco Sync para el servidor |
 | `manifest.json` | **generado**, no editar |
 | `mods.lock.json` | **generado**, huellas de links directos |
 | `launcher.json` | versión del `.exe` para que se actualice solo |
