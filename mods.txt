@@ -48,7 +48,6 @@ https://modrinth.com/mod/easy-npc/version/NQX6rbpn  # Easy NPC 7.22.2
 https://modrinth.com/mod/easy-npc-config-ui/version/50yytNgc  # Easy NPC: Config UI 7.22.2
 https://modrinth.com/mod/eating-animation/version/AqXSvu6M @cliente  # Eating Animation 1.9.61
 https://modrinth.com/mod/emotecraft/version/NFPdxMt9  # Emotecraft 2.2.7-b.build.50+1.20.1-fabric
-https://modrinth.com/mod/emotetweaks/version/iHqS2PKh  # EmoteTweaks 4.0.3.37+Fabric
 https://modrinth.com/mod/enchantment-descriptions/version/YWWrhjUf @cliente  # Enchantment Descriptions 17.1.21
 https://modrinth.com/mod/enderman-overhaul/version/4oiJql9P  # Enderman Overhaul 1.0.4
 https://modrinth.com/mod/enhanced-celestials/version/XVlIRb4H  # Enhanced Celestials 1.20.1-5.0.3.3-fabric
