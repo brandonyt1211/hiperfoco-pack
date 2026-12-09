@@ -15,7 +15,7 @@ concurrency:
 jobs:
   armar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -25,6 +25,31 @@ jobs:
 
       - name: Armar manifest.json
         run: python tools/armar_pack.py
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Guardar los jars ya revisados
+        uses: actions/cache@v4
+        with:
+          path: .cache-jars
+          key: jars-${{ github.run_id }}
+          restore-keys: jars-
+
+      - name: Verificar compatibilidad (dependencias y arranque de prueba)
+        env:
+          MENSAJE_COMMIT: ${{ github.event.head_commit.message }}
+        run: python tools/verificar_pack.py
+
+      - name: Subir el registro si falló
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: registro-arranque
+          path: arranque-prueba.log
+          if-no-files-found: ignore
 
       - name: Guardar el pack
         run: |

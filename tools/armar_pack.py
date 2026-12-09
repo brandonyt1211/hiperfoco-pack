@@ -201,16 +201,22 @@ def resolver_modrinth(lineas, mc):
     for t in trozos(ids, 80):
         for v in http_json(f'{API}/versions?ids=' + q(json.dumps(t))) or []:
             versiones[v['id']] = v
+    errores = []
     for l in pend:
-        if l.version and l.version in versiones:
-            v = versiones[l.version]
-        elif l.version:
-            v = http_json(f'{API}/project/{q(l.proyecto)}/version/{q(l.version)}')
-            if not v:
-                raise ErrorPack(f'mods.txt línea {l.num}: no encontré la versión «{l.version}» de «{l.proyecto}» en Modrinth')
-        else:
-            v = ultima_version(l.proyecto, mc)
-        l.resultado = {'version': v}
+        try:
+            if l.version and l.version in versiones:
+                v = versiones[l.version]
+            elif l.version:
+                v = http_json(f'{API}/project/{q(l.proyecto)}/version/{q(l.version)}')
+                if not v:
+                    raise ErrorPack(f'no encontré la versión «{l.version}» de «{l.proyecto}» en Modrinth')
+            else:
+                v = ultima_version(l.proyecto, mc)
+            l.resultado = {'version': v}
+        except ErrorPack as e:
+            errores.append(f'mods.txt línea {l.num}: {e}')
+    if errores:  # se avisan todos juntos para no corregir de a uno
+        raise ErrorPack('\n'.join(errores))
     proyectos = cargar_proyectos({l.resultado['version']['project_id'] for l in pend})
     for l in pend:
         v = l.resultado['version']

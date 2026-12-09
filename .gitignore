@@ -3,3 +3,8 @@ __pycache__/
 
 # Contiene un token del editor web de Resourceful Config: nunca subir
 overrides/config/resourceful-config-web.json
+
+# Archivos de la verificación
+.cache-jars/
+.prueba-servidor/
+arranque-prueba.log
