@@ -146,7 +146,6 @@ https://modrinth.com/mod/armourers-workshop/version/ru7eEKLH  # Armourer's Works
 https://modrinth.com/mod/immersive-aircraft/version/dNHanmFP
 https://modrinth.com/datapack/dungeons-and-taverns/version/d1sY0JqV
 https://modrinth.com/plugin/chunky/version/NHWYq9at
-https://modrinth.com/mod/when-dungeons-arise/version/Vd5XOXlj
 
 # --- Dependencias agregadas solas (las necesita otro mod) ---
 https://modrinth.com/mod/huge-structure-blocks/version/8o1KUG7Q  # Huge Structure Blocks 1.20.1-1.1.10
