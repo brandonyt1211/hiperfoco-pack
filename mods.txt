@@ -148,8 +148,8 @@ https://modrinth.com/mod/dungeons-and-taverns/version/d1sY0JqV  # Dungeons and T
 https://modrinth.com/mod/chunky/version/NHWYq9at  # Chunky 1.3.146
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
-https://modrinth.com/mod/worldedit @servidor  # WorldEdit: edición de mapa, solo admins (op)
-https://modrinth.com/mod/fabric-guard @servidor  # Fabric Guard: regiones (/rg) para zonas seguras
+https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
+https://modrinth.com/mod/fabric-guard/version/UE2LuQGX @servidor  # Fabric Guard 1.6.2
 
 # --- Dependencias agregadas solas (las necesita otro mod) ---
 https://modrinth.com/mod/huge-structure-blocks/version/8o1KUG7Q  # Huge Structure Blocks 1.20.1-1.1.10
