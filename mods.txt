@@ -147,6 +147,10 @@ https://modrinth.com/mod/immersive-aircraft/version/dNHanmFP  # Immersive Aircra
 https://modrinth.com/mod/dungeons-and-taverns/version/d1sY0JqV  # Dungeons and Taverns 3.0.3.f+mod
 https://modrinth.com/mod/chunky/version/NHWYq9at  # Chunky 1.3.146
 
+# --- Solo para el servidor (los jugadores NO los descargan) ---
+https://modrinth.com/mod/worldedit @servidor  # WorldEdit: edición de mapa, solo admins (op)
+https://modrinth.com/mod/fabric-guard @servidor  # Fabric Guard: regiones (/rg) para zonas seguras
+
 # --- Dependencias agregadas solas (las necesita otro mod) ---
 https://modrinth.com/mod/huge-structure-blocks/version/8o1KUG7Q  # Huge Structure Blocks 1.20.1-1.1.10
 https://modrinth.com/mod/ranged-weapon-api/version/7VQ4OHzQ  # Ranged Weapon API 2.3.4+1.20.1-fabric

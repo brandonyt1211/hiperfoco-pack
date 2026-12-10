@@ -39,6 +39,11 @@ Para un `.jar` propio solo de cliente, súbelo a `extra/mods-cliente/`.
 
 Solo lo que él mismo instaló. Los mods que un jugador agregue por su cuenta no se borran ni se modifican.
 
+## Mods solo del servidor y reglas
+
+- Una línea de `mods.txt` terminada en `@servidor` se instala en el servidor pero **no** la descargan los jugadores (por ejemplo WorldEdit). También puedes subir un `.jar` a `extra/mods-servidor/`.
+- Las reglas que se muestran antes de JUGAR están en `reglas.json` (título, intro y la lista `items` con `t` y `d`). Si cambias cualquier texto, todos tendrán que aceptarlas de nuevo la próxima vez que abran el launcher.
+
 ## Archivos
 
 | Archivo | Para qué |

@@ -359,7 +359,8 @@ def main():
     e, w = revisar_dependencias(srv, datos, mc, loader, 'servidor')
     errores += e
     avisos += w
-    e, w = revisar_dependencias(mods, datos, mc, loader, 'jugadores')
+    cli = [f for f in mods if f.get('lado') != 'servidor']
+    e, w = revisar_dependencias(cli, datos, mc, loader, 'jugadores')
     errores += e
     avisos += w
 

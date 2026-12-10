@@ -106,7 +106,7 @@ class Linea:
         self.proyecto = None     # modrinth: slug o id del proyecto
         self.version = None      # modrinth: id o numero de version (None = la ultima)
         self.auto = False        # agregada sola como dependencia
-        self.lado = None         # 'cliente' = el servidor no la instala
+        self.lado = None         # 'cliente' = el servidor no la instala; 'servidor' = el launcher no la instala
         self.resultado = None    # dict con lo resuelto
         s = texto.strip()
         if not s:
@@ -115,9 +115,10 @@ class Linea:
             self.tipo = 'comentario'
             return
         s = re.split(r'\s#', s, maxsplit=1)[0].strip()
-        if re.search(r'\s@cliente$', s):
-            self.lado = 'cliente'
-            s = re.sub(r'\s+@cliente$', '', s)
+        m_lado = re.search(r'\s@(cliente|servidor)$', s)
+        if m_lado:
+            self.lado = m_lado.group(1)
+            s = re.sub(r'\s+@(cliente|servidor)$', '', s)
         if '->' in s:
             s, destino = s.split('->', 1)
             s, destino = s.strip(), destino.strip().replace('\\', '/')
@@ -388,7 +389,7 @@ def resolver_directos(lineas, lock):
 def archivos_extra(repo, commit):
     out = []
     base = os.path.join(RAIZ, 'extra')
-    for carpeta, destino, lado in (('mods', 'mods', None), ('mods-cliente', 'mods', 'cliente'), ('resourcepacks', 'resourcepacks', None), ('shaderpacks', 'shaderpacks', None)):
+    for carpeta, destino, lado in (('mods', 'mods', None), ('mods-cliente', 'mods', 'cliente'), ('mods-servidor', 'mods', 'servidor'), ('resourcepacks', 'resourcepacks', None), ('shaderpacks', 'shaderpacks', None)):
         d = os.path.join(base, carpeta)
         if not os.path.isdir(d):
             continue
@@ -459,7 +460,7 @@ def escribir_mods(ruta, lineas):
         if l.destino:
             url += f' -> {l.destino}'
         if l.lado:
-            url += ' @cliente'
+            url += f' @{l.lado}'
         out.append(f'{url}  # {l.resultado["comentario"]}')
     nuevo = '\n'.join(out).rstrip('\n') + '\n'
     viejo = open(ruta, encoding='utf-8', newline='').read()  # tal cual, con saltos de Windows si los tiene
