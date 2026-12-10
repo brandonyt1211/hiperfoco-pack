@@ -1,0 +1,17 @@
+{
+  "titulo": "Reglas del servidor Hiperfoco",
+  "intro": "Hiperfoco es un servidor de roleplay. Para que todos la pasemos bien, lee y acepta estas reglas antes de jugar.",
+  "items": [
+    {"t": "Respeto ante todo", "d": "Trata bien a todos los integrantes. Nada de insultos, acoso, discriminación ni burlas que se salgan del personaje."},
+    {"t": "No rompas lo de otros", "d": "No rompas, quemes, reemplaces ni modifiques bloques, construcciones o cofres de otro integrante sin su permiso. Esto incluye el grief y robar de cofres o casas ajenas."},
+    {"t": "Nada de antirol", "d": "Mantén tu personaje. Prohibido el metagaming (usar información que tu personaje no sabe, por ejemplo de Discord o de directos), el powergaming (obligar a otros a hacer o sufrir algo sin darles opción) y romper el rol sin necesidad."},
+    {"t": "Matar y pelear con motivo de rol", "d": "No mates ni ataques a otros jugadores sin una razón de rol. Los conflictos se resuelven dentro de la historia y con respeto al ritmo de la otra persona."},
+    {"t": "Respeta las consecuencias del rol", "d": "Si tu personaje es detenido, sentenciado o herido, cumple lo que corresponde. No escapes de la cárcel ni ignores una sanción haciendo trampa."},
+    {"t": "Sin trampas", "d": "Prohibidos los hacks, el x-ray, el fly, los autoclickers y cualquier mod que dé ventaja. También duplicar objetos o abusar de bugs: si encuentras uno, avisa a la administración."},
+    {"t": "Cuida el rendimiento", "d": "No hagas máquinas de redstone, granjas o acumulaciones de mobs que hagan lagear el servidor."},
+    {"t": "Chat y chat de voz", "d": "Habla con respeto. Sin spam, gritos, música ni ruidos molestos por el chat de voz. Lo que se dice cerca de tu personaje cuenta como parte del rol."},
+    {"t": "Contenido apropiado", "d": "Nada de contenido sexual, gore explícito, odio ni temas que incomoden. Cuida que el servidor sea cómodo para todos."},
+    {"t": "Staff y sanciones", "d": "Sigue las indicaciones de la administración. Romper las reglas puede traer una advertencia, una expulsión temporal o el ban del servidor, según la gravedad."}
+  ],
+  "cierre": "Al aceptar confirmas que leíste estas reglas y que las vas a cumplir."
+}

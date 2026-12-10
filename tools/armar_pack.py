@@ -470,10 +470,36 @@ def escribir_mods(ruta, lineas):
     return False
 
 
+def leer_reglas():
+    """reglas.json -> las reglas que el launcher muestra antes de JUGAR. La versión es la huella
+    del texto: si cambias algo, todos tienen que volver a aceptarlas."""
+    ruta = os.path.join(RAIZ, 'reglas.json')
+    if not os.path.exists(ruta):
+        return None
+    try:
+        r = json.load(open(ruta, encoding='utf-8'))
+    except ValueError as e:
+        raise ErrorPack(f'reglas.json no es un JSON válido: {e}')
+    items = r.get('items')
+    if not isinstance(items, list) or not items:
+        raise ErrorPack('reglas.json: falta la lista «items»')
+    for i, it in enumerate(items, 1):
+        if not isinstance(it, dict) or not str(it.get('t', '')).strip() or not str(it.get('d', '')).strip():
+            raise ErrorPack(f'reglas.json: la regla {i} necesita «t» (título) y «d» (texto)')
+    out = {
+        'titulo': str(r.get('titulo') or 'Reglas del servidor'),
+        'intro': str(r.get('intro') or ''),
+        'items': [{'t': str(it['t']).strip(), 'd': str(it['d']).strip()} for it in items],
+        'cierre': str(r.get('cierre') or ''),
+    }
+    out['version'] = hashlib.sha1(json.dumps(out, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+    return out
+
+
 def huella(m):
     contenido = {
         'minecraft': m['minecraft'], 'loader': m['loader'], 'server': m['server'], 'profile': m['profile'],
-        'ramDefaultGB': m['ramDefaultGB'], 'launcher': m.get('launcher'),
+        'ramDefaultGB': m['ramDefaultGB'], 'launcher': m.get('launcher'), 'reglas': m.get('reglas'),
         'files': [[f['path'], f['sha1'], f['size'], f.get('lado')] for f in m['files']],
         'overrides': [[o['path'], o['sha1'], o['policy']] for o in m['overrides']],
     }
@@ -549,6 +575,8 @@ def main():
             if not launcher.get(k):
                 raise ErrorPack(f'launcher.json: falta «{k}»')
 
+    reglas = leer_reglas()
+
     ahora = datetime.datetime.now(datetime.timezone.utc)
     manifest = {
         'formato': 2,
@@ -562,6 +590,7 @@ def main():
         'ramDefaultGB': pack.get('ramDefaultGB', 8),
         'profile': pack['profile'],
         'launcher': launcher,
+        'reglas': reglas,
         'files': archivos,
         'overrides': overrides,
     }
