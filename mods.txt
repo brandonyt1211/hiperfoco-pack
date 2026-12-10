@@ -68,7 +68,7 @@ https://modrinth.com/mod/geckolib/version/rt5We1KU  # Geckolib 4.8.6
 https://modrinth.com/mod/the-graveyard-fabric/version/EOb8Is0J  # The Graveyard (Fabric/Neoforge) 4.0.1+mc1.20.1-fabric
 https://modrinth.com/mod/illager-invasion/version/tdl5EQxi  # Illager Invasion v8.0.7-1.20.1-Fabric
 https://modrinth.com/mod/immediatelyfast/version/iwYUrQJO @cliente  # ImmediatelyFast 1.5.5+1.20.4-fabric
-https://modrinth.com/mod/immersive-weathering/version/m6QTqFfV Immersive Weathering 1.20.1-2.0.5
+https://modrinth.com/mod/immersive-weathering/version/m6QTqFfV #Immersive Weathering 1.20.1-2.0.5
 https://modrinth.com/mod/improved-mobs/version/wqRKnx49  # Improved Mobs 1.20.1-1.13.7-fabric
 https://modrinth.com/mod/indium/version/nQHYSjxO @cliente  # Indium 1.0.36+mc1.20.1
 https://modrinth.com/mod/jade/version/ahavHbAT  # Jade 🔍 11.13.3+fabric
