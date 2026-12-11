@@ -150,7 +150,7 @@ https://modrinth.com/mod/paragliders/version/20.1.4 # Paragliders 20.1.4
 https://modrinth.com/mod/zoomify/version/2.15.2+1.20.1 # Zoomify 2.15.2
 https://modrinth.com/mod/iris/version/1.7.6+1.20.1 # Iris 1.7.6
 https://modrinth.com/mod/the-bumblezone-fabric/version/7.20.1+1.20.1-fabric # BumbleZone 7.20.1
-https://modrinth.com/mod/sodium/version/mc1.20.1-0.5.13-fabric
+
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
