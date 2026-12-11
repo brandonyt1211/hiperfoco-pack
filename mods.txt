@@ -146,10 +146,10 @@ https://modrinth.com/mod/armourers-workshop/version/ru7eEKLH  # Armourer's Works
 https://modrinth.com/mod/immersive-aircraft/version/dNHanmFP  # Immersive Aircraft 1.5.0+1.20.1
 https://modrinth.com/mod/dungeons-and-taverns/version/d1sY0JqV  # Dungeons and Taverns 3.0.3.f+mod
 https://modrinth.com/mod/chunky/version/NHWYq9at  # Chunky 1.3.146
-https://modrinth.com/mod/paragliders/version/20.1.4 # Paragliders 20.1.4
-https://modrinth.com/mod/zoomify/version/2.15.2+1.20.1 # Zoomify 2.15.2
-https://modrinth.com/mod/iris/version/1.7.6+1.20.1 @cliente # Iris 1.7.6 
-https://modrinth.com/mod/the-bumblezone-fabric/version/7.20.1+1.20.1-fabric # BumbleZone 7.20.1
+https://modrinth.com/mod/paragliders/version/6qmc3Nyl  # Paragliders 20.1.4
+https://modrinth.com/mod/zoomify/version/PEJt9yRp  # Zoomify (Zoom) 2.15.2+1.20.1
+https://modrinth.com/mod/iris/version/s5eFLITc @cliente  # Iris Shaders 1.7.6+1.20.1
+https://modrinth.com/mod/the-bumblezone-fabric/version/PgRWKquP  # The Bumblezone - Fabric 7.20.1+1.20.1-fabric
 
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
@@ -163,3 +163,5 @@ https://modrinth.com/mod/accessories/version/BmhkZr5J  # Accessories 1.0.0-beta.
 https://modrinth.com/mod/attributefix/version/9PvB3nqH  # AttributeFix 21.0.5
 https://modrinth.com/mod/bclib/version/t2JmkvrM  # BCLib 3.0.18
 https://modrinth.com/mod/libz/version/BEPAjfEE  # LibZ 1.0.3+1.20.1
+https://modrinth.com/mod/yacl/version/dvS5DjUA  # YetAnotherConfigLib (YACL) 3.6.6+1.20.1-fabric (la necesita Zoomify (Zoom))
+https://modrinth.com/mod/midnightlib/version/rXX4FCV8  # MidnightLib 1.9.3+1.20.1-fabric (la necesita The Bumblezone - Fabric)
