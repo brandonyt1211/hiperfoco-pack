@@ -162,5 +162,5 @@ https://modrinth.com/mod/accessories/version/BmhkZr5J  # Accessories 1.0.0-beta.
 https://modrinth.com/mod/attributefix/version/9PvB3nqH  # AttributeFix 21.0.5
 https://modrinth.com/mod/bclib/version/t2JmkvrM  # BCLib 3.0.18
 https://modrinth.com/mod/libz/version/BEPAjfEE  # LibZ 1.0.3+1.20.1
-https://modrinth.com/mod/yacl/version/dvS5DjUA  # YetAnotherConfigLib (YACL) 3.6.6+1.20.1-fabric (la necesita Zoomify (Zoom))
-https://modrinth.com/mod/midnightlib/version/rXX4FCV8  # MidnightLib 1.9.3+1.20.1-fabric (la necesita The Bumblezone - Fabric)
+https://modrinth.com/mod/yacl/version/dvS5DjUA  # YetAnotherConfigLib (YACL) 3.6.6+1.20.1-fabric
+https://modrinth.com/mod/midnightlib/version/rXX4FCV8  # MidnightLib 1.9.3+1.20.1-fabric
