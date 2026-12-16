@@ -481,7 +481,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Cada mundo empieza igual. Una semilla. Un amanecer."
+        "value": "Hace un par de días que llegaron los diez."
        },
        "x": {
         "value": 0.5
@@ -519,13 +519,13 @@
      },
      {
       "start_time": 6,
-      "duration": 3,
+      "duration": 3.28,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "Y alguien que decide las reglas."
+        "value": "Ya conocen el hambre, la noche... y las reglas."
        },
        "x": {
         "value": 0.5
@@ -550,11 +550,11 @@
           "value": 1.0
          },
          {
-          "time": 2.6,
+          "time": 2.88,
           "value": 1.0
          },
          {
-          "time": 3,
+          "time": 3.28,
           "value": 0.0
          }
         ]
@@ -569,7 +569,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Hoy llegan diez."
+        "value": "Pero nadie les dijo quién las escribe."
        },
        "x": {
         "value": 0.5
@@ -613,7 +613,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Creen que vienen a jugar."
+        "value": "Ni lo que duerme debajo de ellas."
        },
        "x": {
         "value": 0.5
@@ -657,7 +657,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Kenji_Nak: Bienvenidos al Santuario."
+        "value": "Kenji_Nak: Veo que ya se acostumbraron al Santuario."
        },
        "x": {
         "value": 0.5
