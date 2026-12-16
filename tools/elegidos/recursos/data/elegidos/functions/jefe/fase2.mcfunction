@@ -10,7 +10,7 @@ effect give @a[distance=..64] minecraft:resistance 17 4 true
 icinematics play elegidos/jefe_fase2 @a[distance=..64]
 bossbar set elegidos:jefe color pink
 schedule function elegidos:fase2/glitch 1s
-schedule function elegidos:fase2/glitch2 2500ms
+schedule function elegidos:fase2/glitch2 50t
 schedule function elegidos:fase2/romper 90t
 schedule function elegidos:fase2/espejos 9s
 schedule function elegidos:jefe/reanudar 15s

@@ -43,6 +43,15 @@ jobs:
           MENSAJE_COMMIT: ${{ github.event.head_commit.message }}
         run: python tools/verificar_pack.py
 
+      - name: Revisar funciones de los datapacks (Elegidos del Caos)
+        if: always()
+        run: |
+          if [ -f arranque-prueba.log ]; then
+            n=$(grep -ciE "Failed to load function|Couldn't load function|Unknown function" arranque-prueba.log || true)
+            echo "Funciones con error: $n"
+            grep -iE "Failed to load function|Couldn't load function|Unknown function" -A4 arranque-prueba.log | head -120 || true
+          fi
+
       - name: Subir el registro si falló
         if: failure()
         uses: actions/upload-artifact@v4

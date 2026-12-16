@@ -5,7 +5,7 @@ execute as @e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1] at @s 
 tellraw @s {"text":"[Elegidos] Prueba de la fase 2 (30 s): el jefe se rompe, sale su forma gigante, libera a los Espejos y uno lanza la Dimensión espejo. Nada ataca.","color":"aqua"}
 icinematics play elegidos/prueba_fase2 @s
 schedule function elegidos:fase2/glitch 1s
-schedule function elegidos:fase2/glitch2 2500ms
+schedule function elegidos:fase2/glitch2 50t
 schedule function elegidos:fase2/romper 90t
 schedule function elegidos:fase2/espejos 9s
 schedule function elegidos:prueba/fase2_fin 15s
