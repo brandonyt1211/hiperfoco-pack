@@ -16,7 +16,7 @@ fase2 = set(lineas.pop("_fase2_heraldo"))
 # sube un poco el tono para que no suene grave. El Heraldo lleva sala; en la fase 2, más cuerpo y eco.
 # Líneas con trato propio: el «¡Volveré!» final va casi a velocidad natural para que respire el drama.
 ESPECIAL = {
-    "h18": ("asetrate=44100*0.86,aresample=44100,atempo=1.2,highpass=f=35,bass=g=5:f=85,"
+    "h18": ("asetrate=44100*0.8,aresample=44100,atempo=1.3,highpass=f=30,bass=g=7:f=80,"
             "aecho=0.9:0.6:70|160|300:0.25|0.15|0.08,loudnorm=I=-13:TP=-1"),
 }
 efecto = {
