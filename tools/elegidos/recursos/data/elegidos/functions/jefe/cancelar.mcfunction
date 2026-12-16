@@ -25,3 +25,8 @@ kill @e[type=minecraft:vex,tag=eco_minion]
 kill @e[type=minecraft:marker,tag=eco_marca]
 kill @e[type=minecraft:marker,tag=eco_jefe_pos]
 tellraw @s {"text":"[Elegidos] Combate cancelado.","color":"yellow"}
+schedule clear elegidos:retirada/hablar
+schedule clear elegidos:retirada/portal
+schedule clear elegidos:retirada/retroceder
+kill @e[type=minecraft:giant,tag=eco_vencido]
+kill @e[type=minecraft:block_display,tag=eco_portal]

@@ -87,17 +87,22 @@ modelos = [
 modelos[0]["animations"] = [{
     "corona.ry": "age * 0.08",
     "corona.rx": "sin(age * 0.05) * 0.15",
-    "nucleo.sx": "1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0)",
-    "nucleo.sy": "1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0)",
-    "nucleo.sz": "1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0)",
     "nucleo.ry": "age * 0.05",
     "orbita.ry": "-age * 0.045",
     "orbita.rx": "sin(age * 0.03) * 0.25",
-    "right_arm.rx": "-0.15 + sin(age * 0.06) * 0.06 + sin(limb_swing * 0.6662) * 0.5 * limb_speed",
-    "left_arm.rx": "-0.15 - sin(age * 0.06) * 0.06 - sin(limb_swing * 0.6662) * 0.5 * limb_speed",
-    "right_arm.rz": "0.08",
-    "left_arm.rz": "-0.08",
-    "body.rx": "sin(age * 0.06) * 0.02",
+    # Arrodillado (derrota): el Heraldo vencido se invoca con vida máxima 7; solo esa copia adopta la pose.
+    "varb.rendido": "max_health > 6.5 && max_health < 7.5",
+    "right_arm.rx": "if(varb.rendido, -0.55 + sin(age * 0.2) * 0.03, -0.15 + sin(age * 0.06) * 0.06 + sin(limb_swing * 0.6662) * 0.5 * limb_speed)",
+    "left_arm.rx": "if(varb.rendido, -0.35 - sin(age * 0.2) * 0.03, -0.15 - sin(age * 0.06) * 0.06 - sin(limb_swing * 0.6662) * 0.5 * limb_speed)",
+    "right_arm.rz": "if(varb.rendido, 0.18, 0.08)",
+    "left_arm.rz": "if(varb.rendido, -0.18, -0.08)",
+    "right_leg.rx": "if(varb.rendido, -1.25, cos(limb_swing * 0.6662) * 1.4 * limb_speed)",
+    "left_leg.rx": "if(varb.rendido, 1.25, cos(limb_swing * 0.6662 + 3.1416) * 1.4 * limb_speed)",
+    "body.rx": "if(varb.rendido, 0.28 + sin(age * 0.2) * 0.015, sin(age * 0.06) * 0.02)",
+    "head.rx": "if(varb.rendido, 0.6, torad(head_pitch))",
+    "nucleo.sx": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0))",
+    "nucleo.sy": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0))",
+    "nucleo.sz": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0))",
 }]
 jem = {"texture": "elegidos:textures/entity/heraldo_despierto", "textureSize": [TEX_W, TEX_H], "models": modelos}
 

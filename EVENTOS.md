@@ -13,7 +13,7 @@ Reproduce la cinemática **solo para ti, donde estás parado y hacia donde miras
 | `/function elegidos:prueba/despertar` | 40 s (la cámara te enfoca a ti al final) |
 | `/function elegidos:prueba/jefe` | 47 s (historia del jefe, la gallina, el jefe sale rompiendo el suelo, la agarra y la convierte en cubo error; nada ataca y todo se borra solo) |
 | `/function elegidos:prueba/fase2` | 30 s (el jefe se rompe en cubos error, sale su forma gigante, libera a los Espejos y uno lanza la Dimensión espejo; nada ataca) |
-| `/function elegidos:prueba/victoria` | 18 s |
+| `/function elegidos:prueba/victoria` | 32 s (el titán cae de rodillas, dice «Volveré», abre un portal y se retira por él; luego la cinemática de victoria) |
 
 Las pruebas se pueden saltar manteniendo la tecla de saltar cinemática.
 
