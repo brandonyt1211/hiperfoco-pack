@@ -1,44 +1,4 @@
 {
- "voz.n01": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.narrador",
-  "sounds": [
-   {
-    "name": "elegidos:voz/n01",
-    "stream": true
-   }
-  ]
- },
- "voz.n02": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.narrador",
-  "sounds": [
-   {
-    "name": "elegidos:voz/n02",
-    "stream": true
-   }
-  ]
- },
- "voz.n03": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.narrador",
-  "sounds": [
-   {
-    "name": "elegidos:voz/n03",
-    "stream": true
-   }
-  ]
- },
- "voz.n04": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.narrador",
-  "sounds": [
-   {
-    "name": "elegidos:voz/n04",
-    "stream": true
-   }
-  ]
- },
  "voz.n05": {
   "category": "voice",
   "subtitle": "elegidos.voz.narrador",
@@ -109,32 +69,12 @@
    }
   ]
  },
- "voz.n12": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.narrador",
-  "sounds": [
-   {
-    "name": "elegidos:voz/n12",
-    "stream": true
-   }
-  ]
- },
  "voz.n13": {
   "category": "voice",
   "subtitle": "elegidos.voz.narrador",
   "sounds": [
    {
     "name": "elegidos:voz/n13",
-    "stream": true
-   }
-  ]
- },
- "voz.k01": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.kenji",
-  "sounds": [
-   {
-    "name": "elegidos:voz/k01",
     "stream": true
    }
   ]
@@ -335,6 +275,66 @@
   "sounds": [
    {
     "name": "elegidos:voz/h18",
+    "stream": true
+   }
+  ]
+ },
+ "voz.n01": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n01",
+    "stream": true
+   }
+  ]
+ },
+ "voz.n02": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n02",
+    "stream": true
+   }
+  ]
+ },
+ "voz.n03": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n03",
+    "stream": true
+   }
+  ]
+ },
+ "voz.n04": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n04",
+    "stream": true
+   }
+  ]
+ },
+ "voz.n12": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n12",
+    "stream": true
+   }
+  ]
+ },
+ "voz.k01": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.kenji",
+  "sounds": [
+   {
+    "name": "elegidos:voz/k01",
     "stream": true
    }
   ]
