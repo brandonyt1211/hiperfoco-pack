@@ -184,4 +184,4 @@ https://modrinth.com/mod/bclib/version/t2JmkvrM  # BCLib 3.0.18
 https://modrinth.com/mod/libz/version/BEPAjfEE  # LibZ 1.0.3+1.20.1
 https://modrinth.com/mod/yacl/version/dvS5DjUA  # YetAnotherConfigLib (YACL) 3.6.6+1.20.1-fabric
 https://modrinth.com/mod/midnightlib/version/rXX4FCV8  # MidnightLib 1.9.3+1.20.1-fabric
-https://modrinth.com/mod/crafted-core/version/H11ywB5r  # CraftedCore 1.20.1-fabric-5.8.3 (la necesita woodwalkers)
+https://modrinth.com/mod/crafted-core/version/H11ywB5r  # CraftedCore 1.20.1-fabric-5.8.3
