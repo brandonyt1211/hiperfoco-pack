@@ -10,12 +10,13 @@ lineas = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 fase2 = set(lineas.pop("_fase2_heraldo"))
 # Procesado mínimo para que suenen naturales: solo nivel parejo. El Heraldo lleva un poco de sala;
 # en la fase 2, apenas más grave y con eco de caverna suave.
+# Ritmo: las tomas salen pausadas, así que se aceleran sin cambiar el tono (atempo). El narrador además
+# sube un poco el tono para que no suene grave.
 efecto = {
-    "narrador": "highpass=f=50,loudnorm=I=-16:TP=-1.5",
-    "kenji": "highpass=f=60,loudnorm=I=-16:TP=-1.5",
-    "heraldo": "highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
-    # Fase 2: la misma voz, sin cambiar tono ni velocidad, con más cuerpo y eco de caverna suave.
-    "heraldo_f2": "highpass=f=40,bass=g=3:f=90,aecho=0.9:0.55:60|130|240:0.18|0.1|0.05,loudnorm=I=-15:TP=-1.5",
+    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.21,highpass=f=60,loudnorm=I=-16:TP=-1.5",
+    "kenji": "atempo=1.15,highpass=f=60,loudnorm=I=-16:TP=-1.5",
+    "heraldo": "atempo=1.18,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
+    "heraldo_f2": "atempo=1.12,highpass=f=40,bass=g=3:f=90,aecho=0.9:0.55:60|130|240:0.18|0.1|0.05,loudnorm=I=-15:TP=-1.5",
 }
 duraciones, sonidos = {}, {}
 for archivo, ids in lineas.items():
