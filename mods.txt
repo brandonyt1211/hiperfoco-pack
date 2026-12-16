@@ -152,13 +152,13 @@ https://modrinth.com/mod/the-bumblezone-fabric/version/PgRWKquP  # The Bumblezon
 
 # SAdmin: modo admin con /admin (inventario aparte, vanish, /invsee). Licencia All Rights Reserved: se baja del CDN de CurseForge, no se guarda en este repo.
 # Quien sea op (/op nombre) ya puede usarlo; no hay nada mas que configurar.
-https://edge.forgecdn.net/files/8968/175/SAdmin-1.20.1-1.0.3.jar  # SAdmin 1.0.3
+https://edge.forgecdn.net/files/8968/175/SAdmin-1.20.1-1.0.3.jar  # SAdmin-1.20.1-1.0.3.jar
 
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
 https://modrinth.com/mod/fabric-guard/version/UE2LuQGX @servidor  # Fabric Guard 1.6.2
-https://modrinth.com/mod/melius-commands/version/jNwX2486 @servidor  # Melius Commands 2.0.2+1.20.1 (comando /sinequipo)
+https://modrinth.com/mod/melius-commands/version/jNwX2486 @servidor  # Melius Commands 2.0.2+1.20.1
 
 # --- Dependencias agregadas solas (las necesita otro mod) ---
 https://modrinth.com/mod/huge-structure-blocks/version/8o1KUG7Q  # Huge Structure Blocks 1.20.1-1.1.10

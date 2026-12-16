@@ -1,4 +1,14 @@
 {
+ "https://edge.forgecdn.net/files/8968/175/SAdmin-1.20.1-1.0.3.jar": {
+  "archivo": "SAdmin-1.20.1-1.0.3.jar",
+  "sha1": "676227723f35a025f7e79061187b300b2be97274",
+  "sha512": "d7a9b0c33ac30abf7404d3204a10b25eeccd3fe1c74864076593cbb11239e2d1e9fc6eb57abd9c2ffb11be57bca4b4901c25d8cef3fd64e35d27bed937db17c3",
+  "size": 69814,
+  "modIds": [
+   "sadmin"
+  ],
+  "modrinthProyecto": null
+ },
  "https://mediafilez.forgecdn.net/files/4983/906/DungeonsArise-1.20.x-2.1.58-fabric-release.jar": {
   "archivo": "DungeonsArise-1.20.x-2.1.58-fabric-release.jar",
   "sha1": "9a10b4e3b7b3f69bd9a2ff1560fe0a22d87d9f09",
