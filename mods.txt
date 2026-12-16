@@ -172,7 +172,7 @@ https://modrinth.com/mod/woodwalkers/version/rnxXXoos  # woodwalkers 1.20.1-fabr
 
 # --- Personajes propios para jugadores (como las nutrias de DEDsafío): Customizable Player Models ---
 # El admin le pone un modelo a cualquiera con /cpm setskin -f <jugador> <código del modelo>
-https://modrinth.com/mod/custom-player-models
+https://modrinth.com/mod/custom-player-models/version/NtsrhQer  # Customizable Player Models 1.20v0.6.28a-fabric
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
