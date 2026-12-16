@@ -14,13 +14,18 @@ fase2 = set(lineas.pop("_fase2_heraldo"))
 
 # Ritmo: las tomas salen muy pausadas; se aceleran a ~1,28x sin cambiar el tono (atempo). El narrador además
 # sube un poco el tono para que no suene grave. El Heraldo lleva sala; en la fase 2, más cuerpo y eco.
+# Líneas con trato propio: el «¡Volveré!» final va casi a velocidad natural para que respire el drama.
+ESPECIAL = {
+    "h18": ("asetrate=44100*0.86,aresample=44100,atempo=1.2,highpass=f=35,bass=g=5:f=85,"
+            "aecho=0.9:0.6:70|160|300:0.25|0.15|0.08,loudnorm=I=-13:TP=-1"),
+}
 efecto = {
-    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.2,highpass=f=60,loudnorm=I=-16:TP=-1.5",       # 1,28x
-    "kenji": "atempo=1.28,highpass=f=60,loudnorm=I=-16:TP=-1.5",
-    "heraldo": "atempo=1.28,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
+    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.2,highpass=f=60,loudnorm=I=-14:TP=-1",       # 1,28x
+    "kenji": "atempo=1.28,highpass=f=60,loudnorm=I=-14:TP=-1",
+    "heraldo": "atempo=1.28,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-13:TP=-1",
     # Fase 2: un tono más grave (x0,84) y más cuerpo; el ritmo queda en ~1,2x.
     "heraldo_f2": ("asetrate=44100*0.84,aresample=44100,atempo=1.43,highpass=f=35,bass=g=5:f=85,"
-                   "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-15:TP=-1.5"),
+                   "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-13:TP=-1"),
 }
 
 def norm(w):
@@ -64,7 +69,7 @@ for archivo, items in lineas.items():
         b = min(b + (sig_ini - b) / 2, b + 0.35)
         out = os.path.join(sal, vid + '.ogg')
         subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', f,
-                        '-af', efecto['heraldo_f2' if vid in fase2 else quien] + ',afade=t=in:d=0.03',
+                        '-af', ESPECIAL.get(vid, efecto['heraldo_f2' if vid in fase2 else quien]) + ',afade=t=in:d=0.03',
                         '-ac', '1', '-ar', '44100', '-c:a', 'libvorbis', '-q:a', '7', out], check=True)
         d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out],
                                  capture_output=True, text=True).stdout)

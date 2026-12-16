@@ -111,10 +111,6 @@
   [
    "h17",
    "El primero que caiga será el primero que olvide."
-  ],
-  [
-   "h18",
-   "Esto... no ha terminado. Volveré."
   ]
  ],
  "narrador2": [
@@ -143,6 +139,12 @@
   [
    "k01",
    "Veo que ya se acostumbraron al Santuario."
+  ]
+ ],
+ "heraldo3": [
+  [
+   "h18",
+   "Esto... no ha terminado... El Eco... nunca termina. ¡VOLVERÉ!"
   ]
  ],
  "_fase2_heraldo": [

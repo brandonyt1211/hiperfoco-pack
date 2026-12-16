@@ -17,5 +17,6 @@ public class Cliente implements ClientModInitializer {
         FabricLoader.getInstance().getModContainer("elegidos_del_caos").ifPresent(mod ->
                 ResourceManagerHelper.registerBuiltinResourcePack(new Identifier("elegidos", "prioridad"), mod,
                         Text.literal("Los Elegidos del Caos"), ResourcePackActivationType.ALWAYS_ENABLED));
+        Atenuador.iniciar();
     }
 }
