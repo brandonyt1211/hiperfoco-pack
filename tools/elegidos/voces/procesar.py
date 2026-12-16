@@ -14,29 +14,30 @@ efecto = {
     "narrador": "highpass=f=50,loudnorm=I=-16:TP=-1.5",
     "kenji": "highpass=f=60,loudnorm=I=-16:TP=-1.5",
     "heraldo": "highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
-    "heraldo_f2": ("asetrate=44100*0.93,aresample=44100,atempo=1.075,bass=g=3:f=90,"
-                   "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-15:TP=-1.5"),
+    # Fase 2: la misma voz, sin cambiar tono ni velocidad, con más cuerpo y eco de caverna suave.
+    "heraldo_f2": "highpass=f=40,bass=g=3:f=90,aecho=0.9:0.55:60|130|240:0.18|0.1|0.05,loudnorm=I=-15:TP=-1.5",
 }
 duraciones, sonidos = {}, {}
 for archivo, ids in lineas.items():
     quien = archivo.rstrip('0123456789')
     f = os.path.join(ent, archivo + '.mp3')
-    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'silencedetect=noise=-42dB:d=1.0', '-f', 'null', '-'],
+    # Se buscan todos los silencios (desde medio segundo) y se corta en los N-1 más largos: así cada
+    # línea queda entera aunque tenga pausas propias, y no depende de un largo fijo de separación.
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'silencedetect=noise=-42dB:d=0.45', '-f', 'null', '-'],
                        capture_output=True, text=True).stderr
     ini = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', r)]
     fin = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', r)]
-    total = float(re.search(r'Duration: (\d+):(\d+):([\d.]+)', r).groups()[2]) + 60 * int(re.search(r'Duration: (\d+):(\d+)', r).group(2))
-    cortes, t = [], 0.0
-    for a, b in zip(ini, fin):
-        if a > t + 0.2:
-            cortes.append((t, a))
-        t = b
-    if total > t + 0.2:
-        cortes.append((t, total))
-    # Si una línea tiene una pausa larga por dentro, quedan cortes de más: se unen los más cercanos.
-    while len(cortes) > len(ids):
-        j = min(range(len(cortes) - 1), key=lambda k: cortes[k + 1][0] - cortes[k][1])
-        cortes[j:j + 2] = [(cortes[j][0], cortes[j + 1][1])]
+    dur = re.search(r'Duration: (\d+):(\d+):([\d.]+)', dur_txt := r).groups()
+    total = int(dur[0]) * 3600 + int(dur[1]) * 60 + float(dur[2])
+    sil = [(a_, b_) for a_, b_ in zip(ini, fin) if a_ > 0.05 and b_ < total - 0.05]
+    cortar = sorted(sorted(sil, key=lambda x: x[0] - x[1])[:len(ids) - 1])
+    if len(cortar) < len(ids) - 1:
+        sys.exit(f'{quien}: hay menos pausas que líneas')
+    cortes, t = [], (fin[0] if ini and ini[0] <= 0.05 else 0.0)
+    for a_, b_ in cortar:
+        cortes.append((t, a_)); t = b_
+    fin_audio = ini[-1] if ini and ini[-1] > t and (not fin or fin[-1] >= total - 0.06 or len(fin) < len(ini)) else total
+    cortes.append((t, fin_audio))
     print(quien, 'segmentos', len(cortes), 'esperados', len(ids), [round(b - a, 2) for a, b in cortes])
     if len(cortes) != len(ids):
         sys.exit(f'{quien}: el número de cortes no coincide')
