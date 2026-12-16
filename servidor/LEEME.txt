@@ -1,0 +1,12 @@
+Archivos que van en el SERVIDOR (no los baja el launcher):
+
+  datapacks/*.zip  ->  world/datapacks/
+  config/melius-commands/commands/sinequipo.json  ->  config/melius-commands/commands/
+
+Comando (solo ops):
+  /sinequipo diamante activar|desactivar    activar = nadie puede craftear herramientas/armadura de diamante
+  /sinequipo netherita activar|desactivar   idem con netherita (mejoras en la mesa de herreria)
+  /sinequipo estado                          lista los datapacks activos
+
+Quitan solo las RECETAS. Lo que ya exista (cofres, aldeanos) sigue funcionando.
+Despues de cambiar sinequipo.json: /reload

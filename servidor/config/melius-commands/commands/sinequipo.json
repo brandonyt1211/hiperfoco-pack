@@ -1,0 +1,65 @@
+{
+  "id": "sinequipo",
+  "require": {
+    "type": "permission",
+    "permission": "hiperfoco.sinequipo",
+    "operator": 2
+  },
+  "literals": [
+    {
+      "id": "diamante",
+      "literals": [
+        {
+          "id": "activar",
+          "executes": [
+            {
+              "command": "datapack enable \"file/sinequipo_diamante.zip\"",
+              "op_level": 4
+            }
+          ]
+        },
+        {
+          "id": "desactivar",
+          "executes": [
+            {
+              "command": "datapack disable \"file/sinequipo_diamante.zip\"",
+              "op_level": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netherita",
+      "literals": [
+        {
+          "id": "activar",
+          "executes": [
+            {
+              "command": "datapack enable \"file/sinequipo_netherita.zip\"",
+              "op_level": 4
+            }
+          ]
+        },
+        {
+          "id": "desactivar",
+          "executes": [
+            {
+              "command": "datapack disable \"file/sinequipo_netherita.zip\"",
+              "op_level": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estado",
+      "executes": [
+        {
+          "command": "datapack list enabled",
+          "op_level": 4
+        }
+      ]
+    }
+  ]
+}
