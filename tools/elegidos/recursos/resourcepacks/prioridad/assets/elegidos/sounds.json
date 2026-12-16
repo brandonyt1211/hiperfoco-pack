@@ -109,6 +109,26 @@
    }
   ]
  },
+ "voz.n12": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n12",
+    "stream": true
+   }
+  ]
+ },
+ "voz.n13": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.narrador",
+  "sounds": [
+   {
+    "name": "elegidos:voz/n13",
+    "stream": true
+   }
+  ]
+ },
  "voz.k01": {
   "category": "voice",
   "subtitle": "elegidos.voz.kenji",
@@ -285,6 +305,26 @@
   "sounds": [
    {
     "name": "elegidos:voz/h15",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h16": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h16",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h17": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h17",
     "stream": true
    }
   ]
