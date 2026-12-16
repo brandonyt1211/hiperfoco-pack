@@ -39,4 +39,4 @@ jobs:
           git add -A
           git commit -m "Dirección del servidor actualizada sola"
           git push
-          gh workflow run armar-pack.yml
+          gh workflow run armar-pack.yml --ref main
