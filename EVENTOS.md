@@ -4,6 +4,18 @@ Todo viene en el mod `extra/mods/elegidos-del-caos.jar`, que el launcher instala
 
 Los comandos son para administradores (op). Ayuda en el juego: `/function elegidos:ayuda`.
 
+## 0. Probar antes de elegir el lugar
+
+Reproduce la cinemática **solo para ti, donde estás parado y hacia donde miras**: no marca puntos, no mueve a nadie ni cambia el clima. Prueba en varios sitios y quédate con el que mejor se vea.
+
+| Comando | Duración |
+| --- | --- |
+| `/function elegidos:prueba/despertar` | 40 s (la cámara te enfoca a ti al final) |
+| `/function elegidos:prueba/jefe` | 25 s (aparece un jefe de prueba inmóvil e invulnerable 4 bloques delante, y se borra solo) |
+| `/function elegidos:prueba/victoria` | 18 s |
+
+Las pruebas se pueden saltar manteniendo la tecla de saltar cinemática.
+
 ## 1. Marcar los lugares (una sola vez)
 
 | Comando | Qué hace |
