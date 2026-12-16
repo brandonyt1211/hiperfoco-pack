@@ -2,12 +2,13 @@ name: Voces de Los Elegidos del Caos
 
 # Descarga las tomas de ElevenLabs (enlaces firmados que se pasan al lanzar, no se guardan en el repo),
 # las corta en líneas, les pone efecto y las deja como .ogg dentro del mod. Luego recompila los mods.
+# Sin enlaces usa las tomas guardadas en tools/elegidos/voces/tomas (sirve para reajustar sin gastar créditos).
 on:
   workflow_dispatch:
     inputs:
-      narrador: { description: 'Enlace de la toma del narrador', required: true }
-      kenji: { description: 'Enlace de la toma de Kenji_Nak', required: true }
-      heraldo: { description: 'Enlace de la toma del Heraldo', required: true }
+      narrador: { description: 'Enlace de la toma del narrador', required: false }
+      kenji: { description: 'Enlace de la toma de Kenji_Nak', required: false }
+      heraldo: { description: 'Enlace de la toma del Heraldo', required: false }
 
 permissions:
   contents: write
@@ -28,10 +29,12 @@ jobs:
           KENJI: ${{ inputs.kenji }}
           HERALDO: ${{ inputs.heraldo }}
         run: |
-          mkdir -p /tmp/tomas
-          curl -fsSL "$NARRADOR" -o /tmp/tomas/narrador.mp3
-          curl -fsSL "$KENJI" -o /tmp/tomas/kenji.mp3
-          curl -fsSL "$HERALDO" -o /tmp/tomas/heraldo.mp3
+          T=tools/elegidos/voces/tomas
+          mkdir -p $T
+          [ -n "$NARRADOR" ] && curl -fsSL "$NARRADOR" -o $T/narrador.mp3
+          [ -n "$KENJI" ] && curl -fsSL "$KENJI" -o $T/kenji.mp3
+          [ -n "$HERALDO" ] && curl -fsSL "$HERALDO" -o $T/heraldo.mp3
+          mkdir -p /tmp/tomas && cp $T/*.mp3 /tmp/tomas/
           ls -la /tmp/tomas
       - name: Cortar y convertir
         run: |
