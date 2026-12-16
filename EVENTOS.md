@@ -11,7 +11,8 @@ Reproduce la cinemática **solo para ti, donde estás parado y hacia donde miras
 | Comando | Duración |
 | --- | --- |
 | `/function elegidos:prueba/despertar` | 40 s (la cámara te enfoca a ti al final) |
-| `/function elegidos:prueba/jefe` | 25 s (aparece un jefe de prueba inmóvil e invulnerable 4 bloques delante, y se borra solo) |
+| `/function elegidos:prueba/jefe` | 25 s (el jefe de prueba sale rompiendo el suelo 4 bloques delante, inmóvil e invulnerable, y se borra solo) |
+| `/function elegidos:prueba/fase2` | 22 s (el jefe libera a los Espejos del Eco y uno lanza la Dimensión espejo; no atacan) |
 | `/function elegidos:prueba/victoria` | 18 s |
 
 Las pruebas se pueden saltar manteniendo la tecla de saltar cinemática.
@@ -23,7 +24,7 @@ Las pruebas se pueden saltar manteniendo la tecla de saltar cinemática.
 | `/function elegidos:puntos/santuario` | Marca el Santuario donde estás parado. Mira hacia la escena: las cámaras se orientan con tu mirada. |
 | `/function elegidos:puntos/arena` | Marca la arena del jefe. Los jugadores aparecen 6 bloques detrás del punto y el jefe 4 bloques delante. |
 
-Cada punto deja su chunk siempre cargado para que el evento lo encuentre aunque nadie esté cerca.
+Cada punto es un soporte de armadura invisible (las cámaras lo siguen) y deja su chunk siempre cargado. Los puntos marcados con la versión anterior se convierten solos.
 
 ## 2. Activar los eventos
 
@@ -37,12 +38,12 @@ Quien escribe el comando es el «director»: la cámara del despertar lo enfoca 
 
 ## 3. El jefe: Heraldo del Eco
 
-Esqueleto del Mundo Cero con textura propia (Entity Texture Features la reconoce por el nombre), 600 de vida, espada de netherita sellada y barra de jefe.
+Sale rompiendo el suelo: las losas se levantan quebradas, saltan escombros y queda un hoyo. Esqueleto del Mundo Cero con textura propia (Entity Texture Features la reconoce por el nombre), 600 de vida, espada de netherita sellada y barra de jefe.
 
 | Fase | Vida | Habilidades |
 | --- | --- | --- |
 | 1 | 600–301 | **Pulso del Eco** cada 6 s (anillo magenta 1 s antes; 8 de daño y lanzamiento a 7 bloques) · **Salto de fase** cada 10 s (aparece a la espalda de un jugador) · **Ecos menores** cada 15 s (3 vex de 20 s) |
-| 2 | 300–121 | Oscuridad al empezar, más rápido, pulso cada 4,5 s, 4 ecos · **Lluvia de textura**: marca el suelo bajo cada jugador y golpea ahí 1,5 s después (10 de daño) |
+| 2 | 300–121 | Cinemática corta y libera a **dos Espejos del Eco** (mini jefes ilusionadores de 80 de vida que salen del suelo). Cada 8 s cada Espejo abre la **Dimensión espejo**: anillo de cristales que gira, náusea, y tres copias falsas; el real se esconde entre ellas. El jefe va más rápido, pulso cada 4,5 s, 4 ecos y **Lluvia de textura** (marca el suelo bajo cada jugador y golpea ahí 1,5 s después) |
 | 3 | 120–0 | Fuerza y brillo, aún más rápido, pulso cada 3 s |
 
 Al morir: cinemática de victoria con gancho al episodio 2 y recompensa para quien esté en la arena (estrella del Nether, tótem y 30 niveles).

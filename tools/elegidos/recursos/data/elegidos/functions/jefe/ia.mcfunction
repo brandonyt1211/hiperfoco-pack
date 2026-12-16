@@ -1,4 +1,5 @@
 # Se ejecuta como el jefe, en su posición, cada tick
+tp @e[type=minecraft:marker,tag=eco_jefe_pos,limit=1] ~ ~ ~
 execute store result score #hp eco_var run data get entity @s Health 1
 execute store result bossbar elegidos:jefe value run scoreboard players get #hp eco_var
 bossbar set elegidos:jefe players @a[distance=..64]

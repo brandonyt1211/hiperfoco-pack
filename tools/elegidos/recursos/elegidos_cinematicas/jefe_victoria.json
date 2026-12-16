@@ -33,13 +33,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -81,7 +81,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -111,13 +111,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -159,7 +159,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
        },
        "fov": {
         "keyframes": [

@@ -8,8 +8,8 @@ import json, os, re, sys
 OUT = sys.argv[1]
 FMT = sys.argv[2] if len(sys.argv) > 2 else None
 
-SANT = "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
-ARENA = "@e[type=minecraft:marker,tag=eco_p_arena,limit=1]"
+SANT = "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
+ARENA = "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
 LIDER = "@a[tag=eco_lider,limit=1]"
 JEFE = "@e[type=minecraft:wither_skeleton,tag=eco_jefe,limit=1]"
 
@@ -26,7 +26,7 @@ def meta(id_, nombre, desc, **extra):
     m.update(extra)
     return m
 
-def cam(t0, dur, origen, p0, p1, mira, fov=(70, 70), mira_parte=None, mira_y=0.0, temblor=0.0, id_=None):
+def cam(t0, dur, origen, p0, p1, mira, fov=(70, 70), mira_parte=None, mira_y=0.0, temblor=0.0, id_=None, mira_adelante=0.0):
     """Cámara anclada a una entidad, en el espacio de su mirada: x = adelante, y = arriba, z = derecha."""
     o = {
         "position_mode": V("relative"), "position_space": V("base"),
@@ -41,6 +41,9 @@ def cam(t0, dur, origen, p0, p1, mira, fov=(70, 70), mira_parte=None, mira_y=0.0
         o["look_at_part.y"] = V(mira_parte)
     if mira_y:
         o["look_at_offset.y"] = V(mira_y)
+    if mira_adelante:
+        o["look_at_offset.x"] = V(mira_adelante)
+        o["look_at_offset.space"] = V("base")
     if temblor:
         o.update({"cam_breath_enabled": V(True), "cam_breath_intensity": V(temblor), "cam_breath_type": V("perlin")})
     c = {"start_time": t0, "duration": dur, "objects": o}
@@ -114,6 +117,7 @@ despertar = {
             (19.0, sonido("minecraft:entity.lightning_bolt.thunder", 1.0, 0.7, "weather")),
             (19.1, sonido("minecraft:block.beacon.power_select", 1.0, 0.5)),
             (19.2, solo_lider("execute at @s run particle minecraft:end_rod ~ ~1 ~ 0.6 1.2 0.6 0.05 150 force")),
+            (19.3, solo_lider("execute at @s run particle minecraft:end_rod ~ ~10 ~ 0.15 10 0.15 0 300 force")),
             (31.0, sonido("minecraft:block.respawn_anchor.charge", 0.8, 0.5)),
             (35.5, sonido("minecraft:block.end_portal.spawn", 0.7, 0.8)),
         ]),
@@ -126,14 +130,15 @@ jefe = {
     "meta": meta("jefe_aparicion", "El Heraldo del Eco", "Presentación del jefe en la arena.", block_mob_ai=True),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
-            cam(0, 7, ARENA, (14, 12, -14), (14, 7, 10), ARENA, (65, 60), mira_y=1.5, temblor=0.03),
+            cam(0, 2.2, ARENA, (16, 13, -14), (15, 10, -6), ARENA, (65, 62), mira_y=0.5, mira_adelante=4.0, temblor=0.03),
+            cam(2.2, 4.8, ARENA, (9, 0.6, 5), (8, 1.8, 3), ARENA, (55, 48), mira_y=1.2, mira_adelante=4.0, temblor=0.10),
             cam(7, 8, JEFE, (5, 0.4, 1.5), (2.4, 1.3, 0.6), JEFE, (60, 45), mira_parte=88.0),
             cam(15, 6, ARENA, (-14, 6, 3), (-17, 11, -3), JEFE, (70, 70), mira_parte=60.0, temblor=0.04),
             cam(21, 4, JEFE, (1.8, 1.5, 0), (1.5, 1.6, 0), JEFE, (40, 34), mira_parte=90.0, temblor=0.12),
         ]},
         franjas(T2),
         {"type": "OVERLAY", "clips": [
-            fundido(0, 1.5, 1.0, 0.0), destello(1.9, 1.0, "#FF00DC"),
+            fundido(0, 1.5, 1.0, 0.0), destello(2.0, 0.5, "#3A2A1E"), destello(4.6, 0.8, "#FF00DC"),
             sub(7.5, 3.5, "Heraldo del Eco: ¿Diez? Él siempre elige a diez."),
             sub(11.5, 3.5, "Heraldo del Eco: Yo fui uno de ellos. En el Mundo Cero."),
             sub(15.5, 4.5, "Heraldo del Eco: Kenji... ¿todavía no les contaste?"),
@@ -146,13 +151,44 @@ jefe = {
         ]},
         eventos(T2, [
             (0.2, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.8, "hostile")),
-            (1.9, sonido("minecraft:entity.wither.spawn", 0.9, 0.7, "hostile")),
-            (2.0, solo_lider(f"execute at {JEFE} run particle minecraft:explosion_emitter ~ ~1 ~ 0 0 0 0 1 force")),
-            (2.1, solo_lider(f"execute at {JEFE} run particle minecraft:dust 1 0 0.86 2 ~ ~1 ~ 1.5 2 1.5 0 300 force")),
+            (1.0, sonido("minecraft:entity.warden.dig", 1.0, 0.6, "hostile")),
+            (2.0, sonido("minecraft:entity.wither.spawn", 0.9, 0.7, "hostile")),
+            (2.1, sonido("minecraft:entity.warden.emerge", 1.0, 0.7, "hostile")),
+            (4.6, sonido("minecraft:entity.ender_dragon.growl", 0.8, 0.6, "hostile")),
             (7.0, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.6, "hostile")),
             (15.5, sonido("minecraft:entity.warden.roar", 1.0, 0.8, "hostile")),
             (21.0, sonido("minecraft:music.dragon", 0.8, 1.0, "music")),
             (21.1, sonido("minecraft:entity.wither.ambient", 1.0, 0.5, "hostile")),
+        ]),
+    ]},
+}
+
+# ---------------------------------------------------------------- 2b) Fase 2: los Espejos del Eco
+T4 = 8
+fase2 = {
+    "meta": meta("jefe_fase2", "Los Espejos del Eco", "Mitad del combate: el jefe libera a sus mini jefes ilusionistas.", block_mob_ai=True),
+    "timeline": {"tracks": [
+        {"type": "CAMERA", "clips": [
+            cam(0, 3.5, JEFE, (3.2, 0.3, 1.2), (2.4, 0.8, -0.6), JEFE, (55, 45), mira_parte=85.0, temblor=0.08),
+            cam(3.5, 4.5, JEFE, (10, 4.5, -7), (8, 3, 7), JEFE, (68, 72), mira_parte=50.0, temblor=0.03),
+        ]},
+        franjas(T4),
+        {"type": "OVERLAY", "clips": [
+            destello(0.0, 0.6, "#FF00DC"), destello(4.4, 0.9, "#7FE8FF"),
+            sub(0.6, 3.2, "Heraldo del Eco: ¿Creen que pueden confiar en lo que ven?"),
+            sub(4.0, 3.6, "Heraldo del Eco: Espejos... despierten."),
+            sub(5.6, 2.2, "FASE 2\nLos Espejos del Eco", y=0.42, escala=2.4),
+        ]},
+        {"type": "ADJUST", "clips": [
+            {"start_time": 4.2, "duration": 1.6, "objects": {
+                "invert": K((0, 0.0), (0.25, 0.7), (0.6, 0.0), (0.85, 0.5), (1.6, 0.0)),
+                "hue": K((0, 0.0), (0.8, 0.35), (1.6, 0.0))}},
+        ]},
+        eventos(T4, [
+            (0.1, sonido("minecraft:entity.wither.spawn", 0.8, 1.2, "hostile")),
+            (1.0, sonido("minecraft:entity.illusioner.prepare_mirror", 1.0, 0.7, "hostile")),
+            (4.3, sonido("minecraft:entity.illusioner.mirror_move", 1.0, 0.6, "hostile")),
+            (4.4, sonido("minecraft:block.amethyst_block.resonate", 1.0, 0.5)),
         ]),
     ]},
 }
@@ -237,7 +273,7 @@ def revisar(script, sch):
                     if tp == "ENUM" and v not in d["enum"]: errores.append(f"{donde}: {ruta}={v} fuera de {d['enum']}")
     return errores
 
-PRUEBA = "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+PRUEBA = "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
 JEFE_PRUEBA = "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
 
 def version_prueba(s, id_):
@@ -253,7 +289,8 @@ def version_prueba(s, id_):
 os.makedirs(OUT, exist_ok=True)
 sch = tablas(FMT) if FMT else None
 total_err = 0
-for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_victoria", victoria),
+for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_fase2", fase2), ("jefe_victoria", victoria),
+                  ("prueba_fase2", version_prueba(fase2, "prueba_fase2")),
                   ("prueba_despertar", version_prueba(despertar, "prueba_despertar")),
                   ("prueba_jefe", version_prueba(jefe, "prueba_jefe")),
                   ("prueba_victoria", version_prueba(victoria, "prueba_victoria"))):

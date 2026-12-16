@@ -1,3 +1,3 @@
-kill @e[type=minecraft:marker,tag=eco_prueba]
-kill @e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba]
+kill @e[tag=eco_prueba_obj]
+kill @e[type=minecraft:armor_stand,tag=eco_prueba]
 stopsound @a music

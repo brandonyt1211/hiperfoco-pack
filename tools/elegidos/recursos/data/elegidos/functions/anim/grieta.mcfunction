@@ -1,0 +1,31 @@
+# El suelo se parte desde abajo: losas que se levantan quebradas, escombros que saltan y un hoyo oscuro
+particle minecraft:block minecraft:dirt ~ ~0.3 ~ 1.2 0.3 1.2 0 90 force
+particle minecraft:block minecraft:stone ~ ~0.3 ~ 1.2 0.3 1.2 0 90 force
+particle minecraft:block minecraft:gravel ~ ~0.6 ~ 0.8 0.8 0.8 0 50 force
+particle minecraft:poof ~ ~0.4 ~ 1.4 0.2 1.4 0.03 50 force
+particle minecraft:dust 1 0 0.86 1.2 ~ ~0.4 ~ 0.6 0.2 0.6 0 30 force
+playsound minecraft:entity.warden.emerge hostile @a ~ ~ ~ 2 0.8
+playsound minecraft:block.rooted_dirt.break hostile @a ~ ~ ~ 2 0.5
+playsound minecraft:block.stone.break hostile @a ~ ~ ~ 2 0.5
+playsound minecraft:entity.generic.explode hostile @a ~ ~ ~ 1.2 0.6
+summon minecraft:block_display ~0 ~-0.97 ~0 {Tags:["eco_temp","eco_grieta","eco_hoyo","eco_nuevo"],block_state:{Name:"minecraft:black_concrete"},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-1.1f,0f,-1.1f],scale:[2.2f,1f,2.2f]}}
+summon minecraft:block_display ~1.7 ~0 ~0.0 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:coarse_dirt"},transformation:{left_rotation:[-0.183f,0.683f,-0.183f,0.683f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~1.66 ~0 ~1.2 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:stone"},transformation:{left_rotation:[-0.2224f,0.4487f,-0.0801f,0.8619f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~0.74 ~0 ~2.28 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:dirt"},transformation:{left_rotation:[-0.345f,0.1291f,-0.102f,0.9241f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~-0.53 ~0 ~1.62 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:cobblestone"},transformation:{left_rotation:[-0.2131f,-0.1421f,0.083f,0.9631f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~-1.66 ~0 ~1.2 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:rooted_dirt"},transformation:{left_rotation:[-0.2224f,-0.4487f,0.0801f,0.8619f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~-2.4 ~0 ~0.0 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:deepslate"},transformation:{left_rotation:[-0.2763f,-0.6509f,0.2763f,0.6509f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~-1.38 ~0 ~-1.0 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:stone"},transformation:{left_rotation:[-0.0486f,-0.8753f,0.1618f,0.4532f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~-0.63 ~0 ~-1.95 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:coarse_dirt"},transformation:{left_rotation:[-0.0927f,-0.9459f,0.2797f,0.1359f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~0.74 ~0 ~-2.28 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:gravel"},transformation:{left_rotation:[0.102f,-0.9241f,0.345f,-0.1291f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~1.38 ~0 ~-1.0 {Tags:["eco_temp","eco_grieta","eco_losa","eco_nuevo"],block_state:{Name:"minecraft:cobbled_deepslate"},transformation:{left_rotation:[0.0486f,-0.8753f,0.1618f,-0.4532f],right_rotation:[0f,0f,0f,1f],translation:[-0.5f,-1.05f,-0.5f],scale:[1f,1f,1f]}}
+summon minecraft:block_display ~0.76 ~0 ~0.24 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:stone"},transformation:{left_rotation:[0.0f,0.0f,0.0f,1.0f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~0.37 ~0 ~0.71 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:dirt"},transformation:{left_rotation:[0.2853f,0.3353f,0.2147f,0.8718f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~-0.24 ~0 ~0.76 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:cobblestone"},transformation:{left_rotation:[0.5f,0.5f,0.5f,0.5f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~-0.71 ~0 ~0.37 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:gravel"},transformation:{left_rotation:[0.5f,0.5f,0.7071f,0.0f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~-0.76 ~0 ~-0.24 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:stone"},transformation:{left_rotation:[0.25f,0.433f,0.75f,-0.433f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~-0.37 ~0 ~-0.71 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:dirt"},transformation:{left_rotation:[-0.1477f,0.4147f,0.6477f,-0.6218f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~0.24 ~0 ~-0.76 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:cobblestone"},transformation:{left_rotation:[-0.5f,0.5f,0.5f,-0.5f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+summon minecraft:block_display ~0.71 ~0 ~-0.37 {Tags:["eco_temp","eco_grieta","eco_escombro","eco_nuevo"],block_state:{Name:"minecraft:gravel"},transformation:{left_rotation:[-0.6218f,0.6477f,0.4147f,-0.1477f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.6f,-0.2f],scale:[0.4f,0.4f,0.4f]}}
+scoreboard players set @e[tag=eco_nuevo] eco_vida 160
+tag @e[tag=eco_nuevo] remove eco_nuevo

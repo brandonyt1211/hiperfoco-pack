@@ -24,7 +24,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 7,
+      "duration": 2.2,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -33,23 +33,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 14
+          "value": 16
          },
          {
-          "time": 7,
-          "value": 14
+          "time": 2.2,
+          "value": 15
          }
         ]
        },
@@ -57,11 +57,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 12
+          "value": 13
          },
          {
-          "time": 7,
-          "value": 7
+          "time": 2.2,
+          "value": 10
          }
         ]
        },
@@ -72,8 +72,8 @@
           "value": -14
          },
          {
-          "time": 7,
-          "value": 10
+          "time": 2.2,
+          "value": -6
          }
         ]
        },
@@ -81,7 +81,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -90,19 +90,118 @@
           "value": 65
          },
          {
-          "time": 7,
-          "value": 60
+          "time": 2.2,
+          "value": 62
          }
         ]
        },
        "look_at_offset.y": {
-        "value": 1.5
+        "value": 0.5
+       },
+       "look_at_offset.x": {
+        "value": 4.0
+       },
+       "look_at_offset.space": {
+        "value": "base"
        },
        "cam_breath_enabled": {
         "value": true
        },
        "cam_breath_intensity": {
         "value": 0.03
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 2.2,
+      "duration": 4.8,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 9
+         },
+         {
+          "time": 4.8,
+          "value": 8
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.6
+         },
+         {
+          "time": 4.8,
+          "value": 1.8
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 5
+         },
+         {
+          "time": 4.8,
+          "value": 3
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 55
+         },
+         {
+          "time": 4.8,
+          "value": 48
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 1.2
+       },
+       "look_at_offset.x": {
+        "value": 4.0
+       },
+       "look_at_offset.space": {
+        "value": "base"
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.1
        },
        "cam_breath_type": {
         "value": "perlin"
@@ -198,13 +297,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -428,8 +527,39 @@
       }
      },
      {
-      "start_time": 1.9,
-      "duration": 1.0,
+      "start_time": 2.0,
+      "duration": 0.5,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#3A2A1E"
+       },
+       "z_index": {
+        "value": 60
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.12,
+          "value": 0.85
+         },
+         {
+          "time": 0.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 4.6,
+      "duration": 0.8,
       "objects": {
        "layer_type": {
         "value": "fade"
@@ -451,7 +581,7 @@
           "value": 0.85
          },
          {
-          "time": 1.0,
+          "time": 0.8,
           "value": 0.0
          }
         ]
@@ -697,16 +827,20 @@
           "value": "/playsound minecraft:entity.warden.heartbeat hostile @s ~ ~ ~ 1.0 0.8"
          },
          {
-          "time": 1.9,
-          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.9 0.7"
+          "time": 1.0,
+          "value": "/playsound minecraft:entity.warden.dig hostile @s ~ ~ ~ 1.0 0.6"
          },
          {
           "time": 2.0,
-          "value": "/execute if entity @s[tag=eco_lider] run execute at @e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1] run particle minecraft:explosion_emitter ~ ~1 ~ 0 0 0 0 1 force"
+          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.9 0.7"
          },
          {
           "time": 2.1,
-          "value": "/execute if entity @s[tag=eco_lider] run execute at @e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1] run particle minecraft:dust 1 0 0.86 2 ~ ~1 ~ 1.5 2 1.5 0 300 force"
+          "value": "/playsound minecraft:entity.warden.emerge hostile @s ~ ~ ~ 1.0 0.7"
+         },
+         {
+          "time": 4.6,
+          "value": "/playsound minecraft:entity.ender_dragon.growl hostile @s ~ ~ ~ 0.8 0.6"
          },
          {
           "time": 7.0,

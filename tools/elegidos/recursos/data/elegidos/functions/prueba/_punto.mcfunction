@@ -1,7 +1,6 @@
 # Punto de prueba donde está quien prueba (no toca los puntos reales)
-kill @e[type=minecraft:marker,tag=eco_prueba]
-kill @e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba]
-summon minecraft:marker ~ ~ ~ {Tags:["eco_prueba"]}
-tp @e[type=minecraft:marker,tag=eco_prueba,limit=1] ~ ~ ~ ~ 0
+function elegidos:prueba/limpiar
+summon minecraft:armor_stand ~ ~ ~ {Tags:["eco_prueba","eco_prueba_obj"],Marker:1b,Invisible:1b,NoGravity:1b,Invulnerable:1b,Silent:1b,DisabledSlots:4144959}
+tp @e[type=minecraft:armor_stand,tag=eco_prueba,limit=1] ~ ~ ~ ~ 0
 tag @a remove eco_lider
 tag @s add eco_lider

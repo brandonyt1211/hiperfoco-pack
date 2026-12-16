@@ -33,13 +33,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -81,7 +81,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -120,13 +120,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -168,7 +168,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -285,13 +285,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -333,7 +333,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:marker,tag=eco_p_santuario,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_p_santuario,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -924,6 +924,10 @@
          {
           "time": 19.2,
           "value": "/execute if entity @s[tag=eco_lider] run execute at @s run particle minecraft:end_rod ~ ~1 ~ 0.6 1.2 0.6 0.05 150 force"
+         },
+         {
+          "time": 19.3,
+          "value": "/execute if entity @s[tag=eco_lider] run execute at @s run particle minecraft:end_rod ~ ~10 ~ 0.15 10 0.15 0 300 force"
          },
          {
           "time": 31.0,
