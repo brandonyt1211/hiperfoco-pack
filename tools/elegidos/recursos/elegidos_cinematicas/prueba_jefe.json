@@ -1052,7 +1052,7 @@
      },
      {
       "start_time": 18.1,
-      "duration": 3.9,
+      "duration": 4.5,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1083,11 +1083,11 @@
           "value": 1.0
          },
          {
-          "time": 3.5,
+          "time": 4.1,
           "value": 1.0
          },
          {
-          "time": 3.9,
+          "time": 4.5,
           "value": 0.0
          }
         ]
