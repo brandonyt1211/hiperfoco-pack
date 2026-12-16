@@ -155,8 +155,8 @@ https://modrinth.com/mod/the-bumblezone-fabric/version/PgRWKquP  # The Bumblezon
 https://edge.forgecdn.net/files/8968/175/SAdmin-1.20.1-1.0.3.jar  # SAdmin-1.20.1-1.0.3.jar
 
 # ItemDisabled: bloquea el USO de items sin borrarlos (/itemdisabled disable|enable ...). Lo maneja el comando /sinequipo.
-https://modrinth.com/mod/3qhc1MJE/version/rQWjvnki  # CatoAPI 1.6-beta (dependencia de ItemDisabled)
-https://modrinth.com/mod/dZZbwSVC/version/Os9SGGiW  # ItemDisabled 1.4-beta (Fabric 1.20.1)
+https://modrinth.com/mod/catoapi/version/rQWjvnki  # CatoAPI 1.6-beta
+https://modrinth.com/mod/itemdisabled/version/Os9SGGiW  # ItemDisabled 1.4-beta
 
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
