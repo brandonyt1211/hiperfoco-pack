@@ -168,7 +168,7 @@ https://modrinth.com/mod/replaymod/version/ReB0T2tK @cliente  # ReplayMod 1.20.1
 https://modrinth.com/mod/replaymodcinematics/version/aBSGk079 @cliente  # Replay Mod Cinematics: Camera Paths for ReForgedPlay 0.8.1+fabric-1.20.1
 
 # --- Transformarse en mobs (solo admin: lista blanca con /function elegidos:forma/configurar) ---
-https://modrinth.com/mod/woodwalkers
+https://modrinth.com/mod/woodwalkers/version/rnxXXoos  # woodwalkers 1.20.1-fabric-5.8.13
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
@@ -184,3 +184,4 @@ https://modrinth.com/mod/bclib/version/t2JmkvrM  # BCLib 3.0.18
 https://modrinth.com/mod/libz/version/BEPAjfEE  # LibZ 1.0.3+1.20.1
 https://modrinth.com/mod/yacl/version/dvS5DjUA  # YetAnotherConfigLib (YACL) 3.6.6+1.20.1-fabric
 https://modrinth.com/mod/midnightlib/version/rXX4FCV8  # MidnightLib 1.9.3+1.20.1-fabric
+https://modrinth.com/mod/crafted-core/version/H11ywB5r  # CraftedCore 1.20.1-fabric-5.8.3 (la necesita woodwalkers)
