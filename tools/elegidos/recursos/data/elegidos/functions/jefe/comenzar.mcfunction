@@ -15,4 +15,4 @@ scoreboard players set #lluvia eco_t 0
 bossbar set elegidos:jefe visible true
 execute at @e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1] run title @a[distance=..64] actionbar {"text":"¡Derroten al Heraldo del Eco!","color":"light_purple","bold":true}
 execute as @a at @s run playsound minecraft:entity.wither.ambient hostile @s ~ ~ ~ 1 0.5
-tellraw @a[distance=..64] [{"text":"<Heraldo del Eco> ","color":"light_purple","bold":true},{"text":"Vengan. He olvidado mundos enteros; ustedes no serán difíciles.","color":"white","italic":true,"bold":false}]
+function elegidos:voz/h09

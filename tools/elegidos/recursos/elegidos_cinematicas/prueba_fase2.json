@@ -714,6 +714,10 @@
           "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
          },
          {
+          "time": 0.6,
+          "value": "/playsound elegidos:voz.h06 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 4.5,
           "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
          },
@@ -722,12 +726,20 @@
           "value": "/playsound minecraft:entity.warden.emerge hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
+          "time": 5.2,
+          "value": "/playsound elegidos:voz.h07 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 8.6,
           "value": "/playsound minecraft:entity.ender_dragon.growl hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
           "time": 9.2,
           "value": "/playsound minecraft:entity.illusioner.prepare_mirror hostile @s ~ ~ ~ 1.0 0.7"
+         },
+         {
+          "time": 9.4,
+          "value": "/playsound elegidos:voz.h08 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 12.4,

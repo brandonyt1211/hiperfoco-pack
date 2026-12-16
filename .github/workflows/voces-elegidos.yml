@@ -1,0 +1,50 @@
+name: Voces de Los Elegidos del Caos
+
+# Descarga las tomas de ElevenLabs (enlaces firmados que se pasan al lanzar, no se guardan en el repo),
+# las corta en líneas, les pone efecto y las deja como .ogg dentro del mod. Luego recompila los mods.
+on:
+  workflow_dispatch:
+    inputs:
+      narrador: { description: 'Enlace de la toma del narrador', required: true }
+      kenji: { description: 'Enlace de la toma de Kenji_Nak', required: true }
+      heraldo: { description: 'Enlace de la toma del Heraldo', required: true }
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Descargar tomas
+        env:
+          NARRADOR: ${{ inputs.narrador }}
+          KENJI: ${{ inputs.kenji }}
+          HERALDO: ${{ inputs.heraldo }}
+        run: |
+          mkdir -p /tmp/tomas
+          curl -fsSL "$NARRADOR" -o /tmp/tomas/narrador.mp3
+          curl -fsSL "$KENJI" -o /tmp/tomas/kenji.mp3
+          curl -fsSL "$HERALDO" -o /tmp/tomas/heraldo.mp3
+          ls -la /tmp/tomas
+      - name: Cortar y convertir
+        run: |
+          P=tools/elegidos/recursos/resourcepacks/prioridad/assets/elegidos
+          rm -rf $P/sounds/voz
+          python3 tools/elegidos/voces/procesar.py /tmp/tomas $P/sounds/voz $P/sounds.json
+          cat tools/elegidos/voces/duraciones.json
+      - name: Guardar y recompilar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name hiperfoco-bot
+          git config user.email hiperfoco-bot@users.noreply.github.com
+          git add tools/elegidos
+          git commit -m "Voces de Los Elegidos del Caos" || exit 0
+          git pull --rebase -q origin main
+          git push -q origin HEAD:main
+          gh workflow run compilar-mods.yml --ref main

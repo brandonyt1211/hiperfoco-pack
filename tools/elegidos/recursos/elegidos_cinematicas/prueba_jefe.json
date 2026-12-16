@@ -1470,8 +1470,28 @@
           "value": "/playsound minecraft:music.overworld.deep_dark music @s ~ ~ ~ 0.7 1.0"
          },
          {
+          "time": 1.05,
+          "value": "/playsound elegidos:voz.n05 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 5,
+          "value": "/playsound elegidos:voz.n06 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 9,
+          "value": "/playsound elegidos:voz.n07 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 13,
+          "value": "/playsound elegidos:voz.n08 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 13.6,
           "value": "/playsound minecraft:entity.chicken.ambient neutral @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 17,
+          "value": "/playsound elegidos:voz.n09 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 20.5,
@@ -1486,20 +1506,40 @@
           "value": "/playsound minecraft:entity.chicken.hurt neutral @s ~ ~ ~ 1.0 1.4"
          },
          {
+          "time": 23.5,
+          "value": "/playsound elegidos:voz.h01 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 26.0,
           "value": "/playsound minecraft:block.beacon.deactivate master @s ~ ~ ~ 1.0 1.6"
+         },
+         {
+          "time": 26.6,
+          "value": "/playsound elegidos:voz.h02 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 30.0,
           "value": "/playsound minecraft:entity.zombie_villager.converted hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
+          "time": 30.5,
+          "value": "/playsound elegidos:voz.h03 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 33.5,
           "value": "/playsound minecraft:entity.warden.heartbeat hostile @s ~ ~ ~ 1.0 0.6"
          },
          {
+          "time": 34,
+          "value": "/playsound elegidos:voz.h04 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 38.0,
           "value": "/playsound minecraft:entity.warden.roar hostile @s ~ ~ ~ 1.0 0.8"
+         },
+         {
+          "time": 38.05,
+          "value": "/playsound elegidos:voz.h05 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 42.0,

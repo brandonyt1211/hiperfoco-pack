@@ -298,6 +298,66 @@ def revisar(script, sch):
                     if tp == "ENUM" and v not in d["enum"]: errores.append(f"{donde}: {ruta}={v} fuera de {d['enum']}")
     return errores
 
+# ---------------------------------------------------------------- Voces (ElevenLabs, ver voces/)
+VOCES = {
+    "Cada mundo empieza igual. Una semilla. Un amanecer.": "n01",
+    "Y alguien que decide las reglas.": "n02",
+    "Hoy llegan diez.": "n03",
+    "Creen que vienen a jugar.": "n04",
+    "Antes de este mundo existió otro: el Mundo Cero.": "n05",
+    "Su guardián era el Heraldo, el primero de los elegidos.": "n06",
+    "Cuando el dios nuevo lo borró todo, el Heraldo no desapareció.": "n07",
+    "Quedó atrapado bajo la roca... convertido en un error.": "n08",
+    "Y desde entonces tiene hambre de todo lo que sí existe.": "n09",
+    "El Heraldo del Eco cayó.": "n10",
+    "Pero el Eco no olvida a quienes lo despiertan.": "n11",
+    "Kenji_Nak: Bienvenidos al Santuario.": "k01",
+    "Kenji_Nak: Aquí nada les hace daño. Afuera... todo.": "k02",
+    "Kenji_Nak: Y el diamante sigue sellado. No pregunten por qué.": "k03",
+    "Heraldo del Eco: Algo que existe...": "h01",
+    "Heraldo del Eco: ...y ahora no.": "h02",
+    "Heraldo del Eco: Así se siente ser borrado.": "h03",
+    "Heraldo del Eco: ¿Diez? Él siempre elige a diez.": "h04",
+    "Heraldo del Eco: Kenji... ¿todavía no les contaste?": "h05",
+    "Heraldo del Eco: ¿Creían que esta era mi forma?": "h06",
+    "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas.": "h07",
+    "Heraldo del Eco: Espejos... despierten.": "h08",
+}
+_dur_f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces", "duraciones.json")
+DURACIONES = json.load(open(_dur_f)) if os.path.exists(_dur_f) else {}
+
+def con_voces(s):
+    """Por cada subtítulo con voz: suena la línea (categoría voz) y el subtítulo dura al menos lo que la voz."""
+    pistas = s["timeline"]["tracks"]
+    ev = next(t for t in pistas if t["type"] == "EVENT")["clips"][0]["objects"]["command"]["keyframes"]
+    usados = {round(k["time"], 2) for k in ev}
+    subs = sorted((c for t in pistas for c in t.get("clips", [])
+                   if c["objects"].get("layer_type", {}).get("value") == "subtitle"), key=lambda c: c["start_time"])
+    for i, c in enumerate(subs):
+        vid = VOCES.get(c["objects"]["text"]["value"])
+        if not vid:
+            continue
+        t = c["start_time"]
+        while round(t, 2) in usados:
+            t += 0.05
+        usados.add(round(t, 2))
+        ev.append({"time": round(t, 2), "value": sonido(f"elegidos:voz.{vid}", 1.0, 1.0, "voice")})
+        d = DURACIONES.get(vid)
+        if d:
+            sig = subs[i + 1]["start_time"] if i + 1 < len(subs) else s["timeline"].get("duration", 999)
+            nueva = round(min(max(c["duration"], d + 0.5), max(c["duration"], sig - t - 0.1)), 2)
+            if nueva != c["duration"]:
+                op = c["objects"]["opacity"]["keyframes"]
+                op[-2]["time"], op[-1]["time"] = round(nueva - 0.4, 2), nueva
+                c["duration"] = nueva
+            if d > sig - t:
+                print(f"aviso: la voz {vid} ({d}s) se cruza con el subtítulo siguiente ({sig - t:.1f}s)")
+    ev.sort(key=lambda k: k["time"])
+    return s
+
+for _s in (despertar, jefe, fase2, victoria):
+    con_voces(_s)
+
 PRUEBA = "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
 JEFE_PRUEBA = "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
 

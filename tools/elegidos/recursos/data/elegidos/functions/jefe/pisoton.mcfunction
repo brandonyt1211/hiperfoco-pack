@@ -8,4 +8,4 @@ playsound minecraft:entity.ravager.roar hostile @a ~ ~ ~ 2 0.6
 execute if score #fase eco_var matches 2 as @a[distance=..6,gamemode=!spectator,gamemode=!creative] run damage @s 9 minecraft:magic
 execute if score #fase eco_var matches 3.. as @a[distance=..6,gamemode=!spectator,gamemode=!creative] run damage @s 12 minecraft:magic
 effect give @a[distance=..6,gamemode=!spectator,gamemode=!creative] minecraft:levitation 1 2 true
-execute if predicate elegidos:azar_05 run tellraw @a[distance=..64] [{"text":"<Heraldo del Eco> ","color":"light_purple","bold":true},{"text":"Aplastarlos no es nada personal.","color":"white","italic":true,"bold":false}]
+execute if predicate elegidos:azar_05 run function elegidos:voz/h14

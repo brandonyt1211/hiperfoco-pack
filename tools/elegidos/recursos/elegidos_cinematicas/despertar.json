@@ -910,8 +910,24 @@
           "value": "/playsound minecraft:ambient.cave ambient @s ~ ~ ~ 1.0 0.6"
          },
          {
+          "time": 1.5,
+          "value": "/playsound elegidos:voz.n01 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 6,
+          "value": "/playsound elegidos:voz.n02 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 9.0,
           "value": "/playsound minecraft:block.bell.resonate master @s ~ ~ ~ 0.7 0.5"
+         },
+         {
+          "time": 10,
+          "value": "/playsound elegidos:voz.n03 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 14.5,
+          "value": "/playsound elegidos:voz.n04 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 19.0,
@@ -930,8 +946,20 @@
           "value": "/execute if entity @s[tag=eco_lider] run execute at @s run particle minecraft:end_rod ~ ~10 ~ 0.15 10 0.15 0 300 force"
          },
          {
+          "time": 21,
+          "value": "/playsound elegidos:voz.k01 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 25.5,
+          "value": "/playsound elegidos:voz.k02 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 31.0,
           "value": "/playsound minecraft:block.respawn_anchor.charge master @s ~ ~ ~ 0.8 0.5"
+         },
+         {
+          "time": 31.05,
+          "value": "/playsound elegidos:voz.k03 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 35.5,
