@@ -1,6 +1,8 @@
 scoreboard players set #jefe eco_var 0
 schedule clear elegidos:jefe/invocar
 schedule clear elegidos:jefe/comenzar
+schedule clear elegidos:jefe/prepelea_2
+schedule clear elegidos:jefe/prepelea_3
 schedule clear elegidos:jefe/reanudar
 schedule clear elegidos:fase2/romper
 schedule clear elegidos:fase2/espejos

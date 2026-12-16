@@ -7,4 +7,4 @@ schedule function elegidos:jefe/invocar 20s
 schedule function elegidos:intro/agarrar 23s
 schedule function elegidos:intro/convertir 26s
 schedule function elegidos:intro/absorber 30s
-schedule function elegidos:jefe/comenzar 47s
+schedule function elegidos:jefe/prepelea 47s
