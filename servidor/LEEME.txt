@@ -10,3 +10,9 @@ Comando (solo ops):
 
 Quitan solo las RECETAS. Lo que ya exista (cofres, aldeanos) sigue funcionando.
 Despues de cambiar sinequipo.json: /reload
+
+Spawn con efectos (datapacks/hiperfoco_spawn.zip):
+  Regeneracion y vision nocturna solo en el spawn (centro -16 67 276, radio 40, solo Overworld).
+  Para cambiar el radio o el centro: abre el zip, edita data/hiperfoco/functions/spawn_loop.mcfunction
+  y vuelve a subirlo a world/datapacks; luego /reload.
+  Se quita con: /datapack disable "file/hiperfoco_spawn.zip"
