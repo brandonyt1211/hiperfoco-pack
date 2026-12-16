@@ -154,6 +154,9 @@ https://modrinth.com/mod/the-bumblezone-fabric/version/PgRWKquP  # The Bumblezon
 # Quien sea op (/op nombre) ya puede usarlo; no hay nada mas que configurar.
 https://edge.forgecdn.net/files/8968/175/SAdmin-1.20.1-1.0.3.jar  # SAdmin-1.20.1-1.0.3.jar
 
+# ItemDisabled: bloquea el USO de items sin borrarlos (/itemdisabled disable|enable ...). Lo maneja el comando /sinequipo.
+https://modrinth.com/mod/dZZbwSVC/version/Os9SGGiW  # ItemDisabled 1.4-beta (Fabric 1.20.1)
+
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
