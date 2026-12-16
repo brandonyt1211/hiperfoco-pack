@@ -26,13 +26,16 @@ def norm(w):
     w = ''.join(c for c in w if unicodedata.category(c) != 'Mn')
     return re.sub(r'[^a-z0-9ñ]', '', w)
 
+import numpy as np
 from faster_whisper import WhisperModel
 modelo = WhisperModel("small", device="cpu", compute_type="int8")
 
 duraciones, sonidos = {}, {}
 for quien, items in lineas.items():
     f = os.path.join(ent, quien + '.mp3')
-    segs, _ = modelo.transcribe(f, language="es", word_timestamps=True, vad_filter=False)
+    crudo = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'],
+                           capture_output=True, check=True).stdout
+    segs, _ = modelo.transcribe(np.frombuffer(crudo, dtype=np.float32), language="es", word_timestamps=True, vad_filter=False)
     pal = [(norm(w.word), w.start, w.end) for s in segs for w in s.words if norm(w.word)]
     esperadas, dueño = [], []
     for k, (vid, texto) in enumerate(items):
