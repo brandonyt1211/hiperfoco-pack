@@ -13,7 +13,7 @@ import java.nio.file.StandardCopyOption;
  * cada vez que arranca el juego o el servidor, para que /icinematics play las encuentre.
  */
 public class Instalador implements ModInitializer {
-    private static final String[] GUIONES = {"despertar", "jefe_aparicion", "jefe_victoria"};
+    private static final String[] GUIONES = {"despertar", "jefe_aparicion", "jefe_victoria", "prueba_despertar", "prueba_jefe", "prueba_victoria"};
 
     @Override
     public void onInitialize() {

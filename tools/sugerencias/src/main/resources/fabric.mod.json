@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "hiperfoco_sugerencias",
+  "version": "${version}",
+  "name": "Hiperfoco Sugerencias",
+  "description": "Comando /sugerencia: guarda las ideas de los jugadores y las envía a la página web del servidor (y a Discord si se configura).",
+  "authors": ["Kenji_Nak"],
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": { "server": ["hiperfoco.sugerencias.Sugerencias"] },
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.20.x", "fabric-api": "*", "java": ">=17" }
+}

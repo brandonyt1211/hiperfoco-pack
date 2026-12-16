@@ -237,10 +237,26 @@ def revisar(script, sch):
                     if tp == "ENUM" and v not in d["enum"]: errores.append(f"{donde}: {ruta}={v} fuera de {d['enum']}")
     return errores
 
+PRUEBA = "@e[type=minecraft:marker,tag=eco_prueba,limit=1]"
+JEFE_PRUEBA = "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+
+def version_prueba(s, id_):
+    """Misma cinemática, anclada al punto de prueba (donde está quien la prueba) y al jefe de prueba."""
+    t = json.dumps(s, ensure_ascii=False)
+    t = t.replace(json.dumps(SANT)[1:-1], PRUEBA).replace(json.dumps(ARENA)[1:-1], PRUEBA).replace(json.dumps(JEFE)[1:-1], JEFE_PRUEBA)
+    p = json.loads(t)
+    p["meta"]["id"] = id_
+    p["meta"]["name"] = "Prueba: " + p["meta"]["name"]
+    p["meta"]["skippable"] = True
+    return p
+
 os.makedirs(OUT, exist_ok=True)
 sch = tablas(FMT) if FMT else None
 total_err = 0
-for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_victoria", victoria)):
+for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_victoria", victoria),
+                  ("prueba_despertar", version_prueba(despertar, "prueba_despertar")),
+                  ("prueba_jefe", version_prueba(jefe, "prueba_jefe")),
+                  ("prueba_victoria", version_prueba(victoria, "prueba_victoria"))):
     if sch:
         e = revisar(s, sch)
         total_err += len(e)

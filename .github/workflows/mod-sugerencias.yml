@@ -1,0 +1,60 @@
+name: Compilar mod de sugerencias
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/sugerencias/**'
+      - '.github/workflows/mod-sugerencias.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: armar-pack
+  cancel-in-progress: false
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Compilar
+        run: gradle build --no-daemon -p tools/sugerencias
+
+      - name: Copiar el jar a extra/mods-servidor
+        run: |
+          rm -f extra/mods-servidor/hiperfoco-sugerencias-*.jar
+          cp tools/sugerencias/build/libs/hiperfoco-sugerencias-1.0.0.jar extra/mods-servidor/
+          ls -la extra/mods-servidor
+
+      - name: Guardar el jar y rearmar el pack
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "hiperfoco-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add extra/mods-servidor/
+          if git diff --cached --quiet; then
+            echo "El jar no cambió."
+            exit 0
+          fi
+          git commit -m "Mod de sugerencias compilado"
+          for i in 1 2 3; do
+            if git push; then break; fi
+            git pull --rebase
+          done
+          gh workflow run armar-pack.yml --ref main
