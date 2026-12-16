@@ -328,5 +328,15 @@
     "stream": true
    }
   ]
+ },
+ "voz.h18": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h18",
+    "stream": true
+   }
+  ]
  }
 }
