@@ -47,9 +47,10 @@ jobs:
         if: always()
         run: |
           if [ -f arranque-prueba.log ]; then
-            n=$(grep -ciE "Failed to load function|Couldn't load function|Unknown function" arranque-prueba.log || true)
-            echo "Funciones con error: $n"
-            grep -iE "Failed to load function|Couldn't load function|Unknown function" -A4 arranque-prueba.log | head -120 || true
+            echo "Funciones de otros mods con error: $(grep -ciE "Failed to load function" arranque-prueba.log || true)"
+            echo "Funciones de elegidos con error: $(grep -ciE "Failed to load function elegidos:" arranque-prueba.log || true)"
+            grep -iE "Failed to load function elegidos:" -A1 arranque-prueba.log | head -80 || true
+            grep -iE "Elegidos del Caos|immersive.?cinematics.*(error|fail)" arranque-prueba.log | head -20 || true
           fi
 
       - name: Subir el registro si falló
