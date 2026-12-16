@@ -1,6 +1,153 @@
 {
-  "narrador": ["n01","n02","n03","n04","n05","n06","n07","n08","n09","n10","n11","n12","n13"],
-  "kenji": ["k01","k02","k03"],
-  "heraldo": ["h01","h02","h03","h04","h05","h06","h07","h08","h09","h10","h11","h12","h13","h14","h15","h16","h17","h18"],
-  "_fase2_heraldo": ["h06","h07","h08","h13","h14","h15","h18"]
+ "narrador": [
+  [
+   "n01",
+   "Cada mundo empieza igual. Una semilla, un amanecer."
+  ],
+  [
+   "n02",
+   "Y alguien que decide las reglas."
+  ],
+  [
+   "n03",
+   "Hoy llegan diez."
+  ],
+  [
+   "n04",
+   "Creen que vienen a jugar."
+  ],
+  [
+   "n05",
+   "Antes de este mundo existió otro: el Mundo Cero."
+  ],
+  [
+   "n06",
+   "Su guardián era el Heraldo, el primero de los elegidos."
+  ],
+  [
+   "n07",
+   "Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."
+  ],
+  [
+   "n08",
+   "Quedó atrapado bajo la roca, convertido en un error."
+  ],
+  [
+   "n09",
+   "Y desde entonces tiene hambre de todo lo que sí existe."
+  ],
+  [
+   "n10",
+   "El Heraldo del Eco cayó."
+  ],
+  [
+   "n11",
+   "Pero el Eco no olvida a quienes lo despiertan."
+  ],
+  [
+   "n12",
+   "Diez jugadores. Un mundo nuevo. Y un dios que todavía no se ha presentado."
+  ],
+  [
+   "n13",
+   "Bajo la arena, algo que no debería existir acaba de abrir los ojos."
+  ]
+ ],
+ "kenji": [
+  [
+   "k01",
+   "Bienvenidos al Santuario."
+  ],
+  [
+   "k02",
+   "Aquí nada les hace daño. Afuera... todo."
+  ],
+  [
+   "k03",
+   "Y el diamante sigue sellado. No pregunten por qué."
+  ]
+ ],
+ "heraldo": [
+  [
+   "h01",
+   "Algo que existe..."
+  ],
+  [
+   "h02",
+   "...y ahora no."
+  ],
+  [
+   "h03",
+   "Así se siente ser borrado."
+  ],
+  [
+   "h04",
+   "¿Diez? Él siempre elige a diez."
+  ],
+  [
+   "h05",
+   "Kenji... ¿todavía no les contaste?"
+  ],
+  [
+   "h06",
+   "¿Creían que esta era mi forma?"
+  ],
+  [
+   "h07",
+   "¡El Mundo Cero me hizo más grande que sus reglas!"
+  ],
+  [
+   "h08",
+   "Espejos... despierten."
+  ],
+  [
+   "h09",
+   "Vengan. He olvidado mundos enteros; ustedes no serán difíciles."
+  ],
+  [
+   "h10",
+   "Mis ecos recuerdan sus nombres."
+  ],
+  [
+   "h11",
+   "Detrás de ti."
+  ],
+  [
+   "h12",
+   "¿Eso es todo? Todavía no han visto lo que soy."
+  ],
+  [
+   "h13",
+   "Ahora sí. Mírenme bien."
+  ],
+  [
+   "h14",
+   "Aplastarlos no es nada personal."
+  ],
+  [
+   "h15",
+   "Si caigo, el Eco me recordará. ¿A ustedes quién los recordará?"
+  ],
+  [
+   "h16",
+   "Uno por uno, o todos juntos. Me da igual."
+  ],
+  [
+   "h17",
+   "El primero que caiga será el primero que olvide."
+  ],
+  [
+   "h18",
+   "Esto... no ha terminado. Volveré."
+  ]
+ ],
+ "_fase2_heraldo": [
+  "h06",
+  "h07",
+  "h08",
+  "h13",
+  "h14",
+  "h15",
+  "h18"
+ ]
 }

@@ -1,59 +1,71 @@
-"""Corta cada toma de ElevenLabs en líneas (separadas por silencios largos) y las pasa a .ogg para Minecraft.
+"""Corta cada toma de ElevenLabs en sus líneas y las pasa a .ogg para Minecraft.
+
+Los cortes salen de una transcripción con marcas de tiempo por palabra (faster-whisper): cada línea va
+desde su primera palabra hasta la última, así no importa cuánto duren las pausas.
 Uso: python procesar.py <carpeta con narrador.mp3, kenji.mp3, heraldo.mp3> <carpeta sounds/voz> <sounds.json>
-El Heraldo lleva efecto: voz más grave, eco y un poco de distorsión digital.
 """
-import json, os, re, subprocess, sys
+import difflib, json, os, re, subprocess, sys, unicodedata
 
 ent, sal, sj = sys.argv[1:4]
+AQUI = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(sal, exist_ok=True)
-lineas = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lineas.json')))
+lineas = json.load(open(os.path.join(AQUI, 'lineas.json'), encoding='utf-8'))
 fase2 = set(lineas.pop("_fase2_heraldo"))
-# Procesado mínimo para que suenen naturales: solo nivel parejo. El Heraldo lleva un poco de sala;
-# en la fase 2, apenas más grave y con eco de caverna suave.
+
 # Ritmo: las tomas salen pausadas, así que se aceleran sin cambiar el tono (atempo). El narrador además
-# sube un poco el tono para que no suene grave.
+# sube un poco el tono para que no suene grave. El Heraldo lleva sala; en la fase 2, más cuerpo y eco.
 efecto = {
     "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.13,highpass=f=60,loudnorm=I=-16:TP=-1.5",
     "kenji": "atempo=1.15,highpass=f=60,loudnorm=I=-16:TP=-1.5",
     "heraldo": "atempo=1.18,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
     "heraldo_f2": "atempo=1.12,highpass=f=40,bass=g=3:f=90,aecho=0.9:0.55:60|130|240:0.18|0.1|0.05,loudnorm=I=-15:TP=-1.5",
 }
+
+def norm(w):
+    w = unicodedata.normalize('NFD', w.lower())
+    w = ''.join(c for c in w if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[^a-z0-9ñ]', '', w)
+
+from faster_whisper import WhisperModel
+modelo = WhisperModel("small", device="cpu", compute_type="int8")
+
 duraciones, sonidos = {}, {}
-for archivo, ids in lineas.items():
-    quien = archivo.rstrip('0123456789')
-    f = os.path.join(ent, archivo + '.mp3')
-    # Se buscan todos los silencios (desde medio segundo) y se corta en los N-1 más largos: así cada
-    # línea queda entera aunque tenga pausas propias, y no depende de un largo fijo de separación.
-    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'silencedetect=noise=-42dB:d=0.45', '-f', 'null', '-'],
-                       capture_output=True, text=True).stderr
-    ini = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', r)]
-    fin = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', r)]
-    dur = re.search(r'Duration: (\d+):(\d+):([\d.]+)', dur_txt := r).groups()
-    total = int(dur[0]) * 3600 + int(dur[1]) * 60 + float(dur[2])
-    sil = [(a_, b_) for a_, b_ in zip(ini, fin) if a_ > 0.05 and b_ < total - 0.05]
-    cortar = sorted(sorted(sil, key=lambda x: x[0] - x[1])[:len(ids) - 1])
-    if len(cortar) < len(ids) - 1:
-        sys.exit(f'{quien}: hay menos pausas que líneas')
-    cortes, t = [], (fin[0] if ini and ini[0] <= 0.05 else 0.0)
-    for a_, b_ in cortar:
-        cortes.append((t, a_)); t = b_
-    fin_audio = ini[-1] if ini and ini[-1] > t and (not fin or fin[-1] >= total - 0.06 or len(fin) < len(ini)) else total
-    cortes.append((t, fin_audio))
-    print(quien, 'segmentos', len(cortes), 'esperados', len(ids), [round(b - a, 2) for a, b in cortes])
-    if len(cortes) != len(ids):
-        sys.exit(f'{quien}: el número de cortes no coincide')
-    for i, (a, b) in zip(ids, cortes):
-        if i == '_':
-            continue
-        a, b = max(0, a - 0.08), b + 0.15
-        out = os.path.join(sal, i + '.ogg')
+for quien, items in lineas.items():
+    f = os.path.join(ent, quien + '.mp3')
+    segs, _ = modelo.transcribe(f, language="es", word_timestamps=True, vad_filter=False)
+    pal = [(norm(w.word), w.start, w.end) for s in segs for w in s.words if norm(w.word)]
+    esperadas, dueño = [], []
+    for k, (vid, texto) in enumerate(items):
+        for w in texto.split():
+            if norm(w):
+                esperadas.append(norm(w)); dueño.append(k)
+    sm = difflib.SequenceMatcher(None, esperadas, [p[0] for p in pal], autojunk=False)
+    rango = {}
+    for a, b, n in sm.get_matching_blocks():
+        for j in range(n):
+            k = dueño[a + j]; t0, t1 = pal[b + j][1], pal[b + j][2]
+            r = rango.setdefault(k, [t0, t1]); r[0] = min(r[0], t0); r[1] = max(r[1], t1)
+    faltan = [items[k][0] for k in range(len(items)) if k not in rango]
+    print(quien, 'palabras', len(pal), 'esperadas', len(esperadas), 'coinciden', sum(n for *_, n in sm.get_matching_blocks()))
+    if faltan:
+        sys.exit(f'{quien}: no encontré en el audio las líneas {faltan}')
+    for k, (vid, texto) in enumerate(items):
+        a, b = rango[k]
+        # margen: hasta la mitad del silencio con la línea vecina, como mucho 0,25 s
+        prev_fin = rango[k - 1][1] if k > 0 else 0.0
+        sig_ini = rango[k + 1][0] if k + 1 < len(items) else b + 0.6
+        a = max(prev_fin + (a - prev_fin) / 2, a - 0.25, 0.0)
+        b = min(b + (sig_ini - b) / 2, b + 0.35)
+        out = os.path.join(sal, vid + '.ogg')
         subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', f,
-                        '-af', efecto['heraldo_f2' if i in fase2 else quien] + ',afade=t=in:d=0.05', '-ac', '1', '-ar', '44100', '-c:a', 'libvorbis', '-q:a', '7', out], check=True)
+                        '-af', efecto['heraldo_f2' if vid in fase2 else quien] + ',afade=t=in:d=0.03',
+                        '-ac', '1', '-ar', '44100', '-c:a', 'libvorbis', '-q:a', '7', out], check=True)
         d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out],
                                  capture_output=True, text=True).stdout)
-        duraciones[i] = round(d, 2)
-        sonidos['voz.' + i] = {"category": "voice", "subtitle": "elegidos.voz." + quien,
-                               "sounds": [{"name": "elegidos:voz/" + i, "stream": True}]}
+        duraciones[vid] = round(d, 2)
+        sonidos['voz.' + vid] = {"category": "voice", "subtitle": "elegidos.voz." + quien,
+                                 "sounds": [{"name": "elegidos:voz/" + vid, "stream": True}]}
+        print(f'  {vid} {a:6.2f}-{b:6.2f}  {d:4.2f}s  {texto}')
 json.dump(sonidos, open(sj, 'w'), indent=1)
-json.dump(duraciones, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'duraciones.json'), 'w'), indent=1)
+json.dump(duraciones, open(os.path.join(AQUI, 'duraciones.json'), 'w'), indent=1)
 print('listo', len(duraciones), 'voces')
