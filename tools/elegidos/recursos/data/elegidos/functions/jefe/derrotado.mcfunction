@@ -11,4 +11,4 @@ tag @a remove eco_lider
 execute at @e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1] run tag @p[distance=..64] add eco_lider
 execute at @e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1] run effect give @a[distance=..64] minecraft:resistance 20 4 true
 execute unless entity @e[type=minecraft:giant,tag=eco_vencido] run schedule function elegidos:jefe/victoria 2s
-execute if entity @e[type=minecraft:giant,tag=eco_vencido] run schedule function elegidos:jefe/victoria 16s
+execute if entity @e[type=minecraft:giant,tag=eco_vencido] run schedule function elegidos:jefe/victoria 19s
