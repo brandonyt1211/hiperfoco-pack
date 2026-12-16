@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/cube_all", "textures": { "all": "elegidos:item/cubo_error", "particle": "elegidos:item/cubo_error" } }

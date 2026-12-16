@@ -124,71 +124,96 @@ despertar = {
     ]},
 }
 
-# ---------------------------------------------------------------- 2) Aparición del Heraldo del Eco
-T2 = 25
+# ---------------------------------------------------------------- 2) Historia y aparición del Heraldo del Eco
+POLLO = "@e[type=minecraft:chicken,tag=eco_pollo,limit=1]"
+CUBO = "@e[type=minecraft:item_display,tag=eco_cubo_error,limit=1]"
+ANCLA_F2 = "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+T2 = 47
 jefe = {
-    "meta": meta("jefe_aparicion", "El Heraldo del Eco", "Presentación del jefe en la arena.", block_mob_ai=True),
+    "meta": meta("jefe_aparicion", "El Heraldo del Eco", "La historia del jefe, la gallina y su aparición.", block_mob_ai=True),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
-            cam(0, 2.2, ARENA, (16, 13, -14), (15, 10, -6), ARENA, (65, 62), mira_y=0.5, mira_adelante=4.0, temblor=0.03),
-            cam(2.2, 4.8, ARENA, (9, 0.6, 5), (8, 1.8, 3), ARENA, (55, 48), mira_y=1.2, mira_adelante=4.0, temblor=0.10),
-            cam(7, 8, JEFE, (5, 0.4, 1.5), (2.4, 1.3, 0.6), JEFE, (60, 45), mira_parte=88.0),
-            cam(15, 6, ARENA, (-14, 6, 3), (-17, 11, -3), JEFE, (70, 70), mira_parte=60.0, temblor=0.04),
-            cam(21, 4, JEFE, (1.8, 1.5, 0), (1.5, 1.6, 0), JEFE, (40, 34), mira_parte=90.0, temblor=0.12),
+            cam(0, 6.5, ARENA, (22, 16, -18), (18, 12, 12), ARENA, (65, 60), mira_y=0.5, mira_adelante=4.0, temblor=0.02),
+            cam(6.5, 7, ARENA, (14, 3, -4), (9, 2, 3), ARENA, (55, 50), mira_y=0.4, mira_adelante=4.0, temblor=0.02),
+            cam(13.5, 7, POLLO, (2.4, 0.5, 0.8), (1.6, 0.35, -0.5), POLLO, (50, 42), mira_parte=60.0, temblor=0.04),
+            cam(20.5, 5.5, ARENA, (9.5, 0.8, 3), (8, 2.2, 2), ARENA, (60, 52), mira_y=1.8, mira_adelante=4.0, temblor=0.12),
+            cam(26, 4, CUBO, (1.8, 0.2, 0.6), (1.3, 0.1, -0.4), CUBO, (45, 38), temblor=0.03),
+            cam(30, 3.5, JEFE, (2.2, 1.0, 1.2), (2.6, 1.3, 0.2), JEFE, (55, 50), mira_parte=70.0),
+            cam(33.5, 8.5, JEFE, (5, 0.4, 1.5), (2.4, 1.3, 0.6), JEFE, (60, 45), mira_parte=88.0),
+            cam(42, 5, JEFE, (1.8, 1.5, 0), (1.5, 1.6, 0), JEFE, (40, 34), mira_parte=90.0, temblor=0.12),
         ]},
         franjas(T2),
         {"type": "OVERLAY", "clips": [
-            fundido(0, 1.5, 1.0, 0.0), destello(2.0, 0.5, "#3A2A1E"), destello(4.6, 0.8, "#FF00DC"),
-            sub(7.5, 3.5, "Heraldo del Eco: ¿Diez? Él siempre elige a diez."),
-            sub(11.5, 3.5, "Heraldo del Eco: Yo fui uno de ellos. En el Mundo Cero."),
-            sub(15.5, 4.5, "Heraldo del Eco: Kenji... ¿todavía no les contaste?"),
-            sub(21, 3.6, "HERALDO DEL ECO\nGuardián del Mundo Cero", y=0.45, escala=2.8),
+            fundido(0, 1.5, 1.0, 0.0), destello(20.5, 0.5, "#3A2A1E"), destello(26.0, 0.8, "#FF00DC"), destello(30.0, 0.6, "#FFFFFF"),
+            sub(1, 3.8, "Antes de este mundo existió otro: el Mundo Cero."),
+            sub(5, 3.8, "Su guardián era el Heraldo, el primero de los elegidos."),
+            sub(9, 3.8, "Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."),
+            sub(13, 3.8, "Quedó atrapado bajo la roca... convertido en un error."),
+            sub(17, 3.3, "Y desde entonces tiene hambre de todo lo que sí existe."),
+            sub(23.5, 2.4, "Heraldo del Eco: Algo que existe..."),
+            sub(26.6, 3.0, "Heraldo del Eco: ...y ahora no."),
+            sub(30.5, 3.0, "Heraldo del Eco: Así se siente ser borrado."),
+            sub(34, 3.5, "Heraldo del Eco: ¿Diez? Él siempre elige a diez."),
+            sub(38, 3.8, "Heraldo del Eco: Kenji... ¿todavía no les contaste?"),
+            sub(42.2, 4.4, "HERALDO DEL ECO\nEl error del Mundo Cero", y=0.45, escala=2.8),
         ]},
         {"type": "ADJUST", "clips": [
-            {"start_time": 2, "duration": 23, "objects": {
+            {"start_time": 0, "duration": 13.5, "objects": {"saturation": V(-0.25), "temperature": V(-0.15), "contrast": V(0.1)}},
+            {"start_time": 20.5, "duration": 26.5, "objects": {
                 "saturation": K((0, 0.0), (1.5, -0.3)), "contrast": K((0, 0.0), (1.5, 0.3)),
                 "temperature": K((0, 0.0), (1.5, -0.2))}},
+            {"start_time": 26.0, "duration": 1.2, "objects": {"invert": K((0, 0.0), (0.15, 0.8), (0.4, 0.0), (0.6, 0.5), (1.2, 0.0))}},
         ]},
         eventos(T2, [
-            (0.2, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.8, "hostile")),
-            (1.0, sonido("minecraft:entity.warden.dig", 1.0, 0.6, "hostile")),
-            (2.0, sonido("minecraft:entity.wither.spawn", 0.9, 0.7, "hostile")),
-            (2.1, sonido("minecraft:entity.warden.emerge", 1.0, 0.7, "hostile")),
-            (4.6, sonido("minecraft:entity.ender_dragon.growl", 0.8, 0.6, "hostile")),
-            (7.0, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.6, "hostile")),
-            (15.5, sonido("minecraft:entity.warden.roar", 1.0, 0.8, "hostile")),
-            (21.0, sonido("minecraft:music.dragon", 0.8, 1.0, "music")),
-            (21.1, sonido("minecraft:entity.wither.ambient", 1.0, 0.5, "hostile")),
+            (0.2, sonido("minecraft:ambient.cave", 1.0, 0.5, "ambient")),
+            (1.0, sonido("minecraft:music.overworld.deep_dark", 0.7, 1.0, "music")),
+            (13.6, sonido("minecraft:entity.chicken.ambient", 1.0, 1.0, "neutral")),
+            (20.5, sonido("minecraft:entity.warden.emerge", 1.0, 0.7, "hostile")),
+            (21.0, sonido("minecraft:entity.wither.spawn", 0.8, 0.7, "hostile")),
+            (23.0, sonido("minecraft:entity.chicken.hurt", 1.0, 1.4, "neutral")),
+            (26.0, sonido("minecraft:block.beacon.deactivate", 1.0, 1.6)),
+            (30.0, sonido("minecraft:entity.zombie_villager.converted", 1.0, 0.5, "hostile")),
+            (33.5, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.6, "hostile")),
+            (38.0, sonido("minecraft:entity.warden.roar", 1.0, 0.8, "hostile")),
+            (42.0, sonido("minecraft:music.dragon", 0.8, 1.0, "music")),
+            (42.1, sonido("minecraft:entity.wither.ambient", 1.0, 0.5, "hostile")),
         ]),
     ]},
 }
 
-# ---------------------------------------------------------------- 2b) Fase 2: los Espejos del Eco
-T4 = 8
+# ---------------------------------------------------------------- 2b) Fase 2: el Heraldo Despierto y los Espejos del Eco
+T4 = 15
 fase2 = {
-    "meta": meta("jefe_fase2", "Los Espejos del Eco", "Mitad del combate: el jefe libera a sus mini jefes ilusionistas.", block_mob_ai=True),
+    "meta": meta("jefe_fase2", "El Heraldo Despierto", "Mitad del combate: se rompe, sale gigante y libera a los Espejos.", block_mob_ai=True),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
-            cam(0, 3.5, JEFE, (3.2, 0.3, 1.2), (2.4, 0.8, -0.6), JEFE, (55, 45), mira_parte=85.0, temblor=0.08),
-            cam(3.5, 4.5, JEFE, (10, 4.5, -7), (8, 3, 7), JEFE, (68, 72), mira_parte=50.0, temblor=0.03),
+            cam(0, 4.5, ANCLA_F2, (3.4, 1.0, 1.3), (2.6, 1.4, -0.6), ANCLA_F2, (55, 45), mira_y=1.4, temblor=0.08),
+            cam(4.5, 4.5, ANCLA_F2, (13, 0.6, 5), (15, 1.0, 3), ANCLA_F2, (70, 74), mira_y=7.0, temblor=0.15),
+            cam(9, 6, ANCLA_F2, (20, 9, -12), (18, 7, 12), ANCLA_F2, (72, 72), mira_y=5.0, temblor=0.03),
         ]},
         franjas(T4),
         {"type": "OVERLAY", "clips": [
-            destello(0.0, 0.6, "#FF00DC"), destello(4.4, 0.9, "#7FE8FF"),
-            sub(0.6, 3.2, "Heraldo del Eco: ¿Creen que pueden confiar en lo que ven?"),
-            sub(4.0, 3.6, "Heraldo del Eco: Espejos... despierten."),
-            sub(5.6, 2.2, "FASE 2\nLos Espejos del Eco", y=0.42, escala=2.4),
+            destello(0.0, 0.6, "#FF00DC"), destello(4.5, 0.9, "#FFFFFF"), destello(9.0, 0.9, "#7FE8FF"),
+            sub(0.6, 3.6, "Heraldo del Eco: ¿Creían que esta era mi forma?"),
+            sub(5.2, 3.6, "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."),
+            sub(9.4, 3.0, "Heraldo del Eco: Espejos... despierten."),
+            sub(12.4, 2.5, "FASE 2\nEl Heraldo Despierto", y=0.42, escala=2.6),
         ]},
         {"type": "ADJUST", "clips": [
-            {"start_time": 4.2, "duration": 1.6, "objects": {
+            {"start_time": 1.0, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.7), (0.6, 0.0))}},
+            {"start_time": 2.5, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.8), (0.6, 0.0))}},
+            {"start_time": 4.5, "duration": 1.6, "objects": {
                 "invert": K((0, 0.0), (0.25, 0.7), (0.6, 0.0), (0.85, 0.5), (1.6, 0.0)),
                 "hue": K((0, 0.0), (0.8, 0.35), (1.6, 0.0))}},
+            {"start_time": 6.1, "duration": 8.9, "objects": {"saturation": V(-0.25), "contrast": V(0.3)}},
         ]},
         eventos(T4, [
             (0.1, sonido("minecraft:entity.wither.spawn", 0.8, 1.2, "hostile")),
-            (1.0, sonido("minecraft:entity.illusioner.prepare_mirror", 1.0, 0.7, "hostile")),
-            (4.3, sonido("minecraft:entity.illusioner.mirror_move", 1.0, 0.6, "hostile")),
-            (4.4, sonido("minecraft:block.amethyst_block.resonate", 1.0, 0.5)),
+            (4.5, sonido("minecraft:entity.generic.explode", 1.0, 0.6, "hostile")),
+            (5.0, sonido("minecraft:entity.warden.emerge", 1.0, 0.5, "hostile")),
+            (8.6, sonido("minecraft:entity.ender_dragon.growl", 1.0, 0.5, "hostile")),
+            (9.2, sonido("minecraft:entity.illusioner.prepare_mirror", 1.0, 0.7, "hostile")),
+            (12.4, sonido("minecraft:block.amethyst_block.resonate", 1.0, 0.5)),
         ]),
     ]},
 }
@@ -208,7 +233,7 @@ victoria = {
             sub(1, 4, "El Heraldo del Eco cayó."),
             sub(5.5, 4, "Pero el Eco no olvida a quienes lo despiertan."),
             sub(10, 4, "Jugadores en línea: 11", y=0.5, escala=2.4),
-            sub(14.5, 2.5, "Continuará...", y=0.5, escala=2.0),
+            sub(14.5, 2.5, "Continuará...\n(la gallina será recordada)", y=0.5, escala=2.0),
         ]},
         eventos(T3, [
             (0.1, sonido("minecraft:ui.toast.challenge_complete", 1.0, 1.0)),

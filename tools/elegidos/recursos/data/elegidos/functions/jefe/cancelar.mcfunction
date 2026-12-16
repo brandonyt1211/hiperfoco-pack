@@ -2,11 +2,21 @@ scoreboard players set #jefe eco_var 0
 schedule clear elegidos:jefe/invocar
 schedule clear elegidos:jefe/comenzar
 schedule clear elegidos:jefe/reanudar
+schedule clear elegidos:fase2/romper
+schedule clear elegidos:fase2/espejos
+schedule clear elegidos:intro/agarrar
+schedule clear elegidos:intro/convertir
+schedule clear elegidos:intro/absorber
+schedule clear elegidos:intro/temblor
 schedule clear elegidos:espejo/liberar
 schedule clear elegidos:evento/jefe_2
 schedule clear elegidos:evento/jefe_3
 bossbar set elegidos:jefe visible false
-kill @e[type=minecraft:wither_skeleton,tag=eco_jefe]
+kill @e[tag=eco_jefe]
+kill @e[type=minecraft:chicken,tag=eco_pollo]
+kill @e[tag=eco_cubo_error]
+kill @e[type=minecraft:armor_stand,tag=eco_ancla_f2]
+scoreboard players reset #dijo eco_var
 kill @e[type=minecraft:illusioner,tag=eco_espejo]
 kill @e[type=minecraft:illusioner,tag=eco_ilusion]
 kill @e[type=minecraft:vex,tag=eco_minion]

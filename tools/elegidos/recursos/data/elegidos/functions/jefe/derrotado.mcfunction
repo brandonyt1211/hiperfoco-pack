@@ -1,4 +1,5 @@
 scoreboard players set #jefe eco_var 0
+scoreboard players reset #dijo eco_var
 bossbar set elegidos:jefe visible false
 execute at @e[type=minecraft:marker,tag=eco_jefe_pos,limit=1] run function elegidos:anim/muerte
 kill @e[type=minecraft:marker,tag=eco_jefe_pos]

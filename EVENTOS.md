@@ -11,8 +11,8 @@ Reproduce la cinemática **solo para ti, donde estás parado y hacia donde miras
 | Comando | Duración |
 | --- | --- |
 | `/function elegidos:prueba/despertar` | 40 s (la cámara te enfoca a ti al final) |
-| `/function elegidos:prueba/jefe` | 25 s (el jefe de prueba sale rompiendo el suelo 4 bloques delante, inmóvil e invulnerable, y se borra solo) |
-| `/function elegidos:prueba/fase2` | 22 s (el jefe libera a los Espejos del Eco y uno lanza la Dimensión espejo; no atacan) |
+| `/function elegidos:prueba/jefe` | 47 s (historia del jefe, la gallina, el jefe sale rompiendo el suelo, la agarra y la convierte en cubo error; nada ataca y todo se borra solo) |
+| `/function elegidos:prueba/fase2` | 30 s (el jefe se rompe en cubos error, sale su forma gigante, libera a los Espejos y uno lanza la Dimensión espejo; nada ataca) |
 | `/function elegidos:prueba/victoria` | 18 s |
 
 Las pruebas se pueden saltar manteniendo la tecla de saltar cinemática.
@@ -31,12 +31,16 @@ Cada punto es un soporte de armadura invisible (las cámaras lo siguen) y deja s
 | Comando | Qué pasa |
 | --- | --- |
 | `/function elegidos:evento/despertar` | Aviso en pantalla, a los 3 s **todos los jugadores se teletransportan al Santuario** y empieza la cinemática del episodio 1 (40 s). Al revelar a quien activó el evento, cae la noche con tormenta. Al final vuelve el día. |
-| `/function elegidos:evento/jefe` | Aviso, a los 3 s **todos van a la arena**, cinemática de aparición (25 s) y empieza el combate. |
+| `/function elegidos:evento/jefe` | Aviso, a los 3 s **todos van a la arena**, cinemática con la historia del jefe y su aparición (47 s) y empieza el combate. |
 | `/function elegidos:jefe/cancelar` | Detiene el combate y quita al jefe. |
 
 Quien escribe el comando es el «director»: la cámara del despertar lo enfoca a él y los efectos únicos salen de él. Los espectadores no se mueven. Solo ven la cinemática quienes estén cerca del punto (48 bloques en el Santuario, 64 en la arena); como el evento los teletransporta, son todos.
 
 ## 3. El jefe: Heraldo del Eco
+
+**Historia.** Antes de este mundo existió el Mundo Cero. Su guardián, el Heraldo, era el primero de los elegidos. Cuando el dios nuevo lo borró todo, el Heraldo quedó atrapado bajo la roca convertido en un error, con hambre de todo lo que sí existe. En la presentación aparece una gallina en la arena: el Heraldo sale del suelo bajo ella, la agarra y la convierte en un cubo de textura faltante, que absorbe como su núcleo.
+
+**Formas.** Fase 1: esqueleto oscuro y sencillo, apenas brillan los ojos (parece fácil). Fase 2: se rompe en cubos error y de la tierra sale **el Heraldo Despierto**, un gigante de 12 bloques con la corrupción completa, que camina hacia el jugador más cercano y da pisotones. Los Espejos del Eco tienen la misma piel corrupta.
 
 Sale rompiendo el suelo: las losas se levantan quebradas, saltan escombros y queda un hoyo. Esqueleto del Mundo Cero con textura propia (Entity Texture Features la reconoce por el nombre), 600 de vida, espada de netherita sellada y barra de jefe.
 

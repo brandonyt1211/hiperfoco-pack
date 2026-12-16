@@ -1,9 +1,9 @@
 {
  "meta": {
   "id": "prueba_fase2",
-  "name": "Prueba: Los Espejos del Eco",
+  "name": "Prueba: El Heraldo Despierto",
   "author": "Kenji_Nak",
-  "description": "Mitad del combate: el jefe libera a sus mini jefes ilusionistas.",
+  "description": "Mitad del combate: se rompe, sale gigante y libera a los Espejos.",
   "block_keyboard": true,
   "block_mouse": true,
   "block_mob_ai": true,
@@ -24,7 +24,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 3.5,
+      "duration": 4.5,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -33,23 +33,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 3.2
+          "value": 3.4
          },
          {
-          "time": 3.5,
-          "value": 2.4
+          "time": 4.5,
+          "value": 2.6
          }
         ]
        },
@@ -57,11 +57,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 0.3
+          "value": 1.0
          },
          {
-          "time": 3.5,
-          "value": 0.8
+          "time": 4.5,
+          "value": 1.4
          }
         ]
        },
@@ -69,10 +69,10 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 1.2
+          "value": 1.3
          },
          {
-          "time": 3.5,
+          "time": 4.5,
           "value": -0.6
          }
         ]
@@ -81,7 +81,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -90,13 +90,13 @@
           "value": 55
          },
          {
-          "time": 3.5,
+          "time": 4.5,
           "value": 45
          }
         ]
        },
-       "look_at_part.y": {
-        "value": 85.0
+       "look_at_offset.y": {
+        "value": 1.4
        },
        "cam_breath_enabled": {
         "value": true
@@ -110,7 +110,7 @@
       }
      },
      {
-      "start_time": 3.5,
+      "start_time": 4.5,
       "duration": 4.5,
       "objects": {
        "position_mode": {
@@ -120,23 +120,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 10
+          "value": 13
          },
          {
           "time": 4.5,
-          "value": 8
+          "value": 15
          }
         ]
        },
@@ -144,11 +144,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 4.5
+          "value": 0.6
          },
          {
           "time": 4.5,
-          "value": 3
+          "value": 1.0
          }
         ]
        },
@@ -156,11 +156,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": -7
+          "value": 5
          },
          {
           "time": 4.5,
-          "value": 7
+          "value": 3
          }
         ]
        },
@@ -168,22 +168,109 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
        },
        "fov": {
         "keyframes": [
          {
           "time": 0,
-          "value": 68
+          "value": 70
          },
          {
           "time": 4.5,
+          "value": 74
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 7.0
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.15
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 9,
+      "duration": 6,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 20
+         },
+         {
+          "time": 6,
+          "value": 18
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 9
+         },
+         {
+          "time": 6,
+          "value": 7
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": -12
+         },
+         {
+          "time": 6,
+          "value": 12
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 72
+         },
+         {
+          "time": 6,
           "value": 72
          }
         ]
        },
-       "look_at_part.y": {
-        "value": 50.0
+       "look_at_offset.y": {
+        "value": 5.0
        },
        "cam_breath_enabled": {
         "value": true
@@ -203,7 +290,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 8,
+      "duration": 15,
       "objects": {
        "aspect_ratio": {
         "value": 2.35
@@ -219,11 +306,11 @@
           "value": 1.0
          },
          {
-          "time": 7.0,
+          "time": 14.0,
           "value": 1.0
          },
          {
-          "time": 8,
+          "time": 15,
           "value": 0.0
          }
         ]
@@ -267,7 +354,38 @@
       }
      },
      {
-      "start_time": 4.4,
+      "start_time": 4.5,
+      "duration": 0.9,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#FFFFFF"
+       },
+       "z_index": {
+        "value": 60
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.12,
+          "value": 0.85
+         },
+         {
+          "time": 0.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.0,
       "duration": 0.9,
       "objects": {
        "layer_type": {
@@ -299,57 +417,13 @@
      },
      {
       "start_time": 0.6,
-      "duration": 3.2,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "Heraldo del Eco: ¿Creen que pueden confiar en lo que ven?"
-       },
-       "x": {
-        "value": 0.5
-       },
-       "y": {
-        "value": 0.86
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 100
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.8000000000000003,
-          "value": 1.0
-         },
-         {
-          "time": 3.2,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 4.0,
       "duration": 3.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: Espejos... despierten."
+        "value": "Heraldo del Eco: ¿Creían que esta era mi forma?"
        },
        "x": {
         "value": 0.5
@@ -386,23 +460,23 @@
       }
      },
      {
-      "start_time": 5.6,
-      "duration": 2.2,
+      "start_time": 5.2,
+      "duration": 3.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "FASE 2\nLos Espejos del Eco"
+        "value": "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
        },
        "x": {
         "value": 0.5
        },
        "y": {
-        "value": 0.42
+        "value": 0.86
        },
        "font_scale": {
-        "value": 2.4
+        "value": 1.5
        },
        "z_index": {
         "value": 100
@@ -418,11 +492,99 @@
           "value": 1.0
          },
          {
-          "time": 1.8000000000000003,
+          "time": 3.2,
           "value": 1.0
          },
          {
-          "time": 2.2,
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.4,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "Heraldo del Eco: Espejos... despierten."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.86
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 12.4,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "FASE 2\nEl Heraldo Despierto"
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.42
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
           "value": 0.0
          }
         ]
@@ -435,7 +597,51 @@
     "type": "ADJUST",
     "clips": [
      {
-      "start_time": 4.2,
+      "start_time": 1.0,
+      "duration": 0.6,
+      "objects": {
+       "invert": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.15,
+          "value": 0.7
+         },
+         {
+          "time": 0.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.5,
+      "duration": 0.6,
+      "objects": {
+       "invert": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.15,
+          "value": 0.8
+         },
+         {
+          "time": 0.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 4.5,
       "duration": 1.6,
       "objects": {
        "invert": {
@@ -479,6 +685,18 @@
         ]
        }
       }
+     },
+     {
+      "start_time": 6.1,
+      "duration": 8.9,
+      "objects": {
+       "saturation": {
+        "value": -0.25
+       },
+       "contrast": {
+        "value": 0.3
+       }
+      }
      }
     ]
    },
@@ -487,7 +705,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 8,
+      "duration": 15,
       "objects": {
        "command": {
         "keyframes": [
@@ -496,15 +714,23 @@
           "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
          },
          {
-          "time": 1.0,
+          "time": 4.5,
+          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
+         },
+         {
+          "time": 5.0,
+          "value": "/playsound minecraft:entity.warden.emerge hostile @s ~ ~ ~ 1.0 0.5"
+         },
+         {
+          "time": 8.6,
+          "value": "/playsound minecraft:entity.ender_dragon.growl hostile @s ~ ~ ~ 1.0 0.5"
+         },
+         {
+          "time": 9.2,
           "value": "/playsound minecraft:entity.illusioner.prepare_mirror hostile @s ~ ~ ~ 1.0 0.7"
          },
          {
-          "time": 4.3,
-          "value": "/playsound minecraft:entity.illusioner.mirror_move hostile @s ~ ~ ~ 1.0 0.6"
-         },
-         {
-          "time": 4.4,
+          "time": 12.4,
           "value": "/playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 1.0 0.5"
          }
         ]
