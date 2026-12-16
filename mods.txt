@@ -170,6 +170,10 @@ https://modrinth.com/mod/replaymodcinematics/version/aBSGk079 @cliente  # Replay
 # --- Transformarse en mobs (solo admin: lista blanca con /function elegidos:forma/configurar) ---
 https://modrinth.com/mod/woodwalkers/version/rnxXXoos  # woodwalkers 1.20.1-fabric-5.8.13
 
+# --- Personajes propios para jugadores (como las nutrias de DEDsafío): Customizable Player Models ---
+# El admin le pone un modelo a cualquiera con /cpm setskin -f <jugador> <código del modelo>
+https://modrinth.com/mod/custom-player-models
+
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
 https://modrinth.com/mod/fabric-guard/version/UE2LuQGX @servidor  # Fabric Guard 1.6.2
