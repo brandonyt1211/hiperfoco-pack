@@ -3,6 +3,8 @@
 set -e
 cd "$(dirname "$0")"
 FMT="${1:-}"
+python3 texturas.py recursos > /dev/null
+python3 modelo_titan.py recursos > /dev/null
 python3 gen_cinematicas.py recursos/elegidos_cinematicas $FMT
 rm -rf .build && mkdir -p .build/stubs .build/clases
 javac --release 17 -d .build/stubs stubs/net/fabricmc/api/ModInitializer.java stubs/net/fabricmc/loader/api/FabricLoader.java

@@ -40,7 +40,7 @@ Quien escribe el comando es el «director»: la cámara del despertar lo enfoca 
 
 **Historia.** Antes de este mundo existió el Mundo Cero. Su guardián, el Heraldo, era el primero de los elegidos. Cuando el dios nuevo lo borró todo, el Heraldo quedó atrapado bajo la roca convertido en un error, con hambre de todo lo que sí existe. En la presentación aparece una gallina en la arena: el Heraldo sale del suelo bajo ella, la agarra y la convierte en un cubo de textura faltante, que absorbe como su núcleo.
 
-**Formas.** Fase 1: esqueleto oscuro y sencillo, apenas brillan los ojos (parece fácil). Fase 2: se rompe en cubos error y de la tierra sale **el Heraldo Despierto**, un gigante de 12 bloques con la corrupción completa, que camina hacia el jugador más cercano y da pisotones. Los Espejos del Eco tienen la misma piel corrupta.
+**Formas.** Fase 1: esqueleto oscuro y sencillo, apenas brillan los ojos (parece fácil). Fase 2: se rompe en cubos error y de la tierra sale **el Heraldo Despierto**, un titán de unos 12 bloques con modelo propio (Entity Model Features): armadura de placas con venas de energía, núcleo de cubo error en el pecho que late y se agranda al recibir golpes, puños de cubo error, púas en la espalda, una corona de cubos que gira sobre su cabeza y un anillo de cubos que orbita su torso. Camina hacia el jugador más cercano y da pisotones. Los Espejos del Eco tienen la misma piel corrupta.
 
 Sale rompiendo el suelo: las losas se levantan quebradas, saltan escombros y queda un hoyo. Esqueleto del Mundo Cero con textura propia (Entity Texture Features la reconoce por el nombre), 600 de vida, espada de netherita sellada y barra de jefe.
 
