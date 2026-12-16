@@ -1,0 +1,52 @@
+# Los Elegidos del Caos: eventos, cinemáticas y jefe
+
+Todo viene en el mod `extra/mods/elegidos-del-caos.jar`, que el launcher instala a los jugadores y Hiperfoco Sync al servidor. Las cinemáticas usan **ImmersiveCinematics** (en `mods.txt`), así que se ven con las texturas reales del pack y las skins de cada jugador.
+
+Los comandos son para administradores (op). Ayuda en el juego: `/function elegidos:ayuda`.
+
+## 1. Marcar los lugares (una sola vez)
+
+| Comando | Qué hace |
+| --- | --- |
+| `/function elegidos:puntos/santuario` | Marca el Santuario donde estás parado. Mira hacia la escena: las cámaras se orientan con tu mirada. |
+| `/function elegidos:puntos/arena` | Marca la arena del jefe. Los jugadores aparecen 6 bloques detrás del punto y el jefe 4 bloques delante. |
+
+Cada punto deja su chunk siempre cargado para que el evento lo encuentre aunque nadie esté cerca.
+
+## 2. Activar los eventos
+
+| Comando | Qué pasa |
+| --- | --- |
+| `/function elegidos:evento/despertar` | Aviso en pantalla, a los 3 s **todos los jugadores se teletransportan al Santuario** y empieza la cinemática del episodio 1 (40 s). Al revelar a quien activó el evento, cae la noche con tormenta. Al final vuelve el día. |
+| `/function elegidos:evento/jefe` | Aviso, a los 3 s **todos van a la arena**, cinemática de aparición (25 s) y empieza el combate. |
+| `/function elegidos:jefe/cancelar` | Detiene el combate y quita al jefe. |
+
+Quien escribe el comando es el «director»: la cámara del despertar lo enfoca a él y los efectos únicos salen de él. Los espectadores no se mueven. Solo ven la cinemática quienes estén cerca del punto (48 bloques en el Santuario, 64 en la arena); como el evento los teletransporta, son todos.
+
+## 3. El jefe: Heraldo del Eco
+
+Esqueleto del Mundo Cero con textura propia (Entity Texture Features la reconoce por el nombre), 600 de vida, espada de netherita sellada y barra de jefe.
+
+| Fase | Vida | Habilidades |
+| --- | --- | --- |
+| 1 | 600–301 | **Pulso del Eco** cada 6 s (anillo magenta 1 s antes; 8 de daño y lanzamiento a 7 bloques) · **Salto de fase** cada 10 s (aparece a la espalda de un jugador) · **Ecos menores** cada 15 s (3 vex de 20 s) |
+| 2 | 300–121 | Oscuridad al empezar, más rápido, pulso cada 4,5 s, 4 ecos · **Lluvia de textura**: marca el suelo bajo cada jugador y golpea ahí 1,5 s después (10 de daño) |
+| 3 | 120–0 | Fuerza y brillo, aún más rápido, pulso cada 3 s |
+
+Al morir: cinemática de victoria con gancho al episodio 2 y recompensa para quien esté en la arena (estrella del Nether, tótem y 30 niveles).
+
+Quien esté en creativo o espectador no recibe daño de las habilidades: para pelear, Kenji_Nak debe estar en supervivencia. Como el servidor no conserva el inventario, conviene avisar antes del combate.
+
+## 4. Cambiar algo
+
+Las fuentes están en `tools/elegidos/`:
+
+- `gen_cinematicas.py`: guiones de las cinemáticas (cámaras, subtítulos, sonidos).
+- `recursos/data/elegidos/functions/`: eventos y comportamiento del jefe.
+- `textura_jefe.py`: dibujo del jefe.
+
+Para rearmar el jar: `sh tools/elegidos/armar.sh` (Java 17 y Python con Pillow). En el juego, `/icinematics validate elegidos/despertar` revisa un guion.
+
+## 5. Grabar la serie
+
+**Replay Mod** y **ReplayModCinematics** vienen solo para jugadores. Quien grabe necesita FFmpeg instalado para exportar el video.

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "elegidos_del_caos",
+  "version": "1.0.0",
+  "name": "Los Elegidos del Caos",
+  "description": "Eventos con cinemáticas y el jefe Heraldo del Eco del servidor Hiperfoco. Ayuda: /function elegidos:ayuda",
+  "authors": ["Kenji_Nak"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["hiperfoco.elegidos.Instalador"] },
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.20.x", "fabric-api": "*" }
+}
