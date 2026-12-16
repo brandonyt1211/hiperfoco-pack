@@ -16,3 +16,8 @@ Spawn con efectos (datapacks/hiperfoco_spawn.zip):
   Para cambiar el radio o el centro: abre el zip, edita data/hiperfoco/functions/spawn_loop.mcfunction
   y vuelve a subirlo a world/datapacks; luego /reload.
   Se quita con: /datapack disable "file/hiperfoco_spawn.zip"
+
+Diamante/netherita inutilizables (config/disabler-server.json -> blocked_items):
+  Disabler borra esas herramientas y armaduras de inventarios, cofres, loot y resultados de crafteo.
+  No hay comando: para cambiarlo se edita el JSON y se REINICIA el servidor (no recarga en caliente).
+  Los lingotes, bloques y minerales de diamante/netherita no estan bloqueados.
