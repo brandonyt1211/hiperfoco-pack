@@ -7,8 +7,7 @@ on:
     inputs:
       narrador: { description: 'Enlace de la toma del narrador', required: true }
       kenji: { description: 'Enlace de la toma de Kenji_Nak', required: true }
-      narrador2: { description: 'Enlace de la toma 2 del narrador (inicio de eventos)', required: true }
-      heraldo3: { description: 'Enlace de la toma grave del Heraldo (fase 2)', required: true }
+      heraldo: { description: 'Enlace de la toma del Heraldo', required: true }
 
 permissions:
   contents: write
@@ -25,14 +24,12 @@ jobs:
         env:
           NARRADOR: ${{ inputs.narrador }}
           KENJI: ${{ inputs.kenji }}
-          NARRADOR2: ${{ inputs.narrador2 }}
-          HERALDO3: ${{ inputs.heraldo3 }}
+          HERALDO: ${{ inputs.heraldo }}
         run: |
           mkdir -p /tmp/tomas
           curl -fsSL "$NARRADOR" -o /tmp/tomas/narrador.mp3
           curl -fsSL "$KENJI" -o /tmp/tomas/kenji.mp3
-          curl -fsSL "$NARRADOR2" -o /tmp/tomas/narrador2.mp3
-          curl -fsSL "$HERALDO3" -o /tmp/tomas/heraldo3.mp3
+          curl -fsSL "$HERALDO" -o /tmp/tomas/heraldo.mp3
           ls -la /tmp/tomas
       - name: Cortar y convertir
         run: |

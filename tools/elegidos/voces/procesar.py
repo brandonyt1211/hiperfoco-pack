@@ -8,23 +8,20 @@ ent, sal, sj = sys.argv[1:4]
 os.makedirs(sal, exist_ok=True)
 lineas = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lineas.json')))
 fase2 = set(lineas.pop("_fase2_heraldo"))
-LIMPIA = "highpass=f=60,afftdn=nf=-30,acompressor=threshold=-20dB:ratio=3:attack=8:release=120,"
+# Procesado mínimo para que suenen naturales: solo nivel parejo. El Heraldo lleva un poco de sala;
+# en la fase 2, apenas más grave y con eco de caverna suave.
 efecto = {
-    "narrador": LIMPIA + "equalizer=f=180:t=q:w=1:g=2,loudnorm=I=-16:TP=-1.5",
-    "kenji": LIMPIA + "equalizer=f=3000:t=q:w=1:g=1.5,loudnorm=I=-16:TP=-1.5",
-    # Fase 1: voz grave natural, apenas más baja, con un eco corto.
-    "heraldo": LIMPIA + ("asetrate=44100*0.95,aresample=44100,atempo=1.03,"
-                         "bass=g=4:f=110,aecho=0.8:0.45:50:0.2,loudnorm=I=-15:TP=-1.5"),
-    # Fase 2: titán, más grave, eco de caverna y un leve fallo digital, sin perder claridad.
-    "heraldo_f2": LIMPIA + ("asetrate=44100*0.84,aresample=44100,atempo=1.12,"
-                            "bass=g=8:f=95,aecho=0.85:0.6:80|190:0.35|0.2,"
-                            "acrusher=bits=11:mix=0.08,loudnorm=I=-14:TP=-1.5"),
+    "narrador": "highpass=f=50,loudnorm=I=-16:TP=-1.5",
+    "kenji": "highpass=f=60,loudnorm=I=-16:TP=-1.5",
+    "heraldo": "highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
+    "heraldo_f2": ("asetrate=44100*0.93,aresample=44100,atempo=1.075,bass=g=3:f=90,"
+                   "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-15:TP=-1.5"),
 }
 duraciones, sonidos = {}, {}
 for archivo, ids in lineas.items():
     quien = archivo.rstrip('0123456789')
     f = os.path.join(ent, archivo + '.mp3')
-    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'silencedetect=noise=-38dB:d=1.2', '-f', 'null', '-'],
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'silencedetect=noise=-42dB:d=1.0', '-f', 'null', '-'],
                        capture_output=True, text=True).stderr
     ini = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', r)]
     fin = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', r)]
@@ -36,6 +33,10 @@ for archivo, ids in lineas.items():
         t = b
     if total > t + 0.2:
         cortes.append((t, total))
+    # Si una línea tiene una pausa larga por dentro, quedan cortes de más: se unen los más cercanos.
+    while len(cortes) > len(ids):
+        j = min(range(len(cortes) - 1), key=lambda k: cortes[k + 1][0] - cortes[k][1])
+        cortes[j:j + 2] = [(cortes[j][0], cortes[j + 1][1])]
     print(quien, 'segmentos', len(cortes), 'esperados', len(ids), [round(b - a, 2) for a, b in cortes])
     if len(cortes) != len(ids):
         sys.exit(f'{quien}: el número de cortes no coincide')
