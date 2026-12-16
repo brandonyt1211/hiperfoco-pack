@@ -97,7 +97,7 @@ element {
   instance_identifier = hf_jugar
   button_element_executable_block_identifier = hf_jugar_bloque
   [executable_block:hf_jugar_bloque][type:generic] = [executables:hf_jugar_accion;]
-  [executable_action_instance:hf_jugar_accion][action_type:joinserver] = muertos.dathost.net:17666
+  [executable_action_instance:hf_jugar_accion][action_type:joinserver] = nickel.dathost.net:17891
   label = ▶  JUGAR
   hoverlabel = §e▶  JUGAR
   description = Entra directo al servidor Hiperfoco
@@ -209,7 +209,7 @@ element {
 element {
   element_type = text_v2
   instance_identifier = hf_estado
-  source = §7Servidor Hiperfoco%n%{"placeholder":"serverstatus","values":{"ip":"muertos.dathost.net:17666"}} §8· §f{"placeholder":"serverplayercount","values":{"ip":"muertos.dathost.net:17666"}} §7jugadores
+  source = §7Servidor Hiperfoco%n%{"placeholder":"serverstatus","values":{"ip":"nickel.dathost.net:17891"}} §8· §f{"placeholder":"serverplayercount","values":{"ip":"nickel.dathost.net:17891"}} §7jugadores
   source_mode = direct
   scale = 1.0
   auto_line_wrapping = true
