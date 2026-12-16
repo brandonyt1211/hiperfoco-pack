@@ -12,14 +12,14 @@ os.makedirs(sal, exist_ok=True)
 lineas = json.load(open(os.path.join(AQUI, 'lineas.json'), encoding='utf-8'))
 fase2 = set(lineas.pop("_fase2_heraldo"))
 
-# Ritmo: las tomas salen muy pausadas; se aceleran a 1,7x sin cambiar el tono (atempo). El narrador además
+# Ritmo: las tomas salen muy pausadas; se aceleran a ~1,28x sin cambiar el tono (atempo). El narrador además
 # sube un poco el tono para que no suene grave. El Heraldo lleva sala; en la fase 2, más cuerpo y eco.
 efecto = {
-    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.6,highpass=f=60,loudnorm=I=-16:TP=-1.5",       # 1,7x
-    "kenji": "atempo=1.7,highpass=f=60,loudnorm=I=-16:TP=-1.5",
-    "heraldo": "atempo=1.7,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
-    # Fase 2: un tono más grave (x0,84) y más cuerpo; el ritmo queda en 1,6x para que se entienda.
-    "heraldo_f2": ("asetrate=44100*0.84,aresample=44100,atempo=1.6,atempo=1.19,highpass=f=35,bass=g=5:f=85,"
+    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.2,highpass=f=60,loudnorm=I=-16:TP=-1.5",       # 1,28x
+    "kenji": "atempo=1.28,highpass=f=60,loudnorm=I=-16:TP=-1.5",
+    "heraldo": "atempo=1.28,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
+    # Fase 2: un tono más grave (x0,84) y más cuerpo; el ritmo queda en ~1,2x.
+    "heraldo_f2": ("asetrate=44100*0.84,aresample=44100,atempo=1.43,highpass=f=35,bass=g=5:f=85,"
                    "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-15:TP=-1.5"),
 }
 
