@@ -163,9 +163,9 @@ https://modrinth.com/mod/trueuuid/version/Mk0WAVtH  # TrueUUID 1.3.0+fabric-1.20
 
 
 # --- Cinemáticas y eventos de «Los Elegidos del Caos» ---
-https://modrinth.com/mod/immersivecinematics  # ImmersiveCinematics (cinemáticas en vivo; va en cliente y servidor)
-https://modrinth.com/mod/replaymod @cliente  # Replay Mod (grabar la serie con cámara libre)
-https://modrinth.com/mod/replaymodcinematics @cliente  # ReplayModCinematics (rutas de cámara para Replay Mod)
+https://modrinth.com/mod/immersivecinematics/version/PUB90bUg  # ImmersiveCinematics 0.4.0
+https://modrinth.com/mod/replaymod/version/ReB0T2tK @cliente  # ReplayMod 1.20.1-2.6.23
+https://modrinth.com/mod/replaymodcinematics/version/aBSGk079 @cliente  # Replay Mod Cinematics: Camera Paths for ReForgedPlay 0.8.1+fabric-1.20.1
 
 # --- Solo para el servidor (los jugadores NO los descargan) ---
 https://modrinth.com/mod/worldedit/version/Wrlqaul6 @servidor  # WorldEdit 7.2.15
