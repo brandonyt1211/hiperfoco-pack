@@ -1,5 +1,6 @@
 # Pulso del Eco: daño y lanzamiento a quien esté a 7 bloques
 scoreboard players set #pulso eco_t 0
+function elegidos:ataque/c2
 particle minecraft:sonic_boom ~ ~1 ~ 2 0.5 2 0 12 force
 particle minecraft:dust 0 0 0 3 ~ ~0.5 ~ 4 0.3 4 0 80 force
 playsound minecraft:entity.warden.sonic_boom hostile @a ~ ~ ~ 2 0.7

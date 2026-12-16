@@ -9,6 +9,8 @@ execute if score #fase eco_var matches 2 if score #hp eco_var matches ..120 run 
 execute if entity @s[type=minecraft:wither_skeleton] run particle minecraft:dust 1 0 0.86 0.8 ~ ~1.3 ~ 0.25 0.6 0.25 0 2 normal
 execute if entity @s[type=minecraft:giant] run particle minecraft:dust 1 0 0.86 2.5 ~ ~6 ~ 1.4 5 1.4 0 10 normal
 execute if entity @s[type=minecraft:giant] run particle minecraft:dust 0 0 0 2 ~ ~6 ~ 1.4 5 1.4 0 6 normal
+execute if score #atq eco_t matches 1 run function elegidos:ataque/fin
+execute if score #atq eco_t matches 1.. run scoreboard players remove #atq eco_t 1
 scoreboard players add #pulso eco_t 1
 scoreboard players add #salto eco_t 1
 scoreboard players add #ecos eco_t 1

@@ -882,7 +882,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Antes de este mundo existió otro: el Mundo Cero."
+        "value": "§eAntes de este mundo existió otro: el Mundo Cero."
        },
        "x": {
         "value": 0.5
@@ -926,7 +926,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Su guardián era el Heraldo, el primero de los elegidos."
+        "value": "§eSu guardián era el Heraldo, el primero de los elegidos."
        },
        "x": {
         "value": 0.5
@@ -970,7 +970,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."
+        "value": "§eCuando el dios nuevo lo borró todo, el Heraldo no desapareció."
        },
        "x": {
         "value": 0.5
@@ -1014,7 +1014,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Quedó atrapado bajo la roca... convertido en un error."
+        "value": "§eQuedó atrapado bajo la roca... convertido en un error."
        },
        "x": {
         "value": 0.5
@@ -1058,7 +1058,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Y desde entonces tiene hambre de todo lo que sí existe."
+        "value": "§eY desde entonces tiene hambre de todo lo que sí existe."
        },
        "x": {
         "value": 0.5
@@ -1102,7 +1102,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: Algo que existe..."
+        "value": "§eHeraldo del Eco: Algo que existe..."
        },
        "x": {
         "value": 0.5
@@ -1146,7 +1146,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: ...y ahora no."
+        "value": "§eHeraldo del Eco: ...y ahora no."
        },
        "x": {
         "value": 0.5
@@ -1190,7 +1190,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: Así se siente ser borrado."
+        "value": "§eHeraldo del Eco: Así se siente ser borrado."
        },
        "x": {
         "value": 0.5
@@ -1234,7 +1234,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: ¿Diez? Él siempre elige a diez."
+        "value": "§eHeraldo del Eco: ¿Diez? Él siempre elige a diez."
        },
        "x": {
         "value": 0.5
@@ -1278,7 +1278,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: Kenji... ¿todavía no les contaste?"
+        "value": "§eHeraldo del Eco: Kenji... ¿todavía no les contaste?"
        },
        "x": {
         "value": 0.5
@@ -1322,7 +1322,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "HERALDO DEL ECO\nEl error del Mundo Cero"
+        "value": "§eHERALDO DEL ECO\n§eEl error del Mundo Cero"
        },
        "x": {
         "value": 0.5
@@ -1548,6 +1548,1962 @@
          {
           "time": 42.1,
           "value": "/playsound minecraft:entity.wither.ambient hostile @s ~ ~ ~ 1.0 0.5"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 4.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Antes de este mundo existió otro: el Mundo Cero."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.199999999999999,
+          "value": 1.0
+         },
+         {
+          "time": 4.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.4,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Su guardián era el Heraldo, el primero de los elegidos."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.9,
+      "duration": 4.3,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.9,
+          "value": 1.0
+         },
+         {
+          "time": 4.3,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.3,
+      "duration": 3.7,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Quedó atrapado bajo la roca... convertido en un error."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.3000000000000003,
+          "value": 1.0
+         },
+         {
+          "time": 3.7,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 18.1,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Y desde entonces tiene hambre de todo lo que sí existe."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 23.5,
+      "duration": 2.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Algo que existe..."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.0,
+          "value": 1.0
+         },
+         {
+          "time": 2.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 26.6,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ...y ahora no."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 30.5,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Así se siente ser borrado."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 34,
+      "duration": 3.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Diez? Él siempre elige a diez."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.1,
+          "value": 1.0
+         },
+         {
+          "time": 3.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 38,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Kenji... ¿todavía no les contaste?"
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 42.2,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0HERALDO DEL ECO\n§0El error del Mundo Cero"
+       },
+       "x": {
+        "value": 0.49795
+       },
+       "y": {
+        "value": 0.44627
+       },
+       "font_scale": {
+        "value": 2.8
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 4.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Antes de este mundo existió otro: el Mundo Cero."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.199999999999999,
+          "value": 1.0
+         },
+         {
+          "time": 4.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.4,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Su guardián era el Heraldo, el primero de los elegidos."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.9,
+      "duration": 4.3,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.9,
+          "value": 1.0
+         },
+         {
+          "time": 4.3,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.3,
+      "duration": 3.7,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Quedó atrapado bajo la roca... convertido en un error."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.3000000000000003,
+          "value": 1.0
+         },
+         {
+          "time": 3.7,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 18.1,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Y desde entonces tiene hambre de todo lo que sí existe."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 23.5,
+      "duration": 2.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Algo que existe..."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.0,
+          "value": 1.0
+         },
+         {
+          "time": 2.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 26.6,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ...y ahora no."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 30.5,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Así se siente ser borrado."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 34,
+      "duration": 3.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Diez? Él siempre elige a diez."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.1,
+          "value": 1.0
+         },
+         {
+          "time": 3.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 38,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Kenji... ¿todavía no les contaste?"
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 42.2,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0HERALDO DEL ECO\n§0El error del Mundo Cero"
+       },
+       "x": {
+        "value": 0.50205
+       },
+       "y": {
+        "value": 0.44627
+       },
+       "font_scale": {
+        "value": 2.8
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 4.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Antes de este mundo existió otro: el Mundo Cero."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.199999999999999,
+          "value": 1.0
+         },
+         {
+          "time": 4.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.4,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Su guardián era el Heraldo, el primero de los elegidos."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.9,
+      "duration": 4.3,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.9,
+          "value": 1.0
+         },
+         {
+          "time": 4.3,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.3,
+      "duration": 3.7,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Quedó atrapado bajo la roca... convertido en un error."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.3000000000000003,
+          "value": 1.0
+         },
+         {
+          "time": 3.7,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 18.1,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Y desde entonces tiene hambre de todo lo que sí existe."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 23.5,
+      "duration": 2.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Algo que existe..."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.0,
+          "value": 1.0
+         },
+         {
+          "time": 2.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 26.6,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ...y ahora no."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 30.5,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Así se siente ser borrado."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 34,
+      "duration": 3.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Diez? Él siempre elige a diez."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.1,
+          "value": 1.0
+         },
+         {
+          "time": 3.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 38,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Kenji... ¿todavía no les contaste?"
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 42.2,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0HERALDO DEL ECO\n§0El error del Mundo Cero"
+       },
+       "x": {
+        "value": 0.49795
+       },
+       "y": {
+        "value": 0.45373
+       },
+       "font_scale": {
+        "value": 2.8
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 4.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Antes de este mundo existió otro: el Mundo Cero."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.199999999999999,
+          "value": 1.0
+         },
+         {
+          "time": 4.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.4,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Su guardián era el Heraldo, el primero de los elegidos."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.9,
+      "duration": 4.3,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Cuando el dios nuevo lo borró todo, el Heraldo no desapareció."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.9,
+          "value": 1.0
+         },
+         {
+          "time": 4.3,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.3,
+      "duration": 3.7,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Quedó atrapado bajo la roca... convertido en un error."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.3000000000000003,
+          "value": 1.0
+         },
+         {
+          "time": 3.7,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 18.1,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Y desde entonces tiene hambre de todo lo que sí existe."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 23.5,
+      "duration": 2.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Algo que existe..."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.0,
+          "value": 1.0
+         },
+         {
+          "time": 2.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 26.6,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ...y ahora no."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 30.5,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Así se siente ser borrado."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 34,
+      "duration": 3.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Diez? Él siempre elige a diez."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.1,
+          "value": 1.0
+         },
+         {
+          "time": 3.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 38,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Kenji... ¿todavía no les contaste?"
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 42.2,
+      "duration": 4.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0HERALDO DEL ECO\n§0El error del Mundo Cero"
+       },
+       "x": {
+        "value": 0.50205
+       },
+       "y": {
+        "value": 0.45373
+       },
+       "font_scale": {
+        "value": 2.8
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.0,
+          "value": 1.0
+         },
+         {
+          "time": 4.4,
+          "value": 0.0
          }
         ]
        }

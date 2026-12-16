@@ -423,7 +423,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: ¿Creían que esta era mi forma?"
+        "value": "§eHeraldo del Eco: ¿Creían que esta era mi forma?"
        },
        "x": {
         "value": 0.5
@@ -467,7 +467,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+        "value": "§eHeraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
        },
        "x": {
         "value": 0.5
@@ -511,7 +511,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Heraldo del Eco: Espejos... despierten."
+        "value": "§eHeraldo del Eco: Espejos... despierten."
        },
        "x": {
         "value": 0.5
@@ -555,7 +555,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "FASE 2\nEl Heraldo Despierto"
+        "value": "§eFASE 2\n§eEl Heraldo Despierto"
        },
        "x": {
         "value": 0.5
@@ -744,6 +744,730 @@
          {
           "time": 12.4,
           "value": "/playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 1.0 0.5"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Creían que esta era mi forma?"
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.2,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.4,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Espejos... despierten."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 12.4,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2\n§0El Heraldo Despierto"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.41653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Creían que esta era mi forma?"
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.2,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.4,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Espejos... despierten."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 12.4,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2\n§0El Heraldo Despierto"
+       },
+       "x": {
+        "value": 0.50191
+       },
+       "y": {
+        "value": 0.41653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Creían que esta era mi forma?"
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.2,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.4,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Espejos... despierten."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 12.4,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2\n§0El Heraldo Despierto"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.42347
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.6,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: ¿Creían que esta era mi forma?"
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.2,
+      "duration": 3.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 9.4,
+      "duration": 3.0,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Espejos... despierten."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.6,
+          "value": 1.0
+         },
+         {
+          "time": 3.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 12.4,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2\n§0El Heraldo Despierto"
+       },
+       "x": {
+        "value": 0.50191
+       },
+       "y": {
+        "value": 0.42347
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
          }
         ]
        }

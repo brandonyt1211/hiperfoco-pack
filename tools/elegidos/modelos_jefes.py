@@ -8,7 +8,7 @@ El resto de esqueletos wither e ilusionadores siguen con su modelo normal (varia
 Uso: python modelos_jefes.py <carpeta del paquete>
 """
 import os, sys
-from glitch import Modelo, guardar, vista, GLITCH, pintor_glitch, CIAN, BLANCO, NEG, MAG
+from glitch import Modelo, guardar, vista, GLITCH, pintor_glitch, CIAN, BLANCO, NEG, MAG, con_ataques
 
 R = sys.argv[1]
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -73,6 +73,7 @@ def pintor_f1(mm, mat, cara, x, y, w, h, bandas):
         if y > h * 0.75 and (x + y) % 3 != 0: return None, False
     return pintor_glitch(mm, 'cuerpo' if mat == 'capa' else mat, cara, x, y, w, h, bandas)
 
+a1 = con_ataques(a1)
 base = guardar(m, 'wither_skeleton2', 'heraldo_eco', f1, a1, R, pintor=pintor_f1)
 propiedades('wither_skeleton', 'pattern:Heraldo?del?Eco')
 vista(base, f1, os.path.join(AQUI, 'preview_heraldo.png'))

@@ -30,3 +30,5 @@ schedule clear elegidos:retirada/portal
 schedule clear elegidos:retirada/retroceder
 kill @e[type=minecraft:giant,tag=eco_vencido]
 kill @e[type=minecraft:block_display,tag=eco_portal]
+scoreboard players set #pcarga eco_t 0
+scoreboard players set #atq eco_t 0

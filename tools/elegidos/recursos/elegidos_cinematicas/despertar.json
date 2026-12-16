@@ -481,7 +481,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Hace un par de días que llegaron los diez."
+        "value": "§eHace un par de días que llegaron los diez."
        },
        "x": {
         "value": 0.5
@@ -525,7 +525,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Ya conocen el hambre, la noche... y las reglas."
+        "value": "§eYa conocen el hambre, la noche... y las reglas."
        },
        "x": {
         "value": 0.5
@@ -569,7 +569,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Pero nadie les dijo quién las escribe."
+        "value": "§ePero nadie les dijo quién las escribe."
        },
        "x": {
         "value": 0.5
@@ -613,7 +613,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Ni lo que duerme debajo de ellas."
+        "value": "§eNi lo que duerme debajo de ellas."
        },
        "x": {
         "value": 0.5
@@ -657,7 +657,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Kenji_Nak: Veo que ya se acostumbraron al Santuario."
+        "value": "§eKenji_Nak: Veo que ya se acostumbraron al Santuario."
        },
        "x": {
         "value": 0.5
@@ -701,7 +701,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Kenji_Nak: Aquí nada les hace daño. Afuera... todo."
+        "value": "§eKenji_Nak: Aquí nada les hace daño. Afuera... todo."
        },
        "x": {
         "value": 0.5
@@ -745,7 +745,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "Kenji_Nak: Y el diamante sigue sellado. No pregunten por qué."
+        "value": "§eKenji_Nak: Y el diamante sigue sellado. No pregunten por qué."
        },
        "x": {
         "value": 0.5
@@ -789,7 +789,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "LOS ELEGIDOS DEL CAOS\nEpisodio 1: El día en que los dioses despertaron"
+        "value": "§eLOS ELEGIDOS DEL CAOS\n§eEpisodio 1: El día en que los dioses despertaron"
        },
        "x": {
         "value": 0.5
@@ -964,6 +964,1434 @@
          {
           "time": 35.5,
           "value": "/playsound minecraft:block.end_portal.spawn master @s ~ ~ ~ 0.7 0.8"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 1.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Hace un par de días que llegaron los diez."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 6,
+      "duration": 3.28,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ya conocen el hambre, la noche... y las reglas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.88,
+          "value": 1.0
+         },
+         {
+          "time": 3.28,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 10,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Pero nadie les dijo quién las escribe."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ni lo que duerme debajo de ellas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 21,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Veo que ya se acostumbraron al Santuario."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 25.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Aquí nada les hace daño. Afuera... todo."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 31,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Y el diamante sigue sellado. No pregunten por qué."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 35.5,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0LOS ELEGIDOS DEL CAOS\n§0Episodio 1: El día en que los dioses despertaron"
+       },
+       "x": {
+        "value": 0.49824
+       },
+       "y": {
+        "value": 0.4968
+       },
+       "font_scale": {
+        "value": 2.4
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 1.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Hace un par de días que llegaron los diez."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 6,
+      "duration": 3.28,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ya conocen el hambre, la noche... y las reglas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.88,
+          "value": 1.0
+         },
+         {
+          "time": 3.28,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 10,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Pero nadie les dijo quién las escribe."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ni lo que duerme debajo de ellas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 21,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Veo que ya se acostumbraron al Santuario."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 25.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Aquí nada les hace daño. Afuera... todo."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 31,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Y el diamante sigue sellado. No pregunten por qué."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 35.5,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0LOS ELEGIDOS DEL CAOS\n§0Episodio 1: El día en que los dioses despertaron"
+       },
+       "x": {
+        "value": 0.50176
+       },
+       "y": {
+        "value": 0.4968
+       },
+       "font_scale": {
+        "value": 2.4
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 1.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Hace un par de días que llegaron los diez."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 6,
+      "duration": 3.28,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ya conocen el hambre, la noche... y las reglas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.88,
+          "value": 1.0
+         },
+         {
+          "time": 3.28,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 10,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Pero nadie les dijo quién las escribe."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ni lo que duerme debajo de ellas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 21,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Veo que ya se acostumbraron al Santuario."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 25.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Aquí nada les hace daño. Afuera... todo."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 31,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Y el diamante sigue sellado. No pregunten por qué."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 35.5,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0LOS ELEGIDOS DEL CAOS\n§0Episodio 1: El día en que los dioses despertaron"
+       },
+       "x": {
+        "value": 0.49824
+       },
+       "y": {
+        "value": 0.5032
+       },
+       "font_scale": {
+        "value": 2.4
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 1.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Hace un par de días que llegaron los diez."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 6,
+      "duration": 3.28,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ya conocen el hambre, la noche... y las reglas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.88,
+          "value": 1.0
+         },
+         {
+          "time": 3.28,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 10,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Pero nadie les dijo quién las escribe."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 14.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Ni lo que duerme debajo de ellas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 21,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Veo que ya se acostumbraron al Santuario."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 25.5,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Aquí nada les hace daño. Afuera... todo."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 31,
+      "duration": 4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Y el diamante sigue sellado. No pregunten por qué."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.6,
+          "value": 1.0
+         },
+         {
+          "time": 4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 35.5,
+      "duration": 2.5,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0LOS ELEGIDOS DEL CAOS\n§0Episodio 1: El día en que los dioses despertaron"
+       },
+       "x": {
+        "value": 0.50176
+       },
+       "y": {
+        "value": 0.5032
+       },
+       "font_scale": {
+        "value": 2.4
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.1,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 0.0
          }
         ]
        }

@@ -16,3 +16,5 @@ bossbar set elegidos:jefe visible true
 execute at @e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1] run title @a[distance=..64] actionbar {"text":"¡Derroten al Heraldo del Eco!","color":"light_purple","bold":true}
 execute as @a at @s run playsound minecraft:entity.wither.ambient hostile @s ~ ~ ~ 1 0.5
 
+scoreboard players set #pcarga eco_t 0
+scoreboard players set #atq eco_t 0

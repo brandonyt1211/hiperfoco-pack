@@ -9,7 +9,7 @@ Unidades: píxeles del modelo (el gigante se dibuja 6 veces más grande).
 Uso: python modelo_titan.py <carpeta del paquete>
 """
 import os, sys
-from glitch import Modelo, guardar, vista, pintor_glitch, GLITCH
+from glitch import Modelo, guardar, vista, pintor_glitch, GLITCH, con_ataques
 
 R = sys.argv[1]
 m = Modelo(128, semilla=7)
@@ -79,14 +79,19 @@ anim.update({
     "left_arm.rx": "if(varb.rendido, -0.35 - sin(age * 0.2) * 0.03, -0.15 - sin(age * 0.06) * 0.06 - sin(limb_swing * 0.6662) * 0.5 * limb_speed) + if(varb.g2, 0.45 * sin(age * 39), 0)",
     "right_arm.rz": "if(varb.rendido, 0.18, 0.08) + if(varb.g2, 0.25 * sin(age * 43), 0)",
     "left_arm.rz": "if(varb.rendido, -0.18, -0.08) - if(varb.g1, 0.25 * sin(age * 31), 0)",
-    "right_leg.rx": "if(varb.rendido, -1.25, cos(limb_swing * 0.6662) * 1.4 * limb_speed)",
-    "left_leg.rx": "if(varb.rendido, 1.25, cos(limb_swing * 0.6662 + 3.1416) * 1.4 * limb_speed)",
+    # Arrodillado: las piernas se acortan desde la cadera (rodillas en el suelo) en vez de girarlas,
+    # que de lado parecía sentado. La copia vencida se invoca 2 bloques más abajo para apoyar las rodillas.
+    "right_leg.rx": "if(varb.rendido, -0.15, cos(limb_swing * 0.6662) * 1.4 * limb_speed)",
+    "right_leg.sy": "if(varb.rendido, 0.45, 1)",
+    "left_leg.sy": "if(varb.rendido, 0.45, 1)",
+    "left_leg.rx": "if(varb.rendido, 0.1, cos(limb_swing * 0.6662 + 3.1416) * 1.4 * limb_speed)",
 })
 for k, v in vis("varb.g1 || varb.dolor").items(): anim["reb_cabeza." + k] = v
 for k, v in vis("varb.g2").items(): anim["fantasma." + k] = v
 for k, v in vis("varb.g2 || varb.dolor").items(): anim["reb_torso." + k] = v
 for k, v in vis("varb.g1").items(): anim["reb_brazo." + k] = v
 
+anim = con_ataques(anim)
 base = guardar(m, 'giant', 'heraldo_despierto', modelos, anim, R)
 vista(base, [x for x in modelos], os.path.join(os.path.dirname(os.path.abspath(__file__)), 'preview_titan.png'))
 print('titán listo')

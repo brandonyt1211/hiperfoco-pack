@@ -1,5 +1,6 @@
 # Ecos menores: invocaciones que viven 20 segundos
 scoreboard players set #ecos eco_t 0
+function elegidos:ataque/c4
 summon minecraft:vex ~ ~2 ~ {Tags:["eco_minion"],LifeTicks:400,CustomName:'{"text":"Eco menor","color":"dark_purple"}'}
 summon minecraft:vex ~1 ~2 ~ {Tags:["eco_minion"],LifeTicks:400,CustomName:'{"text":"Eco menor","color":"dark_purple"}'}
 summon minecraft:vex ~-1 ~2 ~ {Tags:["eco_minion"],LifeTicks:400,CustomName:'{"text":"Eco menor","color":"dark_purple"}'}

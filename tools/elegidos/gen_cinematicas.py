@@ -355,8 +355,37 @@ def con_voces(s):
     ev.sort(key=lambda k: k["time"])
     return s
 
+import copy
+
+def con_borde(s):
+    """Subtítulos amarillos con borde negro: el texto va en amarillo (§e) y detrás cuatro copias negras (§0)
+    corridas medio píxel de texto hacia cada diagonal, en pistas propias."""
+    pistas = s["timeline"]["tracks"]
+    con_subs = [t for t in pistas if any(c["objects"].get("layer_type", {}).get("value") == "subtitle" for c in t.get("clips", []))]
+    nuevas = []
+    for dx, dy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+        for t in con_subs:
+            copia = copy.deepcopy(t)
+            copia["clips"] = [c for c in copia["clips"] if c["objects"].get("layer_type", {}).get("value") == "subtitle"]
+            for c in copia["clips"]:
+                o = c["objects"]
+                esc = o["font_scale"]["value"] / 1.5
+                o["text"]["value"] = "\n".join("§0" + l for l in o["text"]["value"].split("\n"))
+                o["x"]["value"] = round(o["x"]["value"] + dx * 0.0011 * esc, 5)
+                o["y"]["value"] = round(o["y"]["value"] + dy * 0.002 * esc, 5)
+                o["z_index"]["value"] = 99
+            nuevas.append(copia)
+    for t in con_subs:
+        for c in t["clips"]:
+            o = c["objects"]
+            if o.get("layer_type", {}).get("value") == "subtitle":
+                o["text"]["value"] = "\n".join("§e" + l for l in o["text"]["value"].split("\n"))
+    pistas.extend(nuevas)
+    return s
+
 for _s in (despertar, jefe, fase2, victoria):
     con_voces(_s)
+    con_borde(_s)
 
 PRUEBA = "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
 JEFE_PRUEBA = "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"

@@ -154,3 +154,52 @@ GLITCH = {
     "varb.g2": "sin(age * 0.53 + 2) * sin(age * 2.37) > 0.86",
     "varb.dolor": "hurt_time > 0",
 }
+
+
+# ------------------------------------------------ Ataques con animación propia
+# El servidor avisa qué ataque empieza subiendo la vida máxima del jefe de 600 a 600.N un instante
+# (la vida máxima sí llega al cliente). El modelo lee N y anima ese ataque desde que cambió.
+#   1 carga del Pulso · 2 golpe del Pulso · 3 tajo tras el salto · 4 invocar ecos · 5 lluvia
+#   6 pisotón (levanta la pierna y golpea) · 7 hablar (gestos al decir sus frases)
+ATQ_VARS = {
+    "var.cod": "floor((max_health - floor(max_health)) * 10 + 0.5)",
+    "var.ini": "if(var.cod != var.ant, age, var.ini)",
+    "var.ant": "var.cod",
+    "var.t": "age - var.ini",
+}
+SUBE = "min(var.t / 6, 1)"
+POSES = {
+    1: {"right_arm.rx": "-2.7 * min(var.t / 6, 1) + 0.06 * sin(age * 45)", "left_arm.rx": "-2.7 * min(var.t / 6, 1) - 0.06 * sin(age * 45)",
+        "right_arm.rz": "0.35", "left_arm.rz": "-0.35", "head.rx": "-0.45", "body.rx": "-0.12"},
+    2: {"right_arm.rx": "-2.7 + 2.2 * min(var.t / 3, 1)", "left_arm.rx": "-2.7 + 2.2 * min(var.t / 3, 1)",
+        "right_arm.rz": "0.1", "left_arm.rz": "-0.1", "head.rx": "0.35", "body.rx": "0.4 * min(var.t / 3, 1)"},
+    3: {"right_arm.rx": "-1.5", "right_arm.ry": "1.3 - 2.6 * min(var.t / 5, 1)", "left_arm.rx": "-0.4",
+        "body.ry": "0.5 - 1.0 * min(var.t / 5, 1)", "head.rx": "0.2"},
+    4: {"right_arm.rz": f"1.5 * {SUBE}", "left_arm.rz": f"-1.5 * {SUBE}", "right_arm.rx": "-0.3", "left_arm.rx": "-0.3",
+        "head.rx": "-0.6", "body.rx": "-0.2"},
+    5: {"right_arm.rx": f"-3.0 * {SUBE}", "left_arm.rx": f"-3.0 * {SUBE}", "right_arm.rz": "0.25", "left_arm.rz": "-0.25",
+        "head.rx": "-0.8"},
+    6: {"right_leg.rx": "if(var.t < 14, -1.3 * min(var.t / 8, 1), -1.3 * max(1 - (var.t - 14) / 2, 0))",
+        "body.rx": "if(var.t < 14, -0.18, 0.3)", "right_arm.rz": "if(var.t < 14, 0.5, 0.2)", "left_arm.rz": "if(var.t < 14, -0.5, -0.2)",
+        "right_arm.rx": "if(var.t < 14, -0.6, 0.2)", "left_arm.rx": "if(var.t < 14, -0.6, 0.2)"},
+    7: {"right_arm.rx": "-0.9 + 0.25 * sin(age * 0.45)", "right_arm.rz": "0.25", "head.rx": "0.12 * sin(age * 0.6)"},
+}
+
+
+def con_ataques(anim, extra_cond=None):
+    """Mezcla las poses de ataque sobre las animaciones normales. Devuelve un dict nuevo con las variables primero."""
+    nuevo = {k: v for k, v in anim.items() if k.startswith(("var", "varb"))}
+    nuevo.update(ATQ_VARS)
+    claves = [k for k in anim if not k.startswith(("var", "varb"))]
+    for p in POSES.values():
+        for k in p:
+            if k not in claves:
+                claves.append(k)
+    for k in claves:
+        base = anim.get(k, k)   # sin animación propia: el valor que ya trae (la animación normal del juego)
+        expr = base
+        for cod in sorted(POSES, reverse=True):
+            if k in POSES[cod]:
+                expr = f"if(var.cod == {cod}, {POSES[cod][k]}, {expr})"
+        nuevo[k] = expr
+    return nuevo
