@@ -7,5 +7,6 @@ FMT="${1:-}"
 python3 texturas.py recursos/resourcepacks/prioridad > /dev/null
 python3 modelo_titan.py recursos/resourcepacks/prioridad > /dev/null
 python3 modelos_vanilla.py recursos/resourcepacks/prioridad
+python3 modelos_jefes.py recursos/resourcepacks/prioridad
 python3 gen_cinematicas.py recursos/elegidos_cinematicas $FMT
 echo "recursos listos"

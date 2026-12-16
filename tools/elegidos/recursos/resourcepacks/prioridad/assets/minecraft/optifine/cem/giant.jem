@@ -25,7 +25,7 @@
       8
      ],
      "textureOffset": [
-      0,
+      51,
       33
      ]
     },
@@ -39,7 +39,7 @@
       1
      ],
      "textureOffset": [
-      32,
+      83,
       33
      ]
     }
@@ -64,7 +64,7 @@
         1.5
        ],
        "textureOffset": [
-        52,
+        103,
         33
        ]
       },
@@ -78,7 +78,7 @@
         1.5
        ],
        "textureOffset": [
-        58,
+        109,
         33
        ]
       },
@@ -92,7 +92,7 @@
         1.5
        ],
        "textureOffset": [
-        64,
+        115,
         33
        ]
       },
@@ -106,7 +106,7 @@
         1.5
        ],
        "textureOffset": [
-        70,
+        121,
         33
        ]
       },
@@ -120,8 +120,58 @@
         2
        ],
        "textureOffset": [
-        76,
-        33
+        0,
+        49
+       ]
+      }
+     ]
+    },
+    {
+     "id": "reb_cabeza",
+     "invertAxis": "xy",
+     "translate": [
+      0,
+      0,
+      0
+     ],
+     "boxes": [
+      {
+       "coordinates": [
+        -1.5,
+        3,
+        -4.7,
+        8,
+        2.5,
+        8.4
+       ],
+       "textureOffset": [
+        8,
+        49
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fantasma",
+     "invertAxis": "xy",
+     "translate": [
+      0,
+      0,
+      0
+     ],
+     "boxes": [
+      {
+       "coordinates": [
+        -6.5,
+        0.5,
+        -4.2,
+        8,
+        8,
+        8
+       ],
+       "textureOffset": [
+        41,
+        49
        ]
       }
      ]
@@ -129,23 +179,41 @@
    ],
    "animations": [
     {
-     "corona.ry": "age * 0.08",
+     "varb.g1": "sin(age * 0.71) * sin(age * 1.93 + 1) > 0.82",
+     "varb.g2": "sin(age * 0.53 + 2) * sin(age * 2.37) > 0.86",
+     "varb.dolor": "hurt_time > 0",
+     "varb.rendido": "max_health > 6.5 && max_health < 7.5",
+     "corona.ry": "age * 0.08 + if(varb.g1, 1.2, 0)",
      "corona.rx": "sin(age * 0.05) * 0.15",
      "nucleo.ry": "age * 0.05",
-     "orbita.ry": "-age * 0.045",
+     "nucleo.sx": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(varb.dolor, 0.35, 0))",
+     "nucleo.sy": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(varb.dolor, 0.35, 0))",
+     "nucleo.sz": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(varb.dolor, 0.35, 0))",
+     "orbita.ry": "-age * 0.045 + if(varb.g2, 0.9, 0)",
      "orbita.rx": "sin(age * 0.03) * 0.25",
-     "varb.rendido": "max_health > 6.5 && max_health < 7.5",
-     "right_arm.rx": "if(varb.rendido, -0.55 + sin(age * 0.2) * 0.03, -0.15 + sin(age * 0.06) * 0.06 + sin(limb_swing * 0.6662) * 0.5 * limb_speed)",
-     "left_arm.rx": "if(varb.rendido, -0.35 - sin(age * 0.2) * 0.03, -0.15 - sin(age * 0.06) * 0.06 - sin(limb_swing * 0.6662) * 0.5 * limb_speed)",
-     "right_arm.rz": "if(varb.rendido, 0.18, 0.08)",
-     "left_arm.rz": "if(varb.rendido, -0.18, -0.08)",
+     "head.rx": "if(varb.rendido, 0.6, torad(head_pitch)) + if(varb.g1, 0.35 * sin(age * 41), 0)",
+     "head.ry": "torad(head_yaw) + if(varb.g1, 0.5 * sin(age * 37), 0)",
+     "head.rz": "if(varb.g2, 0.3 * sin(age * 29), 0)",
+     "body.rx": "if(varb.rendido, 0.28 + sin(age * 0.2) * 0.015, sin(age * 0.06) * 0.02)",
+     "body.rz": "if(varb.g2, 0.1 * sin(age * 47), 0)",
+     "right_arm.rx": "if(varb.rendido, -0.55 + sin(age * 0.2) * 0.03, -0.15 + sin(age * 0.06) * 0.06 + sin(limb_swing * 0.6662) * 0.5 * limb_speed) + if(varb.g1, 0.5 * sin(age * 33), 0)",
+     "left_arm.rx": "if(varb.rendido, -0.35 - sin(age * 0.2) * 0.03, -0.15 - sin(age * 0.06) * 0.06 - sin(limb_swing * 0.6662) * 0.5 * limb_speed) + if(varb.g2, 0.45 * sin(age * 39), 0)",
+     "right_arm.rz": "if(varb.rendido, 0.18, 0.08) + if(varb.g2, 0.25 * sin(age * 43), 0)",
+     "left_arm.rz": "if(varb.rendido, -0.18, -0.08) - if(varb.g1, 0.25 * sin(age * 31), 0)",
      "right_leg.rx": "if(varb.rendido, -1.25, cos(limb_swing * 0.6662) * 1.4 * limb_speed)",
      "left_leg.rx": "if(varb.rendido, 1.25, cos(limb_swing * 0.6662 + 3.1416) * 1.4 * limb_speed)",
-     "body.rx": "if(varb.rendido, 0.28 + sin(age * 0.2) * 0.015, sin(age * 0.06) * 0.02)",
-     "head.rx": "if(varb.rendido, 0.6, torad(head_pitch))",
-     "nucleo.sx": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0))",
-     "nucleo.sy": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0))",
-     "nucleo.sz": "if(varb.rendido, 0.6 + 0.25 * sin(age * 0.9), 1 + 0.12 * sin(age * 0.3) + if(hurt_time > 0, 0.3, 0))"
+     "reb_cabeza.sx": "if(varb.g1 || varb.dolor, 1, 0)",
+     "reb_cabeza.sy": "if(varb.g1 || varb.dolor, 1, 0)",
+     "reb_cabeza.sz": "if(varb.g1 || varb.dolor, 1, 0)",
+     "fantasma.sx": "if(varb.g2, 1, 0)",
+     "fantasma.sy": "if(varb.g2, 1, 0)",
+     "fantasma.sz": "if(varb.g2, 1, 0)",
+     "reb_torso.sx": "if(varb.g2 || varb.dolor, 1, 0)",
+     "reb_torso.sy": "if(varb.g2 || varb.dolor, 1, 0)",
+     "reb_torso.sz": "if(varb.g2 || varb.dolor, 1, 0)",
+     "reb_brazo.sx": "if(varb.g1, 1, 0)",
+     "reb_brazo.sy": "if(varb.g1, 1, 0)",
+     "reb_brazo.sz": "if(varb.g1, 1, 0)"
     }
    ]
   },
@@ -373,6 +441,59 @@
         114,
         20
        ]
+      },
+      {
+       "coordinates": [
+        8,
+        5,
+        7,
+        1.5,
+        1.5,
+        1.5
+       ],
+       "textureOffset": [
+        122,
+        20
+       ]
+      },
+      {
+       "coordinates": [
+        -9,
+        -3,
+        -8,
+        1.5,
+        1.5,
+        1.5
+       ],
+       "textureOffset": [
+        0,
+        33
+       ]
+      }
+     ]
+    },
+    {
+     "id": "reb_torso",
+     "invertAxis": "xy",
+     "translate": [
+      0,
+      -6,
+      0
+     ],
+     "boxes": [
+      {
+       "coordinates": [
+        -10,
+        -1,
+        -4.2,
+        14,
+        3,
+        8.4
+       ],
+       "textureOffset": [
+        6,
+        33
+       ]
       }
      ]
     }
@@ -398,8 +519,8 @@
       5
      ],
      "textureOffset": [
-      84,
-      33
+      94,
+      49
      ]
     },
     {
@@ -413,7 +534,7 @@
      ],
      "textureOffset": [
       0,
-      54
+      70
      ]
     },
     {
@@ -427,7 +548,34 @@
      ],
      "textureOffset": [
       26,
-      54
+      70
+     ]
+    }
+   ],
+   "submodels": [
+    {
+     "id": "reb_brazo",
+     "invertAxis": "xy",
+     "translate": [
+      0,
+      0,
+      0
+     ],
+     "boxes": [
+      {
+       "coordinates": [
+        -3.5,
+        -9,
+        -2.7,
+        5,
+        6,
+        5.4
+       ],
+       "textureOffset": [
+        73,
+        49
+       ]
+      }
      ]
     }
    ]
@@ -453,7 +601,7 @@
      ],
      "textureOffset": [
       54,
-      54
+      70
      ]
     },
     {
@@ -467,7 +615,7 @@
      ],
      "textureOffset": [
       74,
-      54
+      70
      ]
     },
     {
@@ -481,7 +629,7 @@
      ],
      "textureOffset": [
       100,
-      54
+      70
      ]
     }
    ]
@@ -507,7 +655,7 @@
      ],
      "textureOffset": [
       0,
-      75
+      91
      ]
     },
     {
@@ -521,7 +669,21 @@
      ],
      "textureOffset": [
       24,
-      75
+      91
+     ]
+    },
+    {
+     "coordinates": [
+      0.5,
+      0,
+      -3.5,
+      7,
+      1.5,
+      7
+     ],
+     "textureOffset": [
+      52,
+      91
      ]
     }
    ]
@@ -546,8 +708,8 @@
       6
      ],
      "textureOffset": [
-      52,
-      75
+      80,
+      91
      ]
     },
     {
@@ -560,8 +722,22 @@
       7
      ],
      "textureOffset": [
-      76,
-      75
+      0,
+      107
+     ]
+    },
+    {
+     "coordinates": [
+      -7.5,
+      0,
+      -3.5,
+      7,
+      1.5,
+      7
+     ],
+     "textureOffset": [
+      28,
+      107
      ]
     }
    ]
