@@ -12,13 +12,15 @@ os.makedirs(sal, exist_ok=True)
 lineas = json.load(open(os.path.join(AQUI, 'lineas.json'), encoding='utf-8'))
 fase2 = set(lineas.pop("_fase2_heraldo"))
 
-# Ritmo: las tomas salen muy pausadas, así que se aceleran casi al doble sin cambiar el tono (atempo). El narrador además
+# Ritmo: las tomas salen muy pausadas; se aceleran a 1,7x sin cambiar el tono (atempo). El narrador además
 # sube un poco el tono para que no suene grave. El Heraldo lleva sala; en la fase 2, más cuerpo y eco.
 efecto = {
-    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.6,atempo=1.2,highpass=f=60,loudnorm=I=-16:TP=-1.5",
-    "kenji": "atempo=1.6,atempo=1.2,highpass=f=60,loudnorm=I=-16:TP=-1.5",
-    "heraldo": "atempo=1.65,atempo=1.2,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
-    "heraldo_f2": "atempo=1.6,atempo=1.18,highpass=f=40,bass=g=3:f=90,aecho=0.9:0.55:60|130|240:0.18|0.1|0.05,loudnorm=I=-15:TP=-1.5",
+    "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.6,highpass=f=60,loudnorm=I=-16:TP=-1.5",       # 1,7x
+    "kenji": "atempo=1.7,highpass=f=60,loudnorm=I=-16:TP=-1.5",
+    "heraldo": "atempo=1.7,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-15:TP=-1.5",
+    # Fase 2: un tono más grave (x0,84) y más cuerpo; el ritmo queda en 1,6x para que se entienda.
+    "heraldo_f2": ("asetrate=44100*0.84,aresample=44100,atempo=1.6,atempo=1.19,highpass=f=35,bass=g=5:f=85,"
+                   "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-15:TP=-1.5"),
 }
 
 def norm(w):
@@ -31,8 +33,9 @@ from faster_whisper import WhisperModel
 modelo = WhisperModel("small", device="cpu", compute_type="int8")
 
 duraciones, sonidos = {}, {}
-for quien, items in lineas.items():
-    f = os.path.join(ent, quien + '.mp3')
+for archivo, items in lineas.items():
+    quien = archivo.rstrip('0123456789')
+    f = os.path.join(ent, archivo + '.mp3')
     crudo = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'],
                            capture_output=True, check=True).stdout
     segs, _ = modelo.transcribe(np.frombuffer(crudo, dtype=np.float32), language="es", word_timestamps=True, vad_filter=False)

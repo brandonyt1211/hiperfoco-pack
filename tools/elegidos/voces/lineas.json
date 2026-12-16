@@ -1,22 +1,6 @@
 {
  "narrador": [
   [
-   "n01",
-   "Cada mundo empieza igual. Una semilla, un amanecer."
-  ],
-  [
-   "n02",
-   "Y alguien que decide las reglas."
-  ],
-  [
-   "n03",
-   "Hoy llegan diez."
-  ],
-  [
-   "n04",
-   "Creen que vienen a jugar."
-  ],
-  [
    "n05",
    "Antes de este mundo existió otro: el Mundo Cero."
   ],
@@ -45,19 +29,11 @@
    "Pero el Eco no olvida a quienes lo despiertan."
   ],
   [
-   "n12",
-   "Diez jugadores. Un mundo nuevo. Y un dios que todavía no se ha presentado."
-  ],
-  [
    "n13",
    "Bajo la arena, algo que no debería existir acaba de abrir los ojos."
   ]
  ],
  "kenji": [
-  [
-   "k01",
-   "Bienvenidos al Santuario."
-  ],
   [
    "k02",
    "Aquí nada les hace daño. Afuera... todo."
@@ -139,6 +115,34 @@
   [
    "h18",
    "Esto... no ha terminado. Volveré."
+  ]
+ ],
+ "narrador2": [
+  [
+   "n01",
+   "Hace un par de días que llegaron los diez."
+  ],
+  [
+   "n02",
+   "Ya conocen el hambre, la noche... y las reglas."
+  ],
+  [
+   "n03",
+   "Pero nadie les dijo quién las escribe."
+  ],
+  [
+   "n04",
+   "Ni lo que duerme debajo de ellas."
+  ],
+  [
+   "n12",
+   "Diez jugadores. Un par de días sobreviviendo. Y por fin, el dios decide presentarse."
+  ]
+ ],
+ "kenji2": [
+  [
+   "k01",
+   "Veo que ya se acostumbraron al Santuario."
   ]
  ],
  "_fase2_heraldo": [

@@ -9,6 +9,8 @@ on:
       narrador: { description: 'Enlace de la toma del narrador', required: false }
       kenji: { description: 'Enlace de la toma de Kenji_Nak', required: false }
       heraldo: { description: 'Enlace de la toma del Heraldo', required: false }
+      narrador2: { description: 'Enlace de la toma 2 del narrador', required: false }
+      kenji2: { description: 'Enlace de la toma 2 de Kenji_Nak', required: false }
 
 permissions:
   contents: write
@@ -28,12 +30,17 @@ jobs:
           NARRADOR: ${{ inputs.narrador }}
           KENJI: ${{ inputs.kenji }}
           HERALDO: ${{ inputs.heraldo }}
+          NARRADOR2: ${{ inputs.narrador2 }}
+          KENJI2: ${{ inputs.kenji2 }}
         run: |
           T=tools/elegidos/voces/tomas
           mkdir -p $T
           [ -n "$NARRADOR" ] && curl -fsSL "$NARRADOR" -o $T/narrador.mp3
           [ -n "$KENJI" ] && curl -fsSL "$KENJI" -o $T/kenji.mp3
           [ -n "$HERALDO" ] && curl -fsSL "$HERALDO" -o $T/heraldo.mp3
+          [ -n "$NARRADOR2" ] && curl -fsSL "$NARRADOR2" -o $T/narrador2.mp3
+          [ -n "$KENJI2" ] && curl -fsSL "$KENJI2" -o $T/kenji2.mp3
+          true
           mkdir -p /tmp/tomas && cp $T/*.mp3 /tmp/tomas/
           ls -la /tmp/tomas
       - name: Cortar y convertir
