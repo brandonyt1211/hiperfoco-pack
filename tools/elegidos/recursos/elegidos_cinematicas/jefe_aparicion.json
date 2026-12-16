@@ -876,7 +876,7 @@
      },
      {
       "start_time": 0.6,
-      "duration": 4.7,
+      "duration": 4.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -907,11 +907,11 @@
           "value": 1.0
          },
          {
-          "time": 4.3,
+          "time": 4.199999999999999,
           "value": 1.0
          },
          {
-          "time": 4.7,
+          "time": 4.6,
           "value": 0.0
          }
         ]
@@ -1052,7 +1052,7 @@
      },
      {
       "start_time": 18.1,
-      "duration": 4.5,
+      "duration": 3.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1083,11 +1083,11 @@
           "value": 1.0
          },
          {
-          "time": 4.1,
+          "time": 3.2,
           "value": 1.0
          },
          {
-          "time": 4.5,
+          "time": 3.6,
           "value": 0.0
          }
         ]

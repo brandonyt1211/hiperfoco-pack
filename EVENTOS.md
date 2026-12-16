@@ -68,3 +68,9 @@ Para regenerar los recursos: `sh tools/elegidos/armar.sh` (Python con Pillow). E
 ## 5. Grabar la serie
 
 **Replay Mod** y **ReplayModCinematics** vienen solo para jugadores. Quien grabe necesita FFmpeg instalado para exportar el video.
+
+## 6. Personajes y transformaciones (solo admin)
+
+- **Personajes propios (como las nutrias de DEDsafío)**: mod *Customizable Player Models*. Crea o importa el modelo en su editor (Opciones › Personalización de skin › botón CPM), expórtalo como *Base64* y aplícalo con `/cpm setskin -f <jugador> <código>`. `-f` lo deja fijo; `/cpm setskin -r <jugador>` lo quita. Ayuda en el juego: `/function elegidos:personaje/ayuda`.
+- **Transformarse en mobs**: mod *Woodwalkers*. Una vez: `/function elegidos:forma/configurar` (solo Kenji_Nak puede transformarse). Luego `/walkers switchShape Kenji_Nak <mob>` o `/function elegidos:forma/ayuda`.
+- **Voces**: las tomas originales están en `tools/elegidos/voces/tomas/`. La Action «Voces de Los Elegidos del Caos» sin enlaces las vuelve a cortar y procesar (velocidad, efectos) sin gastar créditos de ElevenLabs.
