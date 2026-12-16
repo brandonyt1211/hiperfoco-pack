@@ -157,5 +157,5 @@ prev = Image.new('RGBA', (64 * 8 * 3 + 40, 64 * 8), (40, 40, 48, 255))
 for i, (img, w, h) in enumerate(((L.b, 64, 32), (Z.b, 64, 64), (I.b, 64, 64))):
     g = img.resize((w * 8, h * 8), Image.NEAREST)
     prev.paste(g, (i * (64 * 8 + 20), 0), g)
-prev.save(os.path.join(R, '..', 'preview_texturas.png'))
+prev.save(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'preview_texturas.png'))
 print('ok')

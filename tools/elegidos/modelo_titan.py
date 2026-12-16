@@ -169,5 +169,5 @@ def recorrer(p, ox=0.0, oy=0.0, top=True):
         recorrer(s, piv[0], piv[1], top=False)
 for m in modelos:
     recorrer(m)
-prev.save(os.path.join(R, '..', 'preview_titan.png'))
+prev.save(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'preview_titan.png'))
 print('cajas', len(CAJAS), 'filas usadas hasta v =', EMP.y + EMP.fila)

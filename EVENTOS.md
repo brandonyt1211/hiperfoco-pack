@@ -62,7 +62,7 @@ Las fuentes están en `tools/elegidos/`:
 - `recursos/data/elegidos/functions/`: eventos y comportamiento del jefe.
 - `textura_jefe.py`: dibujo del jefe.
 
-Para rearmar el jar: `sh tools/elegidos/armar.sh` (Java 17 y Python con Pillow). En el juego, `/icinematics validate elegidos/despertar` revisa un guion.
+Para regenerar los recursos: `sh tools/elegidos/armar.sh` (Python con Pillow). El jar lo compila la Action «Compilar mods» al subir cambios en `tools/elegidos/`. Las texturas y modelos van en un paquete de recursos integrado y siempre activo, «Los Elegidos del Caos», que queda por encima de Fresh Animations. En el juego, `/icinematics validate elegidos/despertar` revisa un guion.
 
 ## 5. Grabar la serie
 

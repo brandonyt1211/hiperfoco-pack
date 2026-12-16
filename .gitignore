@@ -8,3 +8,5 @@ overrides/config/resourceful-config-web.json
 .cache-jars/
 .prueba-servidor/
 arranque-prueba.log
+tools/*/build/
+tools/*/.gradle/
