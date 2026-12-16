@@ -875,8 +875,8 @@
       }
      },
      {
-      "start_time": 1,
-      "duration": 3.8,
+      "start_time": 0.6,
+      "duration": 4.7,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -907,11 +907,11 @@
           "value": 1.0
          },
          {
-          "time": 3.4,
+          "time": 4.3,
           "value": 1.0
          },
          {
-          "time": 3.8,
+          "time": 4.7,
           "value": 0.0
          }
         ]
@@ -919,8 +919,8 @@
       }
      },
      {
-      "start_time": 5,
-      "duration": 3.8,
+      "start_time": 5.4,
+      "duration": 4.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -951,11 +951,11 @@
           "value": 1.0
          },
          {
-          "time": 3.4,
+          "time": 4.0,
           "value": 1.0
          },
          {
-          "time": 3.8,
+          "time": 4.4,
           "value": 0.0
          }
         ]
@@ -963,8 +963,8 @@
       }
      },
      {
-      "start_time": 9,
-      "duration": 3.8,
+      "start_time": 9.9,
+      "duration": 4.3,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -995,11 +995,11 @@
           "value": 1.0
          },
          {
-          "time": 3.4,
+          "time": 3.9,
           "value": 1.0
          },
          {
-          "time": 3.8,
+          "time": 4.3,
           "value": 0.0
          }
         ]
@@ -1007,8 +1007,8 @@
       }
      },
      {
-      "start_time": 13,
-      "duration": 3.8,
+      "start_time": 14.3,
+      "duration": 3.7,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1039,11 +1039,11 @@
           "value": 1.0
          },
          {
-          "time": 3.4,
+          "time": 3.3000000000000003,
           "value": 1.0
          },
          {
-          "time": 3.8,
+          "time": 3.7,
           "value": 0.0
          }
         ]
@@ -1051,8 +1051,8 @@
       }
      },
      {
-      "start_time": 17,
-      "duration": 3.3,
+      "start_time": 18.1,
+      "duration": 3.9,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1083,11 +1083,11 @@
           "value": 1.0
          },
          {
-          "time": 2.9,
+          "time": 3.5,
           "value": 1.0
          },
          {
-          "time": 3.3,
+          "time": 3.9,
           "value": 0.0
          }
         ]
@@ -1466,31 +1466,31 @@
           "value": "/playsound minecraft:ambient.cave ambient @s ~ ~ ~ 1.0 0.5"
          },
          {
+          "time": 0.6,
+          "value": "/playsound elegidos:voz.n05 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
           "time": 1.0,
           "value": "/playsound minecraft:music.overworld.deep_dark music @s ~ ~ ~ 0.7 1.0"
          },
          {
-          "time": 1.05,
-          "value": "/playsound elegidos:voz.n05 voice @s ~ ~ ~ 1.0 1.0"
-         },
-         {
-          "time": 5,
+          "time": 5.4,
           "value": "/playsound elegidos:voz.n06 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
-          "time": 9,
+          "time": 9.9,
           "value": "/playsound elegidos:voz.n07 voice @s ~ ~ ~ 1.0 1.0"
-         },
-         {
-          "time": 13,
-          "value": "/playsound elegidos:voz.n08 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 13.6,
           "value": "/playsound minecraft:entity.chicken.ambient neutral @s ~ ~ ~ 1.0 1.0"
          },
          {
-          "time": 17,
+          "time": 14.3,
+          "value": "/playsound elegidos:voz.n08 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 18.1,
           "value": "/playsound elegidos:voz.n09 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
