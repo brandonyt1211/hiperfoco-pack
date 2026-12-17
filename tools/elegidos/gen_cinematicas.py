@@ -485,11 +485,25 @@ for _s in (aviso, despertar, jefe, fase2, fase3, retirada, victoria):
     con_voces(_s)
     con_borde(_s)
 
+PRUEBA = "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
+JEFE_PRUEBA = "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
+
+def version_prueba(s, id_):
+    """Misma cinemática, anclada al punto de prueba (donde está quien prueba) y al jefe de prueba."""
+    t = json.dumps(s, ensure_ascii=False)
+    t = t.replace(json.dumps(ARENA)[1:-1], PRUEBA).replace(json.dumps(JEFE)[1:-1], JEFE_PRUEBA)
+    p = json.loads(t)
+    p["meta"]["id"] = id_
+    p["meta"]["name"] = "Prueba: " + p["meta"]["name"]
+    p["meta"]["skippable"] = True
+    return p
+
 os.makedirs(OUT, exist_ok=True)
 sch = tablas(FMT) if FMT else None
 total_err = 0
 for nombre, s in (("aviso", aviso), ("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_fase2", fase2),
-                  ("jefe_fase3", fase3), ("jefe_retirada", retirada), ("jefe_victoria", victoria)):
+                  ("jefe_fase3", fase3), ("jefe_retirada", retirada), ("jefe_victoria", victoria),
+                  ("prueba_jefe", version_prueba(jefe, "prueba_jefe")), ("prueba_victoria", version_prueba(victoria, "prueba_victoria"))):
     if sch:
         e = revisar(s, sch)
         total_err += len(e)

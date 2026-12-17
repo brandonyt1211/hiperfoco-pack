@@ -23,9 +23,23 @@ Los comandos son para administradores (op). Ayuda en el juego: `/function elegid
 | 6 | *(solo)* | Al bajar de 60 en la fase 3: cae de rodillas, todos reunidos delante, cámara en él mientras dice «¡VOLVERÉ!», se va por un portal; luego la victoria (la cámara en los jugadores) y la recompensa. |
 | — | `/function elegidos:evento/cancelar` | Detiene todo y deja listo para volver a empezar desde el paso 2. |
 
-**Probar todo seguido (tú solo):** paso 1 y 2, luego `/function elegidos:prueba/llegar` (te lleva al centro y despierta al jefe) y, en cada fase, `/function elegidos:prueba/saltar_fase` (le deja casi sin vida para ver el cambio enseguida). Para pelear de verdad hay que estar en supervivencia.
+## Pruebas (solo tú, donde estás)
 
-Las cinemáticas antiguas de prueba y el `evento/jefe` antiguo se borraron.
+Versión final de cada parte, puesta delante de ti: nada ataca, no mueve a nadie más y todo se borra solo. No funcionan mientras haya un aviso o un jefe real en curso.
+
+| Orden | Comando | Qué se ve |
+| --- | --- | --- |
+| — | `/function elegidos:prueba/0_todo` | Las cinco seguidas, en orden (unos 2 min 40 s). |
+| 1 | `/function elegidos:prueba/1_aviso` | El aviso de Kenji (12 s), con la cámara en ti. |
+| 2 | `/function elegidos:prueba/2_presentacion` | Presentación y fase 1: el jefe sale del suelo y borra al zombi bebé (47 s). |
+| 3 | `/function elegidos:prueba/3_fase2` | Fase 1 superada → sale el Heraldo Quebrado (25 s). |
+| 4 | `/function elegidos:prueba/4_fase3` | Fase 2 superada → sube el titán con vida doble y los Espejos (26 s). |
+| 5 | `/function elegidos:prueba/5_victoria` | «¡VOLVERÉ!», el portal y la victoria (38 s). |
+| — | `/function elegidos:prueba/parar` | Detiene la prueba en curso y la borra. |
+
+En el evento real también sirven `prueba/llegar` (te lleva al centro y despierta al jefe) y `prueba/saltar_fase` (le deja casi sin vida para ver el cambio de fase enseguida).
+
+El `evento/jefe` antiguo se borró.
 
 ## 3. El jefe: Heraldo del Eco
 
