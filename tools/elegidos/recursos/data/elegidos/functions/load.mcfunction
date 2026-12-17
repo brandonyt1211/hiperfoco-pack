@@ -16,3 +16,6 @@ scoreboard objectives add eco_min dummy
 scoreboard players set #-1 eco_var -1
 scoreboard players set #41 eco_var 41
 scoreboard players set #100 eco_var 100
+
+scoreboard objectives add eco_dano minecraft.custom:minecraft.damage_dealt
+scoreboard players set #10 eco_dano 10

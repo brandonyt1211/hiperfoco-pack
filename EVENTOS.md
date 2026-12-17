@@ -35,6 +35,7 @@ Versión final de cada parte, puesta delante de ti: nada ataca, no mueve a nadie
 | 3 | `/function elegidos:prueba/3_fase2` | Fase 1 superada → sale el Heraldo Quebrado (25 s). |
 | 4 | `/function elegidos:prueba/4_fase3` | Fase 2 superada → sube el titán con vida doble y los Espejos (26 s). |
 | 5 | `/function elegidos:prueba/5_victoria` | «¡VOLVERÉ!», el portal y la victoria (38 s). |
+| 6 | `/function elegidos:prueba/6_recompensa` | Te da a ti el botín normal y el del MVP (ítems de verdad), para revisarlo. |
 | — | `/function elegidos:prueba/parar` | Detiene la prueba en curso y la borra. |
 
 En el evento real también sirven `prueba/llegar` (te lleva al centro y despierta al jefe) y `prueba/saltar_fase` (le deja casi sin vida para ver el cambio de fase enseguida).
@@ -55,7 +56,13 @@ El `evento/jefe` antiguo se borró.
 
 **Fase vencida.** Cuando la barra de la fase 1 o 2 se vacía, el jefe se queda quieto, se dobla hacia delante entre sacudidas de glitch, la barra se drena con sonido, sale «FASE N SUPERADA» y dice su frase («Interesante… muy interesante» / «No… todavía no»). A los 5 s se rompe y empieza la siguiente forma, cuya barra se vuelve a llenar. En la fase 3 aparece «¡VIDA DOBLE!». Si un golpe enorme lo mata de una vez, la animación sale igual. En la fase 3, al bajar de 60, cae de rodillas, dice «¡VOLVERÉ!» y se va por un portal.
 
-Al morir: cinemática de victoria con gancho al episodio 2 y recompensa para quien esté en la arena (estrella del Nether, tótem y 30 niveles).
+**Botín** (pensado para Improved Mobs 3-4, o sea comienzo del mundo, y sin diamante ni netherita). Cada jugador cerca de la arena recibe:
+
+- **Hoja del Eco**: espada de acero de Mythic Metals (un paso sobre el hierro), con Irrompibilidad II.
+- Un **artefacto al azar** (Artifacts): zapatos de deporte, garras de rapidez, bufanda de la suerte, gafas de visión nocturna, nube embotellada, zapatillas de conejito, calavera de obsidiana, garras de excavación, sombrero de paja, garras antiempuje, paraguas, gafas de buceo o aletas.
+- Tótem de la inmortalidad, 2 manzanas doradas, 2 pergaminos para volver (Waystones), una mochila (Sophisticated Backpacks) y 20 niveles.
+
+**MVP** (quien hizo más daño cuerpo a cuerpo en el combate): además, el **Núcleo del Eco** (estrella del Nether, para un faro), un **artefacto raro** (corazón de cristal, guante del poder, guante vampírico, collar de rayos o de fuego) y un contenedor de corazón (Paraglider). Se anuncia en pantalla. Las tablas de artefactos están en `tools/elegidos/recursos/data/elegidos/loot_tables/recompensa/`.
 
 Quien esté en creativo o espectador no recibe daño de las habilidades: para pelear, Kenji_Nak debe estar en supervivencia. Como el servidor no conserva el inventario, conviene avisar antes del combate.
 

@@ -1,0 +1,35 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "artifacts:crystal_heart",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "artifacts:power_glove",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "artifacts:vampiric_glove",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "artifacts:shock_pendant",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "artifacts:flame_pendant",
+     "weight": 2
+    }
+   ]
+  }
+ ]
+}

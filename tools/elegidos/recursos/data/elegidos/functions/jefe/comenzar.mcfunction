@@ -18,3 +18,5 @@ execute as @a at @s run playsound minecraft:entity.wither.ambient hostile @s ~ ~
 
 scoreboard players set #pcarga eco_t 0
 scoreboard players set #atq eco_t 0
+scoreboard players reset * eco_dano
+scoreboard players set #10 eco_dano 10
