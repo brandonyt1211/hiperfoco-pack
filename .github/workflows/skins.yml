@@ -1,0 +1,32 @@
+name: Descargar skins de los jugadores
+
+# Herramienta: baja las skins de las cuentas premium del servidor (para tráileres) y las deja como artefacto.
+on:
+  workflow_dispatch:
+    inputs:
+      nombres: { description: 'Nombres separados por espacio', required: true }
+
+jobs:
+  skins:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar
+        env:
+          NOMBRES: ${{ inputs.nombres }}
+        run: |
+          mkdir -p skins
+          echo "{" > skins/modelos.json
+          for n in $NOMBRES; do
+            id=$(curl -fsS "https://api.mojang.com/users/profiles/minecraft/$n" | python3 -c "import sys,json;print(json.load(sys.stdin)['id'])" 2>/dev/null) || { echo "$n: no es premium"; continue; }
+            tex=$(curl -fsS "https://sessionserver.mojang.com/session/minecraft/profile/$id" | python3 -c "
+          import sys,json,base64
+          p=json.load(sys.stdin)['properties'][0]['value']; d=json.loads(base64.b64decode(p))['textures']['SKIN']
+          print(d['url'], d.get('metadata',{}).get('model','classic'))")
+            url=${tex% *}; modelo=${tex#* }
+            curl -fsSL "$url" -o "skins/$n.png" && echo "\"$n\": \"$modelo\"," >> skins/modelos.json
+            echo "$n $modelo"
+          done
+          echo "\"_\": \"\"}" >> skins/modelos.json
+          ls -la skins
+      - uses: actions/upload-artifact@v4
+        with: { name: skins, path: skins }
