@@ -12,6 +12,9 @@ on:
       narrador2: { description: 'Enlace de la toma 2 del narrador', required: false }
       kenji2: { description: 'Enlace de la toma 2 de Kenji_Nak', required: false }
       heraldo3: { description: 'Enlace de la toma 3 del Heraldo', required: false }
+      heraldo4: { description: 'Toma 4 del Heraldo', required: false }
+      heraldo5: { description: 'Toma 5 del Heraldo', required: false }
+      kenji3: { description: 'Toma 3 de Kenji_Nak', required: false }
 
 permissions:
   contents: write
@@ -34,6 +37,9 @@ jobs:
           NARRADOR2: ${{ inputs.narrador2 }}
           KENJI2: ${{ inputs.kenji2 }}
           HERALDO3: ${{ inputs.heraldo3 }}
+          HERALDO4: ${{ inputs.heraldo4 }}
+          HERALDO5: ${{ inputs.heraldo5 }}
+          KENJI3: ${{ inputs.kenji3 }}
         run: |
           T=tools/elegidos/voces/tomas
           mkdir -p $T
@@ -43,6 +49,9 @@ jobs:
           [ -n "$NARRADOR2" ] && curl -fsSL "$NARRADOR2" -o $T/narrador2.mp3
           [ -n "$KENJI2" ] && curl -fsSL "$KENJI2" -o $T/kenji2.mp3
           [ -n "$HERALDO3" ] && curl -fsSL "$HERALDO3" -o $T/heraldo3.mp3
+          [ -n "$HERALDO4" ] && curl -fsSL "$HERALDO4" -o $T/heraldo4.mp3
+          [ -n "$HERALDO5" ] && curl -fsSL "$HERALDO5" -o $T/heraldo5.mp3
+          [ -n "$KENJI3" ] && curl -fsSL "$KENJI3" -o $T/kenji3.mp3
           true
           mkdir -p /tmp/tomas && cp $T/*.mp3 /tmp/tomas/
           ls -la /tmp/tomas

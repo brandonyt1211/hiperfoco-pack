@@ -11,6 +11,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(sal, exist_ok=True)
 lineas = json.load(open(os.path.join(AQUI, 'lineas.json'), encoding='utf-8'))
 fase2 = set(lineas.pop("_fase2_heraldo"))
+fase3 = set(lineas.pop("_fase3_heraldo"))
 
 # Ritmo: las tomas salen muy pausadas; se aceleran a ~1,28x sin cambiar el tono (atempo). El narrador además
 # sube un poco el tono para que no suene grave. El Heraldo lleva sala; en la fase 2, más cuerpo y eco.
@@ -22,10 +23,14 @@ ESPECIAL = {
 efecto = {
     "narrador": "asetrate=44100*1.06,aresample=44100,atempo=1.2,highpass=f=60,loudnorm=I=-14:TP=-1",       # 1,28x
     "kenji": "atempo=1.28,highpass=f=60,loudnorm=I=-14:TP=-1",
-    "heraldo": "atempo=1.28,highpass=f=45,aecho=0.9:0.5:35|70:0.12|0.07,loudnorm=I=-13:TP=-1",
-    # Fase 2: un tono más grave (x0,84) y más cuerpo; el ritmo queda en ~1,2x.
-    "heraldo_f2": ("asetrate=44100*0.84,aresample=44100,atempo=1.43,highpass=f=35,bass=g=5:f=85,"
-                   "aecho=0.9:0.55:60|130|240:0.2|0.12|0.06,loudnorm=I=-13:TP=-1"),
+    # Fase 1: voz relajada, natural, con un poco de sala.
+    "heraldo": "atempo=1.22,highpass=f=50,aecho=0.9:0.45:30|60:0.1|0.05,loudnorm=I=-13:TP=-1",
+    # Fase 2: un poco más grave y con más cuerpo.
+    "heraldo_f2": ("asetrate=44100*0.92,aresample=44100,atempo=1.36,highpass=f=40,bass=g=4:f=90,"
+                   "aecho=0.9:0.5:50|110:0.15|0.08,loudnorm=I=-13:TP=-1"),
+    # Fase 3: grave de jefe del inframundo, con eco de caverna, pero clara.
+    "heraldo_f3": ("asetrate=44100*0.8,aresample=44100,atempo=1.5,highpass=f=35,bass=g=6:f=80,equalizer=f=2500:t=q:w=1:g=3,"
+                   "aecho=0.9:0.6:70|160|300:0.22|0.14|0.07,loudnorm=I=-13:TP=-1"),
 }
 
 def norm(w):
@@ -69,7 +74,7 @@ for archivo, items in lineas.items():
         b = min(b + (sig_ini - b) / 2, b + 0.35)
         out = os.path.join(sal, vid + '.ogg')
         subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', f,
-                        '-af', ESPECIAL.get(vid, efecto['heraldo_f2' if vid in fase2 else quien]) + ',afade=t=in:d=0.03',
+                        '-af', ESPECIAL.get(vid, efecto['heraldo_f3' if vid in fase3 else 'heraldo_f2' if vid in fase2 else quien]) + ',afade=t=in:d=0.03',
                         '-ac', '1', '-ar', '44100', '-c:a', 'libvorbis', '-q:a', '7', out], check=True)
         d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out],
                                  capture_output=True, text=True).stdout)

@@ -45,26 +45,6 @@
  ],
  "heraldo": [
   [
-   "h01",
-   "Algo que existe..."
-  ],
-  [
-   "h02",
-   "...y ahora no."
-  ],
-  [
-   "h03",
-   "Así se siente ser borrado."
-  ],
-  [
-   "h04",
-   "¿Diez? Él siempre elige a diez."
-  ],
-  [
-   "h05",
-   "Kenji... ¿todavía no les contaste?"
-  ],
-  [
    "h06",
    "¿Creían que esta era mi forma?"
   ],
@@ -77,22 +57,6 @@
    "Espejos... despierten."
   ],
   [
-   "h09",
-   "Vengan. He olvidado mundos enteros; ustedes no serán difíciles."
-  ],
-  [
-   "h10",
-   "Mis ecos recuerdan sus nombres."
-  ],
-  [
-   "h11",
-   "Detrás de ti."
-  ],
-  [
-   "h12",
-   "¿Eso es todo? Todavía no han visto lo que soy."
-  ],
-  [
    "h13",
    "Ahora sí. Mírenme bien."
   ],
@@ -103,14 +67,6 @@
   [
    "h15",
    "Si caigo, el Eco me recordará. ¿A ustedes quién los recordará?"
-  ],
-  [
-   "h16",
-   "Uno por uno, o todos juntos. Me da igual."
-  ],
-  [
-   "h17",
-   "El primero que caiga será el primero que olvide."
   ]
  ],
  "narrador2": [
@@ -147,13 +103,97 @@
    "Esto... no ha terminado... El Eco... nunca termina. ¡VOLVERÉ!"
   ]
  ],
+ "heraldo4": [
+  [
+   "h01",
+   "Algo que existe..."
+  ],
+  [
+   "h02",
+   "...y ahora no."
+  ],
+  [
+   "h03",
+   "Así se siente ser borrado."
+  ],
+  [
+   "h04",
+   "¿Diez? Él siempre elige a diez."
+  ],
+  [
+   "h05",
+   "Kenji... ¿todavía no les contaste?"
+  ],
+  [
+   "h09",
+   "Vengan. He olvidado mundos enteros; ustedes no serán difíciles."
+  ],
+  [
+   "h10",
+   "Mis ecos recuerdan sus nombres."
+  ],
+  [
+   "h11",
+   "Detrás de ti."
+  ],
+  [
+   "h12",
+   "¿Eso es todo? Todavía no han visto lo que soy."
+  ],
+  [
+   "h16",
+   "Uno por uno, o todos juntos. Me da igual."
+  ],
+  [
+   "h17",
+   "El primero que caiga será el primero que olvide."
+  ],
+  [
+   "c1",
+   "Interesante... muy interesante."
+  ]
+ ],
+ "heraldo5": [
+  [
+   "f2a",
+   "Ni siquiera he empezado."
+  ],
+  [
+   "c2",
+   "No... todavía no."
+  ],
+  [
+   "f3a",
+   "Ahora... con el doble de todo lo que soy."
+  ],
+  [
+   "f3b",
+   "El Eco nunca muere. Solo cambia de forma."
+  ]
+ ],
+ "kenji3": [
+  [
+   "k04",
+   "Escuchen todos. Encontramos una amenaza en las montañas."
+  ],
+  [
+   "k05",
+   "Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."
+  ]
+ ],
  "_fase2_heraldo": [
   "h06",
-  "h07",
-  "h08",
   "h13",
   "h14",
+  "f2a",
+  "c2"
+ ],
+ "_fase3_heraldo": [
+  "h07",
+  "h08",
   "h15",
-  "h18"
+  "h18",
+  "f3a",
+  "f3b"
  ]
 }

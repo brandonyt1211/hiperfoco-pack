@@ -3,7 +3,7 @@ execute as @e[type=minecraft:wither_skeleton,tag=eco_jefe,tag=eco_surge] at @s r
 data merge entity @e[type=minecraft:wither_skeleton,tag=eco_jefe,limit=1] {NoAI:0b,Invulnerable:0b,NoGravity:0b}
 tag @e[tag=eco_jefe_intro] remove eco_jefe_intro
 scoreboard players reset #dijo eco_var
-kill @e[type=minecraft:chicken,tag=eco_pollo]
+kill @e[type=minecraft:zombie,tag=eco_pollo]
 scoreboard players set #jefe eco_var 2
 scoreboard players set #fase eco_var 1
 scoreboard players set #pmax eco_var 120

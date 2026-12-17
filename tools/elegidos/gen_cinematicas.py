@@ -125,12 +125,12 @@ despertar = {
 }
 
 # ---------------------------------------------------------------- 2) Historia y aparición del Heraldo del Eco
-POLLO = "@e[type=minecraft:chicken,tag=eco_pollo,limit=1]"
+POLLO = "@e[type=minecraft:zombie,tag=eco_pollo,limit=1]"
 CUBO = "@e[type=minecraft:item_display,tag=eco_cubo_error,limit=1]"
 ANCLA_F2 = "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
 T2 = 47
 jefe = {
-    "meta": meta("jefe_aparicion", "El Heraldo del Eco", "La historia del jefe, la gallina y su aparición.", block_mob_ai=True),
+    "meta": meta("jefe_aparicion", "El Heraldo del Eco", "La historia del jefe, el zombi y su aparición.", block_mob_ai=True),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
             cam(0, 6.5, ARENA, (22, 16, -18), (18, 12, 12), ARENA, (65, 60), mira_y=0.5, mira_adelante=4.0, temblor=0.02),
@@ -167,10 +167,10 @@ jefe = {
         eventos(T2, [
             (0.2, sonido("minecraft:ambient.cave", 1.0, 0.5, "ambient")),
             (1.0, sonido("minecraft:music.overworld.deep_dark", 0.7, 1.0, "music")),
-            (13.6, sonido("minecraft:entity.chicken.ambient", 1.0, 1.0, "neutral")),
+            (13.6, sonido("minecraft:entity.zombie.ambient", 0.9, 1.6, "hostile")),
             (20.5, sonido("minecraft:entity.warden.emerge", 1.0, 0.7, "hostile")),
             (21.0, sonido("minecraft:entity.wither.spawn", 0.8, 0.7, "hostile")),
-            (23.0, sonido("minecraft:entity.chicken.hurt", 1.0, 1.4, "neutral")),
+            (23.0, sonido("minecraft:entity.zombie.hurt", 1.0, 1.6, "hostile")),
             (26.0, sonido("minecraft:block.beacon.deactivate", 1.0, 1.6)),
             (30.0, sonido("minecraft:entity.zombie_villager.converted", 1.0, 0.5, "hostile")),
             (33.5, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.6, "hostile")),
@@ -181,10 +181,44 @@ jefe = {
     ]},
 }
 
-# ---------------------------------------------------------------- 2b) Fase 2: el Heraldo Despierto y los Espejos del Eco
+# ---------------------------------------------------------------- 2b) Fase 2: el Heraldo Quebrado (alto de un gólem)
 T4 = 15
 fase2 = {
-    "meta": meta("jefe_fase2", "El Heraldo Despierto", "Mitad del combate: se rompe, sale gigante y libera a los Espejos.", block_mob_ai=True),
+    "meta": meta("jefe_fase2", "El Heraldo Quebrado", "Primera fase vencida: el cuerpo se rompe y sale el Heraldo Quebrado.", block_mob_ai=True),
+    "timeline": {"tracks": [
+        {"type": "CAMERA", "clips": [
+            cam(0, 4.5, ANCLA_F2, (3.4, 1.0, 1.3), (2.6, 1.4, -0.6), ANCLA_F2, (55, 45), mira_y=1.4, temblor=0.08),
+            cam(4.5, 5.0, ANCLA_F2, (5.5, 0.4, 3), (4.2, 0.8, 1.6), ANCLA_F2, (62, 66), mira_y=2.2, temblor=0.12),
+            cam(9.5, 5.5, ANCLA_F2, (7, 3.5, -5), (6, 2.6, 5), ANCLA_F2, (66, 62), mira_y=1.8, temblor=0.03),
+        ]},
+        franjas(T4),
+        {"type": "OVERLAY", "clips": [
+            destello(0.0, 0.6, "#FF00DC"), destello(4.5, 0.9, "#FFFFFF"), destello(9.5, 0.7, "#7FE8FF"),
+            sub(0.6, 3.6, "Heraldo del Eco: ¿Creían que esta era mi forma?"),
+            sub(6.0, 3.2, "Heraldo del Eco: Ni siquiera he empezado."),
+            sub(11.8, 3.0, "FASE 2\nEl Heraldo Quebrado", y=0.42, escala=2.6),
+        ]},
+        {"type": "ADJUST", "clips": [
+            {"start_time": 1.0, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.7), (0.6, 0.0))}},
+            {"start_time": 2.5, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.8), (0.6, 0.0))}},
+            {"start_time": 4.5, "duration": 1.4, "objects": {
+                "invert": K((0, 0.0), (0.25, 0.6), (0.6, 0.0), (0.85, 0.4), (1.4, 0.0)),
+                "hue": K((0, 0.0), (0.7, 0.5), (1.4, 0.0))}},
+            {"start_time": 5.9, "duration": 9.1, "objects": {"saturation": V(-0.2), "contrast": V(0.25)}},
+        ]},
+        eventos(T4, [
+            (0.1, sonido("minecraft:entity.wither.spawn", 0.8, 1.2, "hostile")),
+            (4.5, sonido("minecraft:entity.generic.explode", 1.0, 0.8, "hostile")),
+            (5.0, sonido("minecraft:entity.iron_golem.repair", 1.0, 0.5, "hostile")),
+            (9.5, sonido("minecraft:entity.iron_golem.attack", 1.0, 0.5, "hostile")),
+            (11.8, sonido("minecraft:block.anvil.land", 0.8, 0.5)),
+        ]),
+    ]},
+}
+
+# ---------------------------------------------------------------- 2c) Fase 3: el Heraldo Despierto (titán), vida doble y los Espejos del Eco
+fase3 = {
+    "meta": meta("jefe_fase3", "El Heraldo Despierto", "Fase final: el Quebrado se rompe, sube el titán con vida doble y libera a los Espejos.", block_mob_ai=True),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
             cam(0, 4.5, ANCLA_F2, (3.4, 1.0, 1.3), (2.6, 1.4, -0.6), ANCLA_F2, (55, 45), mira_y=1.4, temblor=0.08),
@@ -194,10 +228,10 @@ fase2 = {
         franjas(T4),
         {"type": "OVERLAY", "clips": [
             destello(0.0, 0.6, "#FF00DC"), destello(4.5, 0.9, "#FFFFFF"), destello(9.0, 0.9, "#7FE8FF"),
-            sub(0.6, 3.6, "Heraldo del Eco: ¿Creían que esta era mi forma?"),
+            sub(0.6, 3.6, "Heraldo del Eco: Ahora... con el doble de todo lo que soy."),
             sub(5.2, 3.6, "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."),
             sub(9.4, 3.0, "Heraldo del Eco: Espejos... despierten."),
-            sub(12.4, 2.5, "FASE 2\nEl Heraldo Despierto", y=0.42, escala=2.6),
+            sub(12.4, 2.5, "FASE 3\nEl Heraldo Despierto", y=0.42, escala=2.6),
         ]},
         {"type": "ADJUST", "clips": [
             {"start_time": 1.0, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.7), (0.6, 0.0))}},
@@ -233,7 +267,7 @@ victoria = {
             sub(1, 4, "El Heraldo del Eco cayó."),
             sub(5.5, 4, "Pero el Eco no olvida a quienes lo despiertan."),
             sub(10, 4, "Jugadores en línea: 11", y=0.5, escala=2.4),
-            sub(14.5, 2.5, "Continuará...\n(la gallina será recordada)", y=0.5, escala=2.0),
+            sub(14.5, 2.5, "Continuará...\n(el zombi será recordado)", y=0.5, escala=2.0),
         ]},
         eventos(T3, [
             (0.1, sonido("minecraft:ui.toast.challenge_complete", 1.0, 1.0)),
@@ -322,6 +356,8 @@ VOCES = {
     "Heraldo del Eco: ¿Creían que esta era mi forma?": "h06",
     "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas.": "h07",
     "Heraldo del Eco: Espejos... despierten.": "h08",
+    "Heraldo del Eco: Ni siquiera he empezado.": "f2a",
+    "Heraldo del Eco: Ahora... con el doble de todo lo que soy.": "f3a",
 }
 _dur_f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces", "duraciones.json")
 DURACIONES = json.load(open(_dur_f)) if os.path.exists(_dur_f) else {}
@@ -383,7 +419,7 @@ def con_borde(s):
     pistas.extend(nuevas)
     return s
 
-for _s in (despertar, jefe, fase2, victoria):
+for _s in (despertar, jefe, fase2, fase3, victoria):
     con_voces(_s)
     con_borde(_s)
 
@@ -403,8 +439,9 @@ def version_prueba(s, id_):
 os.makedirs(OUT, exist_ok=True)
 sch = tablas(FMT) if FMT else None
 total_err = 0
-for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_fase2", fase2), ("jefe_victoria", victoria),
+for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_fase2", fase2), ("jefe_fase3", fase3), ("jefe_victoria", victoria),
                   ("prueba_fase2", version_prueba(fase2, "prueba_fase2")),
+                  ("prueba_fase3", version_prueba(fase3, "prueba_fase3")),
                   ("prueba_despertar", version_prueba(despertar, "prueba_despertar")),
                   ("prueba_jefe", version_prueba(jefe, "prueba_jefe")),
                   ("prueba_victoria", version_prueba(victoria, "prueba_victoria"))):

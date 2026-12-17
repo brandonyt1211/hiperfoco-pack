@@ -160,7 +160,7 @@ GLITCH = {
 # El servidor avisa qué ataque empieza subiendo la vida máxima del jefe de 600 a 600.N un instante
 # (la vida máxima sí llega al cliente). El modelo lee N y anima ese ataque desde que cambió.
 #   1 carga del Pulso · 2 golpe del Pulso · 3 tajo tras el salto · 4 invocar ecos · 5 lluvia
-#   6 pisotón (levanta la pierna y golpea) · 7 hablar (gestos al decir sus frases)
+#   6 pisotón (levanta la pierna y golpea) · 7 hablar (gestos al decir sus frases) · 8 fase vencida
 ATQ_VARS = {
     "var.cod": "floor((max_health - floor(max_health)) * 10 + 0.5)",
     "var.ini": "if(var.cod != var.ant, age, var.ini)",
@@ -183,6 +183,11 @@ POSES = {
         "body.rx": "if(var.t < 14, -0.18, 0.3)", "right_arm.rz": "if(var.t < 14, 0.5, 0.2)", "left_arm.rz": "if(var.t < 14, -0.5, -0.2)",
         "right_arm.rx": "if(var.t < 14, -0.6, 0.2)", "left_arm.rx": "if(var.t < 14, -0.6, 0.2)"},
     7: {"right_arm.rx": "-0.9 + 0.25 * sin(age * 0.45)", "right_arm.rz": "0.25", "head.rx": "0.12 * sin(age * 0.6)"},
+    # 8 fase vencida: se dobla hacia delante, la cabeza cae, los brazos cuelgan y todo tiembla a tirones
+    8: {"body.rx": "0.55 * min(var.t / 8, 1) + 0.06 * sin(age * 39)", "head.rx": "0.8 * min(var.t / 8, 1) + 0.15 * sin(age * 31)",
+        "head.rz": "0.25 * sin(age * 23)", "right_arm.rx": "0.35 + 0.1 * sin(age * 41)", "left_arm.rx": "0.35 - 0.1 * sin(age * 37)",
+        "right_arm.rz": "0.2 + 0.12 * sin(age * 29)", "left_arm.rz": "-0.2 - 0.12 * sin(age * 33)",
+        "right_leg.rx": "-0.25 * min(var.t / 8, 1)", "left_leg.rx": "0.2 * min(var.t / 8, 1)"},
 }
 
 

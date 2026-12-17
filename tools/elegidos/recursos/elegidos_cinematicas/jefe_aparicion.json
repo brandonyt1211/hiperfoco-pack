@@ -3,7 +3,7 @@
   "id": "jefe_aparicion",
   "name": "El Heraldo del Eco",
   "author": "Kenji_Nak",
-  "description": "La historia del jefe, la gallina y su aparición.",
+  "description": "La historia del jefe, el zombi y su aparición.",
   "block_keyboard": true,
   "block_mouse": true,
   "block_mob_ai": true,
@@ -219,13 +219,13 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:chicken,tag=eco_pollo,limit=1]"
+        "value": "@e[type=minecraft:zombie,tag=eco_pollo,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:chicken,tag=eco_pollo,limit=1]"
+        "value": "@e[type=minecraft:zombie,tag=eco_pollo,limit=1]"
        },
        "position.x": {
         "keyframes": [
@@ -267,7 +267,7 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:chicken,tag=eco_pollo,limit=1]"
+        "value": "@e[type=minecraft:zombie,tag=eco_pollo,limit=1]"
        },
        "fov": {
         "keyframes": [
@@ -1483,7 +1483,7 @@
          },
          {
           "time": 13.6,
-          "value": "/playsound minecraft:entity.chicken.ambient neutral @s ~ ~ ~ 1.0 1.0"
+          "value": "/playsound minecraft:entity.zombie.ambient hostile @s ~ ~ ~ 0.9 1.6"
          },
          {
           "time": 14.3,
@@ -1503,7 +1503,7 @@
          },
          {
           "time": 23.0,
-          "value": "/playsound minecraft:entity.chicken.hurt neutral @s ~ ~ ~ 1.0 1.4"
+          "value": "/playsound minecraft:entity.zombie.hurt hostile @s ~ ~ ~ 1.0 1.6"
          },
          {
           "time": 23.5,

@@ -412,7 +412,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "§eContinuará...\n§e(la gallina será recordada)"
+        "value": "§eContinuará...\n§e(el zombi será recordado)"
        },
        "x": {
         "value": 0.5
@@ -628,7 +628,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Continuará...\n§0(la gallina será recordada)"
+        "value": "§0Continuará...\n§0(el zombi será recordado)"
        },
        "x": {
         "value": 0.49853
@@ -809,7 +809,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Continuará...\n§0(la gallina será recordada)"
+        "value": "§0Continuará...\n§0(el zombi será recordado)"
        },
        "x": {
         "value": 0.50147
@@ -990,7 +990,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Continuará...\n§0(la gallina será recordada)"
+        "value": "§0Continuará...\n§0(el zombi será recordado)"
        },
        "x": {
         "value": 0.49853
@@ -1171,7 +1171,7 @@
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Continuará...\n§0(la gallina será recordada)"
+        "value": "§0Continuará...\n§0(el zombi será recordado)"
        },
        "x": {
         "value": 0.50147

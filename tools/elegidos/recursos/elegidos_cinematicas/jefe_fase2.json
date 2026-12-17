@@ -1,9 +1,9 @@
 {
  "meta": {
   "id": "jefe_fase2",
-  "name": "El Heraldo Despierto",
+  "name": "El Heraldo Quebrado",
   "author": "Kenji_Nak",
-  "description": "Mitad del combate: se rompe, sale gigante y libera a los Espejos.",
+  "description": "Primera fase vencida: el cuerpo se rompe y sale el Heraldo Quebrado.",
   "block_keyboard": true,
   "block_mouse": true,
   "block_mob_ai": true,
@@ -111,7 +111,7 @@
      },
      {
       "start_time": 4.5,
-      "duration": 4.5,
+      "duration": 5.0,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -132,11 +132,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 13
+          "value": 5.5
          },
          {
-          "time": 4.5,
-          "value": 15
+          "time": 5.0,
+          "value": 4.2
          }
         ]
        },
@@ -144,11 +144,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 0.6
+          "value": 0.4
          },
          {
-          "time": 4.5,
-          "value": 1.0
+          "time": 5.0,
+          "value": 0.8
          }
         ]
        },
@@ -156,11 +156,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 5
+          "value": 3
          },
          {
-          "time": 4.5,
-          "value": 3
+          "time": 5.0,
+          "value": 1.6
          }
         ]
        },
@@ -174,22 +174,22 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 70
+          "value": 62
          },
          {
-          "time": 4.5,
-          "value": 74
+          "time": 5.0,
+          "value": 66
          }
         ]
        },
        "look_at_offset.y": {
-        "value": 7.0
+        "value": 2.2
        },
        "cam_breath_enabled": {
         "value": true
        },
        "cam_breath_intensity": {
-        "value": 0.15
+        "value": 0.12
        },
        "cam_breath_type": {
         "value": "perlin"
@@ -197,8 +197,8 @@
       }
      },
      {
-      "start_time": 9,
-      "duration": 6,
+      "start_time": 9.5,
+      "duration": 5.5,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -219,11 +219,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 20
+          "value": 7
          },
          {
-          "time": 6,
-          "value": 18
+          "time": 5.5,
+          "value": 6
          }
         ]
        },
@@ -231,11 +231,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 9
+          "value": 3.5
          },
          {
-          "time": 6,
-          "value": 7
+          "time": 5.5,
+          "value": 2.6
          }
         ]
        },
@@ -243,11 +243,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": -12
+          "value": -5
          },
          {
-          "time": 6,
-          "value": 12
+          "time": 5.5,
+          "value": 5
          }
         ]
        },
@@ -261,16 +261,16 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 72
+          "value": 66
          },
          {
-          "time": 6,
-          "value": 72
+          "time": 5.5,
+          "value": 62
          }
         ]
        },
        "look_at_offset.y": {
-        "value": 5.0
+        "value": 1.8
        },
        "cam_breath_enabled": {
         "value": true
@@ -385,8 +385,8 @@
       }
      },
      {
-      "start_time": 9.0,
-      "duration": 0.9,
+      "start_time": 9.5,
+      "duration": 0.7,
       "objects": {
        "layer_type": {
         "value": "fade"
@@ -408,7 +408,7 @@
           "value": 0.85
          },
          {
-          "time": 0.9,
+          "time": 0.7,
           "value": 0.0
          }
         ]
@@ -460,14 +460,14 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 6.0,
+      "duration": 3.2,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§eHeraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+        "value": "§eHeraldo del Eco: Ni siquiera he empezado."
        },
        "x": {
         "value": 0.5
@@ -492,11 +492,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 2.8000000000000003,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.2,
           "value": 0.0
          }
         ]
@@ -504,58 +504,14 @@
       }
      },
      {
-      "start_time": 9.4,
+      "start_time": 11.8,
       "duration": 3.0,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§eHeraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5
-       },
-       "y": {
-        "value": 0.86
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 100
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§eFASE 2\n§eEl Heraldo Despierto"
+        "value": "§eFASE 2\n§eEl Heraldo Quebrado"
        },
        "x": {
         "value": 0.5
@@ -580,11 +536,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.6,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 3.0,
           "value": 0.0
          }
         ]
@@ -642,7 +598,7 @@
      },
      {
       "start_time": 4.5,
-      "duration": 1.6,
+      "duration": 1.4,
       "objects": {
        "invert": {
         "keyframes": [
@@ -652,7 +608,7 @@
          },
          {
           "time": 0.25,
-          "value": 0.7
+          "value": 0.6
          },
          {
           "time": 0.6,
@@ -660,10 +616,10 @@
          },
          {
           "time": 0.85,
-          "value": 0.5
+          "value": 0.4
          },
          {
-          "time": 1.6,
+          "time": 1.4,
           "value": 0.0
          }
         ]
@@ -675,11 +631,11 @@
           "value": 0.0
          },
          {
-          "time": 0.8,
-          "value": 0.35
+          "time": 0.7,
+          "value": 0.5
          },
          {
-          "time": 1.6,
+          "time": 1.4,
           "value": 0.0
          }
         ]
@@ -687,14 +643,14 @@
       }
      },
      {
-      "start_time": 6.1,
-      "duration": 8.9,
+      "start_time": 5.9,
+      "duration": 9.1,
       "objects": {
        "saturation": {
-        "value": -0.25
+        "value": -0.2
        },
        "contrast": {
-        "value": 0.3
+        "value": 0.25
        }
       }
      }
@@ -719,31 +675,23 @@
          },
          {
           "time": 4.5,
-          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
+          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.8"
          },
          {
           "time": 5.0,
-          "value": "/playsound minecraft:entity.warden.emerge hostile @s ~ ~ ~ 1.0 0.5"
+          "value": "/playsound minecraft:entity.iron_golem.repair hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 5.2,
-          "value": "/playsound elegidos:voz.h07 voice @s ~ ~ ~ 1.0 1.0"
+          "time": 6.0,
+          "value": "/playsound elegidos:voz.f2a voice @s ~ ~ ~ 1.0 1.0"
          },
          {
-          "time": 8.6,
-          "value": "/playsound minecraft:entity.ender_dragon.growl hostile @s ~ ~ ~ 1.0 0.5"
+          "time": 9.5,
+          "value": "/playsound minecraft:entity.iron_golem.attack hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 9.2,
-          "value": "/playsound minecraft:entity.illusioner.prepare_mirror hostile @s ~ ~ ~ 1.0 0.7"
-         },
-         {
-          "time": 9.4,
-          "value": "/playsound elegidos:voz.h08 voice @s ~ ~ ~ 1.0 1.0"
-         },
-         {
-          "time": 12.4,
-          "value": "/playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 1.0 0.5"
+          "time": 11.8,
+          "value": "/playsound minecraft:block.anvil.land master @s ~ ~ ~ 0.8 0.5"
          }
         ]
        }
@@ -799,14 +747,14 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 6.0,
+      "duration": 3.2,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+        "value": "§0Heraldo del Eco: Ni siquiera he empezado."
        },
        "x": {
         "value": 0.4989
@@ -831,11 +779,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 2.8000000000000003,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.2,
           "value": 0.0
          }
         ]
@@ -843,58 +791,14 @@
       }
      },
      {
-      "start_time": 9.4,
+      "start_time": 11.8,
       "duration": 3.0,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 2\n§0El Heraldo Despierto"
+        "value": "§0FASE 2\n§0El Heraldo Quebrado"
        },
        "x": {
         "value": 0.49809
@@ -919,11 +823,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.6,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 3.0,
           "value": 0.0
          }
         ]
@@ -980,14 +884,14 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 6.0,
+      "duration": 3.2,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+        "value": "§0Heraldo del Eco: Ni siquiera he empezado."
        },
        "x": {
         "value": 0.5011
@@ -1012,11 +916,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 2.8000000000000003,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.2,
           "value": 0.0
          }
         ]
@@ -1024,58 +928,14 @@
       }
      },
      {
-      "start_time": 9.4,
+      "start_time": 11.8,
       "duration": 3.0,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 2\n§0El Heraldo Despierto"
+        "value": "§0FASE 2\n§0El Heraldo Quebrado"
        },
        "x": {
         "value": 0.50191
@@ -1100,11 +960,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.6,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 3.0,
           "value": 0.0
          }
         ]
@@ -1161,14 +1021,14 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 6.0,
+      "duration": 3.2,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+        "value": "§0Heraldo del Eco: Ni siquiera he empezado."
        },
        "x": {
         "value": 0.4989
@@ -1193,11 +1053,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 2.8000000000000003,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.2,
           "value": 0.0
          }
         ]
@@ -1205,58 +1065,14 @@
       }
      },
      {
-      "start_time": 9.4,
+      "start_time": 11.8,
       "duration": 3.0,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 2\n§0El Heraldo Despierto"
+        "value": "§0FASE 2\n§0El Heraldo Quebrado"
        },
        "x": {
         "value": 0.49809
@@ -1281,11 +1097,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.6,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 3.0,
           "value": 0.0
          }
         ]
@@ -1342,14 +1158,14 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 6.0,
+      "duration": 3.2,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
+        "value": "§0Heraldo del Eco: Ni siquiera he empezado."
        },
        "x": {
         "value": 0.5011
@@ -1374,11 +1190,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 2.8000000000000003,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.2,
           "value": 0.0
          }
         ]
@@ -1386,58 +1202,14 @@
       }
      },
      {
-      "start_time": 9.4,
+      "start_time": 11.8,
       "duration": 3.0,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 2\n§0El Heraldo Despierto"
+        "value": "§0FASE 2\n§0El Heraldo Quebrado"
        },
        "x": {
         "value": 0.50191
@@ -1462,11 +1234,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.6,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 3.0,
           "value": 0.0
          }
         ]
