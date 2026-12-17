@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "id": "jefe_retirada",
+  "name": "¡Volveré!",
+  "author": "Kenji_Nak",
+  "description": "El titán cae de rodillas, promete volver y se va por un portal.",
+  "block_keyboard": true,
+  "block_mouse": true,
+  "block_mob_ai": true,
+  "skippable": false,
+  "interruptible": true,
+  "hold_at_end": false,
+  "pause_when_game_paused": false,
+  "listener": "player",
+  "screen_layers": {
+   "hud.title": true,
+   "hud.subtitle": true
+  }
+ },
+ "timeline": {
+  "tracks": [
+   {
+    "type": "CAMERA",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 2.3,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 19
+         },
+         {
+          "time": 2.3,
+          "value": 17
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 4.5
+         },
+         {
+          "time": 2.3,
+          "value": 4
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 1
+         },
+         {
+          "time": 2.3,
+          "value": 2.5
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 64
+         },
+         {
+          "time": 2.3,
+          "value": 60
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 4.0
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.08
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 2.3,
+      "duration": 8.7,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 8
+         },
+         {
+          "time": 8.7,
+          "value": 6.2
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 6.0
+         },
+         {
+          "time": 8.7,
+          "value": 6.6
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 2.6
+         },
+         {
+          "time": 8.7,
+          "value": 1.0
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 52
+         },
+         {
+          "time": 8.7,
+          "value": 40
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 6.8
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.05
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 11,
+      "duration": 4.5,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 10
+         },
+         {
+          "time": 4.5,
+          "value": 12
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.8
+         },
+         {
+          "time": 4.5,
+          "value": 2.0
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": -4
+         },
+         {
+          "time": 4.5,
+          "value": -6
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 72
+         },
+         {
+          "time": 4.5,
+          "value": 76
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 6.0
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.14
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 15.5,
+      "duration": 3.5,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 22
+         },
+         {
+          "time": 3.5,
+          "value": 26
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 11
+         },
+         {
+          "time": 3.5,
+          "value": 15
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0
+         },
+         {
+          "time": 3.5,
+          "value": 0
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 66
+         },
+         {
+          "time": 3.5,
+          "value": 70
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 2.0
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "LETTERBOX",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 19,
+      "objects": {
+       "aspect_ratio": {
+        "value": 2.35
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 1.2,
+          "value": 1.0
+         },
+         {
+          "time": 18.0,
+          "value": 1.0
+         },
+         {
+          "time": 19,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.0,
+      "duration": 0.7,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#FFFFFF"
+       },
+       "z_index": {
+        "value": 60
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.12,
+          "value": 0.85
+         },
+         {
+          "time": 0.7,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 11.2,
+      "duration": 0.6,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#7A00FF"
+       },
+       "z_index": {
+        "value": 60
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.12,
+          "value": 0.85
+         },
+         {
+          "time": 0.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 18.0,
+      "duration": 1.0,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#000000"
+       },
+       "z_index": {
+        "value": 50
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 1.0,
+          "value": 1.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "ADJUST",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 19,
+      "objects": {
+       "saturation": {
+        "value": -0.3
+       },
+       "contrast": {
+        "value": 0.25
+       },
+       "temperature": {
+        "value": -0.15
+       }
+      }
+     },
+     {
+      "start_time": 11.2,
+      "duration": 1.0,
+      "objects": {
+       "invert": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.15,
+          "value": 0.6
+         },
+         {
+          "time": 1.0,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "EVENT",
+    "clips": [
+     {
+      "start_time": 0,
+      "duration": 19,
+      "objects": {
+       "command": {
+        "keyframes": [
+         {
+          "time": 0.1,
+          "value": "/playsound minecraft:music.dragon music @s ~ ~ ~ 0.6 0.7"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

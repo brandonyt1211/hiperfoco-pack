@@ -1,13 +1,13 @@
 {
  "meta": {
-  "id": "prueba_fase3",
-  "name": "Prueba: El Heraldo Despierto",
+  "id": "aviso",
+  "name": "Amenaza localizada",
   "author": "Kenji_Nak",
-  "description": "Fase final: el Quebrado se rompe, sube el titán con vida doble y libera a los Espejos.",
+  "description": "Kenji_Nak avisa en el pueblo y marca la amenaza en el mapa.",
   "block_keyboard": true,
   "block_mouse": true,
-  "block_mob_ai": true,
-  "skippable": true,
+  "block_mob_ai": false,
+  "skippable": false,
   "interruptible": true,
   "hold_at_end": false,
   "pause_when_game_paused": false,
@@ -24,7 +24,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 4.5,
+      "duration": 1.2,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -33,23 +33,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 3.4
+          "value": 6
          },
          {
-          "time": 4.5,
-          "value": 2.6
+          "time": 1.2,
+          "value": 5
          }
         ]
        },
@@ -57,11 +57,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 1.0
+          "value": 2.2
          },
          {
-          "time": 4.5,
-          "value": 1.4
+          "time": 1.2,
+          "value": 2
          }
         ]
        },
@@ -69,11 +69,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 1.3
+          "value": 3
          },
          {
-          "time": 4.5,
-          "value": -0.6
+          "time": 1.2,
+          "value": 2
          }
         ]
        },
@@ -81,28 +81,106 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "fov": {
         "keyframes": [
          {
           "time": 0,
-          "value": 55
+          "value": 60
          },
          {
-          "time": 4.5,
-          "value": 45
+          "time": 1.2,
+          "value": 58
          }
         ]
        },
-       "look_at_offset.y": {
-        "value": 1.4
+       "look_at_part.y": {
+        "value": 80.0
+       }
+      }
+     },
+     {
+      "start_time": 1.2,
+      "duration": 4.6,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@a[tag=eco_kenji,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@a[tag=eco_kenji,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 2.8
+         },
+         {
+          "time": 4.6,
+          "value": 2.2
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 1.55
+         },
+         {
+          "time": 4.6,
+          "value": 1.6
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.7
+         },
+         {
+          "time": 4.6,
+          "value": 0.35
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@a[tag=eco_kenji,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 52
+         },
+         {
+          "time": 4.6,
+          "value": 44
+         }
+        ]
+       },
+       "look_at_part.y": {
+        "value": 88.0
        },
        "cam_breath_enabled": {
         "value": true
        },
        "cam_breath_intensity": {
-        "value": 0.08
+        "value": 0.02
        },
        "cam_breath_type": {
         "value": "perlin"
@@ -110,8 +188,8 @@
       }
      },
      {
-      "start_time": 4.5,
-      "duration": 4.5,
+      "start_time": 5.8,
+      "duration": 1.6,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -120,23 +198,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 13
+          "value": -2.2
          },
          {
-          "time": 4.5,
-          "value": 15
+          "time": 1.6,
+          "value": -1.8
          }
         ]
        },
@@ -144,11 +222,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 0.6
+          "value": 2.1
          },
          {
-          "time": 4.5,
-          "value": 1.0
+          "time": 1.6,
+          "value": 2.0
          }
         ]
        },
@@ -156,11 +234,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 5
+          "value": 1.0
          },
          {
-          "time": 4.5,
-          "value": 3
+          "time": 1.6,
+          "value": 0.6
          }
         ]
        },
@@ -168,37 +246,34 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "fov": {
         "keyframes": [
          {
           "time": 0,
-          "value": 70
+          "value": 66
          },
          {
-          "time": 4.5,
-          "value": 74
+          "time": 1.6,
+          "value": 64
          }
         ]
        },
        "look_at_offset.y": {
+        "value": 1.2
+       },
+       "look_at_offset.x": {
         "value": 7.0
        },
-       "cam_breath_enabled": {
-        "value": true
-       },
-       "cam_breath_intensity": {
-        "value": 0.15
-       },
-       "cam_breath_type": {
-        "value": "perlin"
+       "look_at_offset.space": {
+        "value": "base"
        }
       }
      },
      {
-      "start_time": 9,
-      "duration": 6,
+      "start_time": 7.4,
+      "duration": 4.6,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -207,23 +282,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 20
+          "value": 2.6
          },
          {
-          "time": 6,
-          "value": 18
+          "time": 4.6,
+          "value": 2.0
          }
         ]
        },
@@ -231,11 +306,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 9
+          "value": 1.5
          },
          {
-          "time": 6,
-          "value": 7
+          "time": 4.6,
+          "value": 1.55
          }
         ]
        },
@@ -243,11 +318,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": -12
+          "value": -0.7
          },
          {
-          "time": 6,
-          "value": 12
+          "time": 4.6,
+          "value": -0.3
          }
         ]
        },
@@ -255,28 +330,28 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+        "value": "@a[tag=eco_kenji,limit=1]"
        },
        "fov": {
         "keyframes": [
          {
           "time": 0,
-          "value": 72
+          "value": 50
          },
          {
-          "time": 6,
-          "value": 72
+          "time": 4.6,
+          "value": 44
          }
         ]
        },
-       "look_at_offset.y": {
-        "value": 5.0
+       "look_at_part.y": {
+        "value": 88.0
        },
        "cam_breath_enabled": {
         "value": true
        },
        "cam_breath_intensity": {
-        "value": 0.03
+        "value": 0.02
        },
        "cam_breath_type": {
         "value": "perlin"
@@ -290,7 +365,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 15,
+      "duration": 12,
       "objects": {
        "aspect_ratio": {
         "value": 2.35
@@ -306,11 +381,11 @@
           "value": 1.0
          },
          {
-          "time": 14.0,
+          "time": 11.0,
           "value": 1.0
          },
          {
-          "time": 15,
+          "time": 12,
           "value": 0.0
          }
         ]
@@ -330,7 +405,7 @@
         "value": "fade"
        },
        "color": {
-        "value": "#FF00DC"
+        "value": "#FF2020"
        },
        "z_index": {
         "value": 60
@@ -354,208 +429,14 @@
       }
      },
      {
-      "start_time": 4.5,
-      "duration": 0.9,
-      "objects": {
-       "layer_type": {
-        "value": "fade"
-       },
-       "color": {
-        "value": "#FFFFFF"
-       },
-       "z_index": {
-        "value": 60
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.12,
-          "value": 0.85
-         },
-         {
-          "time": 0.9,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.0,
-      "duration": 0.9,
-      "objects": {
-       "layer_type": {
-        "value": "fade"
-       },
-       "color": {
-        "value": "#7FE8FF"
-       },
-       "z_index": {
-        "value": 60
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.12,
-          "value": 0.85
-         },
-         {
-          "time": 0.9,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 0.6,
-      "duration": 3.86,
+      "start_time": 0.1,
+      "duration": 1.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§eHeraldo del Eco: Ahora... con el doble de todo lo que soy."
-       },
-       "x": {
-        "value": 0.5
-       },
-       "y": {
-        "value": 0.86
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 100
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.46,
-          "value": 1.0
-         },
-         {
-          "time": 3.86,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 5.2,
-      "duration": 3.6,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§eHeraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
-       },
-       "x": {
-        "value": 0.5
-       },
-       "y": {
-        "value": 0.86
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 100
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§eHeraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5
-       },
-       "y": {
-        "value": 0.86
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 100
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§eFASE 3\n§eEl Heraldo Despierto"
+        "value": "§e⚠ AMENAZA LOCALIZADA"
        },
        "x": {
         "value": 0.5
@@ -580,38 +461,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 0.9999999999999999,
           "value": 1.0
          },
          {
-          "time": 2.5,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     }
-    ]
-   },
-   {
-    "type": "ADJUST",
-    "clips": [
-     {
-      "start_time": 1.0,
-      "duration": 0.6,
-      "objects": {
-       "invert": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.15,
-          "value": 0.7
-         },
-         {
-          "time": 0.6,
+          "time": 1.4,
           "value": 0.0
          }
         ]
@@ -619,67 +473,43 @@
       }
      },
      {
-      "start_time": 2.5,
-      "duration": 0.6,
+      "start_time": 1.6,
+      "duration": 3.8,
       "objects": {
-       "invert": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.15,
-          "value": 0.8
-         },
-         {
-          "time": 0.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 4.5,
-      "duration": 1.6,
-      "objects": {
-       "invert": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.25,
-          "value": 0.7
-         },
-         {
-          "time": 0.6,
-          "value": 0.0
-         },
-         {
-          "time": 0.85,
-          "value": 0.5
-         },
-         {
-          "time": 1.6,
-          "value": 0.0
-         }
-        ]
+       "layer_type": {
+        "value": "subtitle"
        },
-       "hue": {
+       "text": {
+        "value": "§eKenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.86
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
         "keyframes": [
          {
           "time": 0,
           "value": 0.0
          },
          {
-          "time": 0.8,
-          "value": 0.35
+          "time": 0.4,
+          "value": 1.0
          },
          {
-          "time": 1.6,
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
           "value": 0.0
          }
         ]
@@ -687,14 +517,46 @@
       }
      },
      {
-      "start_time": 6.1,
-      "duration": 8.9,
+      "start_time": 7.5,
+      "duration": 4.9,
       "objects": {
-       "saturation": {
-        "value": -0.25
+       "layer_type": {
+        "value": "subtitle"
        },
-       "contrast": {
-        "value": 0.3
+       "text": {
+        "value": "§eKenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.86
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.5,
+          "value": 1.0
+         },
+         {
+          "time": 4.9,
+          "value": 0.0
+         }
+        ]
        }
       }
      }
@@ -705,225 +567,165 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 15,
+      "duration": 12,
       "objects": {
        "command": {
         "keyframes": [
          {
-          "time": 0.1,
-          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
+          "time": 0.05,
+          "value": "/playsound minecraft:block.bell.use master @s ~ ~ ~ 1.0 0.6"
          },
          {
-          "time": 0.6,
-          "value": "/playsound elegidos:voz.f3a voice @s ~ ~ ~ 1.0 1.0"
+          "time": 0.1,
+          "value": "/playsound minecraft:entity.warden.heartbeat hostile @s ~ ~ ~ 1.0 0.6"
+         },
+         {
+          "time": 1.6,
+          "value": "/playsound elegidos:voz.k04 voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 5.8,
+          "value": "/playsound minecraft:block.note_block.bass master @s ~ ~ ~ 0.8 0.5"
+         },
+         {
+          "time": 7.5,
+          "value": "/playsound elegidos:voz.k05 voice @s ~ ~ ~ 1.0 1.0"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "type": "OVERLAY",
+    "clips": [
+     {
+      "start_time": 0.1,
+      "duration": 1.4,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0⚠ AMENAZA LOCALIZADA"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.41653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 0.9999999999999999,
+          "value": 1.0
+         },
+         {
+          "time": 1.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 1.6,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 7.5,
+      "duration": 4.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
          },
          {
           "time": 4.5,
-          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
-         },
-         {
-          "time": 5.0,
-          "value": "/playsound minecraft:entity.warden.emerge hostile @s ~ ~ ~ 1.0 0.5"
-         },
-         {
-          "time": 5.2,
-          "value": "/playsound elegidos:voz.h07 voice @s ~ ~ ~ 1.0 1.0"
-         },
-         {
-          "time": 8.6,
-          "value": "/playsound minecraft:entity.ender_dragon.growl hostile @s ~ ~ ~ 1.0 0.5"
-         },
-         {
-          "time": 9.2,
-          "value": "/playsound minecraft:entity.illusioner.prepare_mirror hostile @s ~ ~ ~ 1.0 0.7"
-         },
-         {
-          "time": 9.4,
-          "value": "/playsound elegidos:voz.h08 voice @s ~ ~ ~ 1.0 1.0"
-         },
-         {
-          "time": 12.4,
-          "value": "/playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 1.0 0.5"
-         }
-        ]
-       }
-      }
-     }
-    ]
-   },
-   {
-    "type": "OVERLAY",
-    "clips": [
-     {
-      "start_time": 0.6,
-      "duration": 3.86,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Ahora... con el doble de todo lo que soy."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
           "value": 1.0
          },
          {
-          "time": 3.46,
-          "value": 1.0
-         },
-         {
-          "time": 3.86,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 5.2,
-      "duration": 3.6,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
-       },
-       "x": {
-        "value": 0.49809
-       },
-       "y": {
-        "value": 0.41653
-       },
-       "font_scale": {
-        "value": 2.6
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.1,
-          "value": 1.0
-         },
-         {
-          "time": 2.5,
+          "time": 4.9,
           "value": 0.0
          }
         ]
@@ -936,146 +738,14 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
-      "duration": 3.86,
+      "start_time": 0.1,
+      "duration": 1.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Ahora... con el doble de todo lo que soy."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.46,
-          "value": 1.0
-         },
-         {
-          "time": 3.86,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 5.2,
-      "duration": 3.6,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0⚠ AMENAZA LOCALIZADA"
        },
        "x": {
         "value": 0.50191
@@ -1100,11 +770,99 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 0.9999999999999999,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 1.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 1.6,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 7.5,
+      "duration": 4.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.5,
+          "value": 1.0
+         },
+         {
+          "time": 4.9,
           "value": 0.0
          }
         ]
@@ -1117,146 +875,14 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
-      "duration": 3.86,
+      "start_time": 0.1,
+      "duration": 1.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Ahora... con el doble de todo lo que soy."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.46,
-          "value": 1.0
-         },
-         {
-          "time": 3.86,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 5.2,
-      "duration": 3.6,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0⚠ AMENAZA LOCALIZADA"
        },
        "x": {
         "value": 0.49809
@@ -1281,11 +907,99 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 0.9999999999999999,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 1.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 1.6,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 7.5,
+      "duration": 4.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.5,
+          "value": 1.0
+         },
+         {
+          "time": 4.9,
           "value": 0.0
          }
         ]
@@ -1298,146 +1012,14 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
-      "duration": 3.86,
+      "start_time": 0.1,
+      "duration": 1.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0Heraldo del Eco: Ahora... con el doble de todo lo que soy."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.46,
-          "value": 1.0
-         },
-         {
-          "time": 3.86,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 5.2,
-      "duration": 3.6,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
-          "time": 3.0,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 12.4,
-      "duration": 2.5,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0⚠ AMENAZA LOCALIZADA"
        },
        "x": {
         "value": 0.50191
@@ -1462,11 +1044,99 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 0.9999999999999999,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 1.4,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 1.6,
+      "duration": 3.8,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
+          "value": 1.0
+         },
+         {
+          "time": 3.8,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 7.5,
+      "duration": 4.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Kenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 4.5,
+          "value": 1.0
+         },
+         {
+          "time": 4.9,
           "value": 0.0
          }
         ]

@@ -90,7 +90,8 @@ despertar = {
             cam(0, 9, SANT, (28, 22, -18), (16, 9, 6), SANT, (60, 55), mira_y=1.0, temblor=0.02),
             cam(9, 10, SANT, (5, 1.4, -7), (5, 1.4, 7), SANT, (50, 50), mira_y=1.6, temblor=0.03),
             cam(19, 11, LIDER, (9, 0.6, 0), (2.6, 1.5, 0.4), LIDER, (70, 38), mira_parte=88.0),
-            cam(30, 10, SANT, (2, 3, 0), (-3, 34, 0), SANT, (70, 75)),
+            cam(30, 5, LIDER, (2.4, 1.6, -0.8), (2.0, 1.65, -0.2), LIDER, (44, 40), mira_parte=88.0, temblor=0.02),
+            cam(35, 5, SANT, (2, 3, 0), (-3, 30, 0), SANT, (70, 75)),
         ]},
         franjas(T1),
         {"type": "OVERLAY", "clips": [
@@ -181,73 +182,129 @@ jefe = {
     ]},
 }
 
-# ---------------------------------------------------------------- 2b) Fase 2: el Heraldo Quebrado (alto de un gólem)
-T4 = 15
-fase2 = {
-    "meta": meta("jefe_fase2", "El Heraldo Quebrado", "Primera fase vencida: el cuerpo se rompe y sale el Heraldo Quebrado.", block_mob_ai=True),
+# ---------------------------------------------------------------- 2b/2c) Cambio de fase
+# Empieza cuando la barra de la fase se vacía. Los jugadores ya están reunidos delante del jefe
+# (fase/caer los coloca). Cada frase se dice con la cámara en quien la dice.
+#   0-1.8   por detrás de los jugadores: el jefe se dobla, vencido
+#   1.8-5   su cara mientras dice su frase de derrota
+#   5-9.5   se retuerce entre glitches (frase con la forma vieja)
+#   9.5-    sale la forma nueva y la cámara se queda en ella cuando habla
+def cambio_fase(id_, nombre, desc, superada, color_sup, cabeza_vieja, linea_derrota, linea_vieja,
+                lejos, sale, linea_nueva, cabeza_nueva, titulo, extra_subs=(), extra_ev=()):
+    T = 20
+    return {
+        "meta": meta(id_, nombre, desc, block_mob_ai=True),
+        "timeline": {"tracks": [
+            {"type": "CAMERA", "clips": [
+                cam(0, 1.8, ANCLA_F2, (lejos + 4, 3.2, 0.6), (lejos + 2.5, 2.8, 1.4), ANCLA_F2, (60, 56), mira_y=cabeza_vieja * 0.6, temblor=0.05),
+                cam(1.8, 3.2, ANCLA_F2, (2.4 + cabeza_vieja * 0.3, cabeza_vieja - 0.2, 1.0), (1.9 + cabeza_vieja * 0.3, cabeza_vieja, 0.35), ANCLA_F2, (50, 40), mira_y=cabeza_vieja, temblor=0.07),
+                cam(5, 4.5, ANCLA_F2, (3.4 + cabeza_vieja * 0.3, cabeza_vieja * 0.55, 1.3), (2.6 + cabeza_vieja * 0.3, cabeza_vieja * 0.7, -0.6), ANCLA_F2, (55, 45), mira_y=cabeza_vieja * 0.75, temblor=0.1),
+            ] + sale},
+            franjas(T),
+            {"type": "OVERLAY", "clips": [
+                destello(0.0, 0.5, "#FFFFFF"), destello(5.0, 0.6, "#FF00DC"), destello(9.5, 0.9, "#FFFFFF"),
+                sub(0.15, 1.6, superada, y=0.4, escala=2.6),
+                sub(2.0, 2.9, linea_derrota),
+                sub(5.6, 3.6, linea_vieja),
+                sub(13.4, 3.4, linea_nueva),
+                sub(17.2, 2.6, titulo, y=0.42, escala=2.6),
+            ] + list(extra_subs)},
+            {"type": "ADJUST", "clips": [
+                {"start_time": 0, "duration": 5, "objects": {"saturation": K((0, 0.0), (0.6, -0.6)), "contrast": V(0.2),
+                                                             "exposure": K((0, 0.3), (0.5, -0.1))}},
+                {"start_time": 6.0, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.7), (0.6, 0.0))}},
+                {"start_time": 7.5, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.8), (0.6, 0.0))}},
+                {"start_time": 9.5, "duration": 1.4, "objects": {
+                    "invert": K((0, 0.0), (0.25, 0.6), (0.6, 0.0), (0.85, 0.4), (1.4, 0.0)),
+                    "hue": K((0, 0.0), (0.7, 0.5), (1.4, 0.0))}},
+                {"start_time": 10.9, "duration": 9.1, "objects": {"saturation": V(-0.2), "contrast": V(0.25)}},
+            ]},
+            eventos(T, [
+                (0.05, sonido("minecraft:block.beacon.deactivate", 1.0, 0.6)),
+                (0.1, sonido("minecraft:entity.wither.hurt", 0.9, 0.5, "hostile")),
+                (1.8, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.5, "hostile")),
+                (5.0, sonido("minecraft:entity.wither.spawn", 0.8, 1.2, "hostile")),
+                (9.5, sonido("minecraft:entity.generic.explode", 1.0, 0.6, "hostile")),
+                (17.2, sonido("minecraft:block.anvil.land", 0.8, 0.5)),
+            ] + list(extra_ev)),
+        ]},
+    }
+
+fase2 = cambio_fase(
+    "jefe_fase2", "Fase 1 superada", "El Heraldo cae, se rompe y sale el Heraldo Quebrado.",
+    "FASE 1 SUPERADA", "", 2.0,
+    "Heraldo del Eco: Interesante... muy interesante.",
+    "Heraldo del Eco: ¿Creían que esta era mi forma?",
+    9,
+    [cam(9.5, 3.5, ANCLA_F2, (7, 0.5, 3.5), (5.5, 0.9, 2.2), ANCLA_F2, (64, 68), mira_y=1.8, temblor=0.12),
+     cam(13, 4, ANCLA_F2, (3.6, 2.5, 0.9), (2.9, 2.7, 0.3), ANCLA_F2, (50, 44), mira_y=2.7, temblor=0.04),
+     cam(17, 3, ANCLA_F2, (9, 3.5, -5), (8, 2.8, 5), ANCLA_F2, (66, 62), mira_y=1.8)],
+    "Heraldo del Eco: Ni siquiera he empezado.", 2.7,
+    "FASE 2\nEl Heraldo Quebrado",
+    extra_ev=[(10.0, sonido("minecraft:entity.iron_golem.repair", 1.0, 0.5, "hostile")),
+              (13.0, sonido("minecraft:entity.iron_golem.attack", 1.0, 0.5, "hostile"))])
+
+fase3 = cambio_fase(
+    "jefe_fase3", "Fase 2 superada", "El Quebrado cae, se rompe y sube el titán con vida doble y sus Espejos.",
+    "FASE 2 SUPERADA", "", 2.7,
+    "Heraldo del Eco: No... todavía no.",
+    "Heraldo del Eco: Ahora... con el doble de todo lo que soy.",
+    14,
+    [cam(9.5, 4, ANCLA_F2, (13, 1.0, 5), (15, 2.5, 3), ANCLA_F2, (70, 76), mira_y=8.0, temblor=0.15),
+     cam(13.5, 3.5, ANCLA_F2, (11, 10, 2), (9, 10.5, 0.8), ANCLA_F2, (52, 46), mira_y=10.5, temblor=0.05),
+     cam(17, 3, ANCLA_F2, (20, 9, -12), (18, 7, 12), ANCLA_F2, (72, 72), mira_y=5.0)],
+    "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas.", 10.5,
+    "FASE 3 · VIDA DOBLE\nEl Heraldo Despierto",
+    extra_subs=[],
+    extra_ev=[(10.0, sonido("minecraft:entity.warden.emerge", 1.0, 0.5, "hostile")),
+              (13.5, sonido("minecraft:entity.ender_dragon.growl", 1.0, 0.5, "hostile")),
+              (14.0, sonido("minecraft:entity.illusioner.prepare_mirror", 1.0, 0.7, "hostile"))])
+
+# ---------------------------------------------------------------- 2d) Retirada: el titán vencido de rodillas
+# Los jugadores quedan reunidos delante; la cámara se queda en él mientras dice «¡VOLVERÉ!».
+T5 = 19
+retirada = {
+    "meta": meta("jefe_retirada", "¡Volveré!", "El titán cae de rodillas, promete volver y se va por un portal.", block_mob_ai=True),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
-            cam(0, 4.5, ANCLA_F2, (3.4, 1.0, 1.3), (2.6, 1.4, -0.6), ANCLA_F2, (55, 45), mira_y=1.4, temblor=0.08),
-            cam(4.5, 5.0, ANCLA_F2, (5.5, 0.4, 3), (4.2, 0.8, 1.6), ANCLA_F2, (62, 66), mira_y=2.2, temblor=0.12),
-            cam(9.5, 5.5, ANCLA_F2, (7, 3.5, -5), (6, 2.6, 5), ANCLA_F2, (66, 62), mira_y=1.8, temblor=0.03),
+            cam(0, 2.3, ANCLA_F2, (19, 4.5, 1), (17, 4, 2.5), ANCLA_F2, (64, 60), mira_y=4.0, temblor=0.08),
+            cam(2.3, 8.7, ANCLA_F2, (8, 6.0, 2.6), (6.2, 6.6, 1.0), ANCLA_F2, (52, 40), mira_y=6.8, temblor=0.05),
+            cam(11, 4.5, ANCLA_F2, (10, 0.8, -4), (12, 2.0, -6), ANCLA_F2, (72, 76), mira_y=6.0, temblor=0.14),
+            cam(15.5, 3.5, ANCLA_F2, (22, 11, 0), (26, 15, 0), ANCLA_F2, (66, 70), mira_y=2.0),
         ]},
-        franjas(T4),
-        {"type": "OVERLAY", "clips": [
-            destello(0.0, 0.6, "#FF00DC"), destello(4.5, 0.9, "#FFFFFF"), destello(9.5, 0.7, "#7FE8FF"),
-            sub(0.6, 3.6, "Heraldo del Eco: ¿Creían que esta era mi forma?"),
-            sub(6.0, 3.2, "Heraldo del Eco: Ni siquiera he empezado."),
-            sub(11.8, 3.0, "FASE 2\nEl Heraldo Quebrado", y=0.42, escala=2.6),
-        ]},
+        franjas(T5),
+        {"type": "OVERLAY", "clips": [destello(0.0, 0.7, "#FFFFFF"), destello(11.2, 0.6, "#7A00FF"), fundido(18.0, 1.0, 0.0, 1.0)]},
         {"type": "ADJUST", "clips": [
-            {"start_time": 1.0, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.7), (0.6, 0.0))}},
-            {"start_time": 2.5, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.8), (0.6, 0.0))}},
-            {"start_time": 4.5, "duration": 1.4, "objects": {
-                "invert": K((0, 0.0), (0.25, 0.6), (0.6, 0.0), (0.85, 0.4), (1.4, 0.0)),
-                "hue": K((0, 0.0), (0.7, 0.5), (1.4, 0.0))}},
-            {"start_time": 5.9, "duration": 9.1, "objects": {"saturation": V(-0.2), "contrast": V(0.25)}},
+            {"start_time": 0, "duration": 19, "objects": {"saturation": V(-0.3), "contrast": V(0.25), "temperature": V(-0.15)}},
+            {"start_time": 11.2, "duration": 1.0, "objects": {"invert": K((0, 0.0), (0.15, 0.6), (1.0, 0.0))}},
         ]},
-        eventos(T4, [
-            (0.1, sonido("minecraft:entity.wither.spawn", 0.8, 1.2, "hostile")),
-            (4.5, sonido("minecraft:entity.generic.explode", 1.0, 0.8, "hostile")),
-            (5.0, sonido("minecraft:entity.iron_golem.repair", 1.0, 0.5, "hostile")),
-            (9.5, sonido("minecraft:entity.iron_golem.attack", 1.0, 0.5, "hostile")),
-            (11.8, sonido("minecraft:block.anvil.land", 0.8, 0.5)),
-        ]),
+        eventos(T5, [(0.1, sonido("minecraft:music.dragon", 0.6, 0.7, "music"))]),
     ]},
 }
 
-# ---------------------------------------------------------------- 2c) Fase 3: el Heraldo Despierto (titán), vida doble y los Espejos del Eco
-fase3 = {
-    "meta": meta("jefe_fase3", "El Heraldo Despierto", "Fase final: el Quebrado se rompe, sube el titán con vida doble y libera a los Espejos.", block_mob_ai=True),
+# ---------------------------------------------------------------- 0) Aviso en el pueblo: habla Kenji_Nak
+KENJI = "@a[tag=eco_kenji,limit=1]"
+T0 = 12
+aviso = {
+    "meta": meta("aviso", "Amenaza localizada", "Kenji_Nak avisa en el pueblo y marca la amenaza en el mapa."),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
-            cam(0, 4.5, ANCLA_F2, (3.4, 1.0, 1.3), (2.6, 1.4, -0.6), ANCLA_F2, (55, 45), mira_y=1.4, temblor=0.08),
-            cam(4.5, 4.5, ANCLA_F2, (13, 0.6, 5), (15, 1.0, 3), ANCLA_F2, (70, 74), mira_y=7.0, temblor=0.15),
-            cam(9, 6, ANCLA_F2, (20, 9, -12), (18, 7, 12), ANCLA_F2, (72, 72), mira_y=5.0, temblor=0.03),
+            cam(0, 1.2, KENJI, (6, 2.2, 3), (5, 2, 2), KENJI, (60, 58), mira_parte=80.0),
+            cam(1.2, 4.6, KENJI, (2.8, 1.55, 0.7), (2.2, 1.6, 0.35), KENJI, (52, 44), mira_parte=88.0, temblor=0.02),
+            cam(5.8, 1.6, KENJI, (-2.2, 2.1, 1.0), (-1.8, 2.0, 0.6), KENJI, (66, 64), mira_y=1.2, mira_adelante=7.0),
+            cam(7.4, 4.6, KENJI, (2.6, 1.5, -0.7), (2.0, 1.55, -0.3), KENJI, (50, 44), mira_parte=88.0, temblor=0.02),
         ]},
-        franjas(T4),
+        franjas(T0),
         {"type": "OVERLAY", "clips": [
-            destello(0.0, 0.6, "#FF00DC"), destello(4.5, 0.9, "#FFFFFF"), destello(9.0, 0.9, "#7FE8FF"),
-            sub(0.6, 3.6, "Heraldo del Eco: Ahora... con el doble de todo lo que soy."),
-            sub(5.2, 3.6, "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas."),
-            sub(9.4, 3.0, "Heraldo del Eco: Espejos... despierten."),
-            sub(12.4, 2.5, "FASE 3\nEl Heraldo Despierto", y=0.42, escala=2.6),
+            destello(0.0, 0.6, "#FF2020"),
+            sub(0.1, 1.4, "⚠ AMENAZA LOCALIZADA", y=0.42, escala=2.6),
+            sub(1.6, 3.8, "Kenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas."),
+            sub(7.5, 4.3, "Kenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen."),
         ]},
-        {"type": "ADJUST", "clips": [
-            {"start_time": 1.0, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.7), (0.6, 0.0))}},
-            {"start_time": 2.5, "duration": 0.6, "objects": {"invert": K((0, 0.0), (0.15, 0.8), (0.6, 0.0))}},
-            {"start_time": 4.5, "duration": 1.6, "objects": {
-                "invert": K((0, 0.0), (0.25, 0.7), (0.6, 0.0), (0.85, 0.5), (1.6, 0.0)),
-                "hue": K((0, 0.0), (0.8, 0.35), (1.6, 0.0))}},
-            {"start_time": 6.1, "duration": 8.9, "objects": {"saturation": V(-0.25), "contrast": V(0.3)}},
-        ]},
-        eventos(T4, [
-            (0.1, sonido("minecraft:entity.wither.spawn", 0.8, 1.2, "hostile")),
-            (4.5, sonido("minecraft:entity.generic.explode", 1.0, 0.6, "hostile")),
-            (5.0, sonido("minecraft:entity.warden.emerge", 1.0, 0.5, "hostile")),
-            (8.6, sonido("minecraft:entity.ender_dragon.growl", 1.0, 0.5, "hostile")),
-            (9.2, sonido("minecraft:entity.illusioner.prepare_mirror", 1.0, 0.7, "hostile")),
-            (12.4, sonido("minecraft:block.amethyst_block.resonate", 1.0, 0.5)),
+        eventos(T0, [
+            (0.05, sonido("minecraft:block.bell.use", 1.0, 0.6)),
+            (0.1, sonido("minecraft:entity.warden.heartbeat", 1.0, 0.6, "hostile")),
+            (5.8, sonido("minecraft:block.note_block.bass", 0.8, 0.5)),
         ]),
     ]},
 }
@@ -258,7 +315,8 @@ victoria = {
     "meta": meta("jefe_victoria", "El Heraldo cayó", "Final del combate y gancho al episodio 2."),
     "timeline": {"tracks": [
         {"type": "CAMERA", "clips": [
-            cam(0, 9, ARENA, (8, 2, -8), (10, 6, 8), ARENA, (60, 55), mira_y=1.0),
+            cam(0, 5, LIDER, (4.5, 1.4, 1.5), (3.4, 1.6, 0.4), LIDER, (58, 50), mira_parte=80.0),
+            cam(5, 4, LIDER, (-3, 2.4, 3), (-3.5, 3.5, -3), LIDER, (66, 66), mira_y=1.0, mira_adelante=4.0),
             cam(9, 9, ARENA, (0.5, 4, 0), (0.5, 40, 0), ARENA, (70, 80)),
         ]},
         franjas(T3),
@@ -357,6 +415,10 @@ VOCES = {
     "Heraldo del Eco: El Mundo Cero me hizo más grande que sus reglas.": "h07",
     "Heraldo del Eco: Espejos... despierten.": "h08",
     "Heraldo del Eco: Ni siquiera he empezado.": "f2a",
+    "Heraldo del Eco: Interesante... muy interesante.": "c1",
+    "Heraldo del Eco: No... todavía no.": "c2",
+    "Kenji_Nak: Escuchen todos. Encontramos una amenaza en las montañas.": "k04",
+    "Kenji_Nak: Les marqué el lugar en el mapa. Vayan juntos... y no se confíen.": "k05",
     "Heraldo del Eco: Ahora... con el doble de todo lo que soy.": "f3a",
 }
 _dur_f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces", "duraciones.json")
@@ -419,32 +481,15 @@ def con_borde(s):
     pistas.extend(nuevas)
     return s
 
-for _s in (despertar, jefe, fase2, fase3, victoria):
+for _s in (aviso, despertar, jefe, fase2, fase3, retirada, victoria):
     con_voces(_s)
     con_borde(_s)
-
-PRUEBA = "@e[type=minecraft:armor_stand,tag=eco_prueba,limit=1]"
-JEFE_PRUEBA = "@e[type=minecraft:wither_skeleton,tag=eco_jefe_prueba,limit=1]"
-
-def version_prueba(s, id_):
-    """Misma cinemática, anclada al punto de prueba (donde está quien la prueba) y al jefe de prueba."""
-    t = json.dumps(s, ensure_ascii=False)
-    t = t.replace(json.dumps(SANT)[1:-1], PRUEBA).replace(json.dumps(ARENA)[1:-1], PRUEBA).replace(json.dumps(JEFE)[1:-1], JEFE_PRUEBA)
-    p = json.loads(t)
-    p["meta"]["id"] = id_
-    p["meta"]["name"] = "Prueba: " + p["meta"]["name"]
-    p["meta"]["skippable"] = True
-    return p
 
 os.makedirs(OUT, exist_ok=True)
 sch = tablas(FMT) if FMT else None
 total_err = 0
-for nombre, s in (("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_fase2", fase2), ("jefe_fase3", fase3), ("jefe_victoria", victoria),
-                  ("prueba_fase2", version_prueba(fase2, "prueba_fase2")),
-                  ("prueba_fase3", version_prueba(fase3, "prueba_fase3")),
-                  ("prueba_despertar", version_prueba(despertar, "prueba_despertar")),
-                  ("prueba_jefe", version_prueba(jefe, "prueba_jefe")),
-                  ("prueba_victoria", version_prueba(victoria, "prueba_victoria"))):
+for nombre, s in (("aviso", aviso), ("despertar", despertar), ("jefe_aparicion", jefe), ("jefe_fase2", fase2),
+                  ("jefe_fase3", fase3), ("jefe_retirada", retirada), ("jefe_victoria", victoria)):
     if sch:
         e = revisar(s, sch)
         total_err += len(e)

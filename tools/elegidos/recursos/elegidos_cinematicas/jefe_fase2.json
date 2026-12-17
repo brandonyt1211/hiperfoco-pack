@@ -1,9 +1,9 @@
 {
  "meta": {
   "id": "jefe_fase2",
-  "name": "El Heraldo Quebrado",
+  "name": "Fase 1 superada",
   "author": "Kenji_Nak",
-  "description": "Primera fase vencida: el cuerpo se rompe y sale el Heraldo Quebrado.",
+  "description": "El Heraldo cae, se rompe y sale el Heraldo Quebrado.",
   "block_keyboard": true,
   "block_mouse": true,
   "block_mob_ai": true,
@@ -24,6 +24,180 @@
     "clips": [
      {
       "start_time": 0,
+      "duration": 1.8,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 13
+         },
+         {
+          "time": 1.8,
+          "value": 11.5
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3.2
+         },
+         {
+          "time": 1.8,
+          "value": 2.8
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.6
+         },
+         {
+          "time": 1.8,
+          "value": 1.4
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 60
+         },
+         {
+          "time": 1.8,
+          "value": 56
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 1.2
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.05
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 1.8,
+      "duration": 3.2,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3.0
+         },
+         {
+          "time": 3.2,
+          "value": 2.5
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 1.8
+         },
+         {
+          "time": 3.2,
+          "value": 2.0
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 0.35
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 50
+         },
+         {
+          "time": 3.2,
+          "value": 40
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 2.0
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.07
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 5,
       "duration": 4.5,
       "objects": {
        "position_mode": {
@@ -45,11 +219,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 3.4
+          "value": 4.0
          },
          {
           "time": 4.5,
-          "value": 2.6
+          "value": 3.2
          }
         ]
        },
@@ -57,7 +231,7 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 1.0
+          "value": 1.1
          },
          {
           "time": 4.5,
@@ -96,100 +270,13 @@
         ]
        },
        "look_at_offset.y": {
-        "value": 1.4
+        "value": 1.5
        },
        "cam_breath_enabled": {
         "value": true
        },
        "cam_breath_intensity": {
-        "value": 0.08
-       },
-       "cam_breath_type": {
-        "value": "perlin"
-       }
-      }
-     },
-     {
-      "start_time": 4.5,
-      "duration": 5.0,
-      "objects": {
-       "position_mode": {
-        "value": "relative"
-       },
-       "position_space": {
-        "value": "base"
-       },
-       "position_origin": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
-       },
-       "facing_source": {
-        "value": "entity"
-       },
-       "facing_entity": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
-       },
-       "position.x": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 5.5
-         },
-         {
-          "time": 5.0,
-          "value": 4.2
-         }
-        ]
-       },
-       "position.y": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.4
-         },
-         {
-          "time": 5.0,
-          "value": 0.8
-         }
-        ]
-       },
-       "position.z": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 3
-         },
-         {
-          "time": 5.0,
-          "value": 1.6
-         }
-        ]
-       },
-       "look_at": {
-        "value": "entity"
-       },
-       "look_at_selector": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
-       },
-       "fov": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 62
-         },
-         {
-          "time": 5.0,
-          "value": 66
-         }
-        ]
-       },
-       "look_at_offset.y": {
-        "value": 2.2
-       },
-       "cam_breath_enabled": {
-        "value": true
-       },
-       "cam_breath_intensity": {
-        "value": 0.12
+        "value": 0.1
        },
        "cam_breath_type": {
         "value": "perlin"
@@ -198,7 +285,7 @@
      },
      {
       "start_time": 9.5,
-      "duration": 5.5,
+      "duration": 3.5,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -222,8 +309,182 @@
           "value": 7
          },
          {
-          "time": 5.5,
-          "value": 6
+          "time": 3.5,
+          "value": 5.5
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.5
+         },
+         {
+          "time": 3.5,
+          "value": 0.9
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3.5
+         },
+         {
+          "time": 3.5,
+          "value": 2.2
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 64
+         },
+         {
+          "time": 3.5,
+          "value": 68
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 1.8
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.12
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 13,
+      "duration": 4,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3.6
+         },
+         {
+          "time": 4,
+          "value": 2.9
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 2.5
+         },
+         {
+          "time": 4,
+          "value": 2.7
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.9
+         },
+         {
+          "time": 4,
+          "value": 0.3
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 50
+         },
+         {
+          "time": 4,
+          "value": 44
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 2.7
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.04
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 17,
+      "duration": 3,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 9
+         },
+         {
+          "time": 3,
+          "value": 8
          }
         ]
        },
@@ -234,8 +495,8 @@
           "value": 3.5
          },
          {
-          "time": 5.5,
-          "value": 2.6
+          "time": 3,
+          "value": 2.8
          }
         ]
        },
@@ -246,7 +507,7 @@
           "value": -5
          },
          {
-          "time": 5.5,
+          "time": 3,
           "value": 5
          }
         ]
@@ -264,22 +525,13 @@
           "value": 66
          },
          {
-          "time": 5.5,
+          "time": 3,
           "value": 62
          }
         ]
        },
        "look_at_offset.y": {
         "value": 1.8
-       },
-       "cam_breath_enabled": {
-        "value": true
-       },
-       "cam_breath_intensity": {
-        "value": 0.03
-       },
-       "cam_breath_type": {
-        "value": "perlin"
        }
       }
      }
@@ -290,7 +542,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 15,
+      "duration": 20,
       "objects": {
        "aspect_ratio": {
         "value": 2.35
@@ -306,11 +558,11 @@
           "value": 1.0
          },
          {
-          "time": 14.0,
+          "time": 19.0,
           "value": 1.0
          },
          {
-          "time": 15,
+          "time": 20,
           "value": 0.0
          }
         ]
@@ -324,6 +576,37 @@
     "clips": [
      {
       "start_time": 0.0,
+      "duration": 0.5,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#FFFFFF"
+       },
+       "z_index": {
+        "value": 60
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.12,
+          "value": 0.85
+         },
+         {
+          "time": 0.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.0,
       "duration": 0.6,
       "objects": {
        "layer_type": {
@@ -354,7 +637,7 @@
       }
      },
      {
-      "start_time": 4.5,
+      "start_time": 9.5,
       "duration": 0.9,
       "objects": {
        "layer_type": {
@@ -385,17 +668,26 @@
       }
      },
      {
-      "start_time": 9.5,
-      "duration": 0.7,
+      "start_time": 0.15,
+      "duration": 1.6,
       "objects": {
        "layer_type": {
-        "value": "fade"
+        "value": "subtitle"
        },
-       "color": {
-        "value": "#7FE8FF"
+       "text": {
+        "value": "§eFASE 1 SUPERADA"
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.4
+       },
+       "font_scale": {
+        "value": 2.6
        },
        "z_index": {
-        "value": 60
+        "value": 100
        },
        "opacity": {
         "keyframes": [
@@ -404,11 +696,15 @@
           "value": 0.0
          },
          {
-          "time": 0.12,
-          "value": 0.85
+          "time": 0.4,
+          "value": 1.0
          },
          {
-          "time": 0.7,
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
           "value": 0.0
          }
         ]
@@ -416,7 +712,51 @@
       }
      },
      {
-      "start_time": 0.6,
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§eHeraldo del Eco: Interesante... muy interesante."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.86
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.6,
       "objects": {
        "layer_type": {
@@ -460,8 +800,8 @@
       }
      },
      {
-      "start_time": 6.0,
-      "duration": 3.2,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -492,11 +832,11 @@
           "value": 1.0
          },
          {
-          "time": 2.8000000000000003,
+          "time": 3.0,
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -504,8 +844,8 @@
       }
      },
      {
-      "start_time": 11.8,
-      "duration": 3.0,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -536,11 +876,11 @@
           "value": 1.0
          },
          {
-          "time": 2.6,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 3.0,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -553,7 +893,40 @@
     "type": "ADJUST",
     "clips": [
      {
-      "start_time": 1.0,
+      "start_time": 0,
+      "duration": 5,
+      "objects": {
+       "saturation": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.6,
+          "value": -0.6
+         }
+        ]
+       },
+       "contrast": {
+        "value": 0.2
+       },
+       "exposure": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.3
+         },
+         {
+          "time": 0.5,
+          "value": -0.1
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 6.0,
       "duration": 0.6,
       "objects": {
        "invert": {
@@ -575,7 +948,7 @@
       }
      },
      {
-      "start_time": 2.5,
+      "start_time": 7.5,
       "duration": 0.6,
       "objects": {
        "invert": {
@@ -597,7 +970,7 @@
       }
      },
      {
-      "start_time": 4.5,
+      "start_time": 9.5,
       "duration": 1.4,
       "objects": {
        "invert": {
@@ -643,7 +1016,7 @@
       }
      },
      {
-      "start_time": 5.9,
+      "start_time": 10.9,
       "duration": 9.1,
       "objects": {
        "saturation": {
@@ -661,36 +1034,52 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 15,
+      "duration": 20,
       "objects": {
        "command": {
         "keyframes": [
          {
+          "time": 0.05,
+          "value": "/playsound minecraft:block.beacon.deactivate master @s ~ ~ ~ 1.0 0.6"
+         },
+         {
           "time": 0.1,
-          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
+          "value": "/playsound minecraft:entity.wither.hurt hostile @s ~ ~ ~ 0.9 0.5"
          },
          {
-          "time": 0.6,
-          "value": "/playsound elegidos:voz.h06 voice @s ~ ~ ~ 1.0 1.0"
+          "time": 1.8,
+          "value": "/playsound minecraft:entity.warden.heartbeat hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 4.5,
-          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.8"
+          "time": 2.0,
+          "value": "/playsound elegidos:voz.c1 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 5.0,
-          "value": "/playsound minecraft:entity.iron_golem.repair hostile @s ~ ~ ~ 1.0 0.5"
+          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
          },
          {
-          "time": 6.0,
-          "value": "/playsound elegidos:voz.f2a voice @s ~ ~ ~ 1.0 1.0"
+          "time": 5.6,
+          "value": "/playsound elegidos:voz.h06 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 9.5,
+          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
+         },
+         {
+          "time": 10.0,
+          "value": "/playsound minecraft:entity.iron_golem.repair hostile @s ~ ~ ~ 1.0 0.5"
+         },
+         {
+          "time": 13.0,
           "value": "/playsound minecraft:entity.iron_golem.attack hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 11.8,
+          "time": 13.4,
+          "value": "/playsound elegidos:voz.f2a voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 17.2,
           "value": "/playsound minecraft:block.anvil.land master @s ~ ~ ~ 0.8 0.5"
          }
         ]
@@ -703,7 +1092,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 1 SUPERADA"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.39653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Interesante... muy interesante."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.6,
       "objects": {
        "layer_type": {
@@ -747,8 +1224,8 @@
       }
      },
      {
-      "start_time": 6.0,
-      "duration": 3.2,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -779,11 +1256,11 @@
           "value": 1.0
          },
          {
-          "time": 2.8000000000000003,
+          "time": 3.0,
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -791,8 +1268,8 @@
       }
      },
      {
-      "start_time": 11.8,
-      "duration": 3.0,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -823,11 +1300,11 @@
           "value": 1.0
          },
          {
-          "time": 2.6,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 3.0,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -840,7 +1317,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 1 SUPERADA"
+       },
+       "x": {
+        "value": 0.50191
+       },
+       "y": {
+        "value": 0.39653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Interesante... muy interesante."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.6,
       "objects": {
        "layer_type": {
@@ -884,8 +1449,8 @@
       }
      },
      {
-      "start_time": 6.0,
-      "duration": 3.2,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -916,11 +1481,11 @@
           "value": 1.0
          },
          {
-          "time": 2.8000000000000003,
+          "time": 3.0,
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -928,8 +1493,8 @@
       }
      },
      {
-      "start_time": 11.8,
-      "duration": 3.0,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -960,11 +1525,11 @@
           "value": 1.0
          },
          {
-          "time": 2.6,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 3.0,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -977,7 +1542,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 1 SUPERADA"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.40347
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Interesante... muy interesante."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.6,
       "objects": {
        "layer_type": {
@@ -1021,8 +1674,8 @@
       }
      },
      {
-      "start_time": 6.0,
-      "duration": 3.2,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1053,11 +1706,11 @@
           "value": 1.0
          },
          {
-          "time": 2.8000000000000003,
+          "time": 3.0,
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -1065,8 +1718,8 @@
       }
      },
      {
-      "start_time": 11.8,
-      "duration": 3.0,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1097,11 +1750,11 @@
           "value": 1.0
          },
          {
-          "time": 2.6,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 3.0,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -1114,7 +1767,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 1 SUPERADA"
+       },
+       "x": {
+        "value": 0.50191
+       },
+       "y": {
+        "value": 0.40347
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: Interesante... muy interesante."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.6,
       "objects": {
        "layer_type": {
@@ -1158,8 +1899,8 @@
       }
      },
      {
-      "start_time": 6.0,
-      "duration": 3.2,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1190,11 +1931,11 @@
           "value": 1.0
          },
          {
-          "time": 2.8000000000000003,
+          "time": 3.0,
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -1202,8 +1943,8 @@
       }
      },
      {
-      "start_time": 11.8,
-      "duration": 3.0,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1234,11 +1975,11 @@
           "value": 1.0
          },
          {
-          "time": 2.6,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 3.0,
+          "time": 2.6,
           "value": 0.0
          }
         ]

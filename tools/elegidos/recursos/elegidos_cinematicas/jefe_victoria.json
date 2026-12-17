@@ -24,7 +24,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 9,
+      "duration": 5,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -33,23 +33,23 @@
         "value": "base"
        },
        "position_origin": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
+        "value": "@a[tag=eco_lider,limit=1]"
        },
        "facing_source": {
         "value": "entity"
        },
        "facing_entity": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
+        "value": "@a[tag=eco_lider,limit=1]"
        },
        "position.x": {
         "keyframes": [
          {
           "time": 0,
-          "value": 8
+          "value": 4.5
          },
          {
-          "time": 9,
-          "value": 10
+          "time": 5,
+          "value": 3.4
          }
         ]
        },
@@ -57,11 +57,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 2
+          "value": 1.4
          },
          {
-          "time": 9,
-          "value": 6
+          "time": 5,
+          "value": 1.6
          }
         ]
        },
@@ -69,11 +69,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": -8
+          "value": 1.5
          },
          {
-          "time": 9,
-          "value": 8
+          "time": 5,
+          "value": 0.4
          }
         ]
        },
@@ -81,22 +81,106 @@
         "value": "entity"
        },
        "look_at_selector": {
-        "value": "@e[type=minecraft:armor_stand,tag=eco_p_arena,limit=1]"
+        "value": "@a[tag=eco_lider,limit=1]"
        },
        "fov": {
         "keyframes": [
          {
           "time": 0,
-          "value": 60
+          "value": 58
          },
          {
-          "time": 9,
-          "value": 55
+          "time": 5,
+          "value": 50
+         }
+        ]
+       },
+       "look_at_part.y": {
+        "value": 80.0
+       }
+      }
+     },
+     {
+      "start_time": 5,
+      "duration": 4,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@a[tag=eco_lider,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@a[tag=eco_lider,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": -3
+         },
+         {
+          "time": 4,
+          "value": -3.5
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 2.4
+         },
+         {
+          "time": 4,
+          "value": 3.5
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3
+         },
+         {
+          "time": 4,
+          "value": -3
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@a[tag=eco_lider,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 66
+         },
+         {
+          "time": 4,
+          "value": 66
          }
         ]
        },
        "look_at_offset.y": {
         "value": 1.0
+       },
+       "look_at_offset.x": {
+        "value": 4.0
+       },
+       "look_at_offset.space": {
+        "value": "base"
        }
       }
      },

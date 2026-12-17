@@ -5,3 +5,4 @@ tag @s remove eco_jefe
 tp @s ~ -400 ~
 kill @s
 function elegidos:retirada/caer
+execute as @e[type=minecraft:giant,tag=eco_vencido,limit=1] at @s rotated as @s rotated ~ 0 run function elegidos:retirada/escena

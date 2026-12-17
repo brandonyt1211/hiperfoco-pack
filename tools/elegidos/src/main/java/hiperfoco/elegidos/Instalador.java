@@ -13,7 +13,7 @@ import java.nio.file.StandardCopyOption;
  * cada vez que arranca el juego o el servidor, para que /icinematics play las encuentre.
  */
 public class Instalador implements ModInitializer {
-    private static final String[] GUIONES = {"despertar", "jefe_aparicion", "jefe_fase2", "jefe_victoria", "prueba_despertar", "prueba_jefe", "prueba_fase2", "prueba_victoria"};
+    private static final String[] GUIONES = {"aviso", "despertar", "jefe_aparicion", "jefe_fase2", "jefe_fase3", "jefe_retirada", "jefe_victoria"};
 
     @Override
     public void onInitialize() {
@@ -21,6 +21,14 @@ public class Instalador implements ModInitializer {
             Path destino = FabricLoader.getInstance().getGameDir()
                     .resolve("immersive_cinematics").resolve("scripts").resolve("elegidos");
             Files.createDirectories(destino);
+            // borra las cinemáticas antiguas (pruebas y versiones que ya no se usan)
+            java.util.Set<String> validos = new java.util.HashSet<>(java.util.Arrays.asList(GUIONES));
+            try (java.util.stream.Stream<Path> viejos = Files.list(destino)) {
+                for (Path p : (Iterable<Path>) viejos::iterator) {
+                    String n = p.getFileName().toString();
+                    if (n.endsWith(".json") && !validos.contains(n.substring(0, n.length() - 5))) Files.deleteIfExists(p);
+                }
+            }
             int copiados = 0;
             for (String g : GUIONES) {
                 try (InputStream in = Instalador.class.getResourceAsStream("/elegidos_cinematicas/" + g + ".json")) {

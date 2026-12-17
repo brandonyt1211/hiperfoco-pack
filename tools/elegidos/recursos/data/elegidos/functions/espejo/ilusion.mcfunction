@@ -14,8 +14,7 @@ summon minecraft:marker ^ ^ ^4 {Tags:["eco_pos"]}
 summon minecraft:marker ^ ^ ^-4 {Tags:["eco_pos"]}
 tag @e[type=minecraft:marker,tag=eco_pos,sort=random,limit=1] add eco_pos_real
 tp @s @e[type=minecraft:marker,tag=eco_pos_real,limit=1]
-execute if entity @s[tag=!eco_espejo_prueba] at @e[type=minecraft:marker,tag=eco_pos,tag=!eco_pos_real] run summon minecraft:illusioner ~ ~ ~ {Tags:["eco_temp","eco_ilusion","eco_nuevo"],CustomName:'{"text":"Espejo del Eco","color":"aqua","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b,Health:1.0f,HandItems:[{id:"minecraft:bow",Count:1b},{}],HandDropChances:[0.0f,0.0f],DeathLootTable:"minecraft:empty"}
-execute if entity @s[tag=eco_espejo_prueba] at @e[type=minecraft:marker,tag=eco_pos,tag=!eco_pos_real] run summon minecraft:illusioner ~ ~ ~ {Tags:["eco_temp","eco_ilusion","eco_prueba_obj","eco_nuevo"],CustomName:'{"text":"Espejo del Eco","color":"aqua","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b,Health:1.0f,NoAI:1b,HandItems:[{id:"minecraft:bow",Count:1b},{}],HandDropChances:[0.0f,0.0f],DeathLootTable:"minecraft:empty"}
+execute if entity @s at @e[type=minecraft:marker,tag=eco_pos,tag=!eco_pos_real] run summon minecraft:illusioner ~ ~ ~ {Tags:["eco_temp","eco_ilusion","eco_nuevo"],CustomName:'{"text":"Espejo del Eco","color":"aqua","bold":true}',CustomNameVisible:1b,PersistenceRequired:1b,Health:1.0f,HandItems:[{id:"minecraft:bow",Count:1b},{}],HandDropChances:[0.0f,0.0f],DeathLootTable:"minecraft:empty"}
 execute at @e[type=minecraft:marker,tag=eco_pos] run particle minecraft:poof ~ ~1 ~ 0.3 0.6 0.3 0.02 15 force
 scoreboard players set @e[tag=eco_nuevo] eco_vida 200
 tag @e[tag=eco_nuevo] remove eco_nuevo

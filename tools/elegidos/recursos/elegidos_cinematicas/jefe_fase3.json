@@ -1,9 +1,9 @@
 {
  "meta": {
   "id": "jefe_fase3",
-  "name": "El Heraldo Despierto",
+  "name": "Fase 2 superada",
   "author": "Kenji_Nak",
-  "description": "Fase final: el Quebrado se rompe, sube el titán con vida doble y libera a los Espejos.",
+  "description": "El Quebrado cae, se rompe y sube el titán con vida doble y sus Espejos.",
   "block_keyboard": true,
   "block_mouse": true,
   "block_mob_ai": true,
@@ -24,6 +24,180 @@
     "clips": [
      {
       "start_time": 0,
+      "duration": 1.8,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 18
+         },
+         {
+          "time": 1.8,
+          "value": 16.5
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3.2
+         },
+         {
+          "time": 1.8,
+          "value": 2.8
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.6
+         },
+         {
+          "time": 1.8,
+          "value": 1.4
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 60
+         },
+         {
+          "time": 1.8,
+          "value": 56
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 1.62
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.05
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 1.8,
+      "duration": 3.2,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 3.21
+         },
+         {
+          "time": 3.2,
+          "value": 2.71
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 2.5
+         },
+         {
+          "time": 3.2,
+          "value": 2.7
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 1.0
+         },
+         {
+          "time": 3.2,
+          "value": 0.35
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 50
+         },
+         {
+          "time": 3.2,
+          "value": 40
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 2.7
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.07
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 5,
       "duration": 4.5,
       "objects": {
        "position_mode": {
@@ -45,11 +219,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 3.4
+          "value": 4.21
          },
          {
           "time": 4.5,
-          "value": 2.6
+          "value": 3.41
          }
         ]
        },
@@ -57,11 +231,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 1.0
+          "value": 1.4850000000000003
          },
          {
           "time": 4.5,
-          "value": 1.4
+          "value": 1.89
          }
         ]
        },
@@ -96,13 +270,13 @@
         ]
        },
        "look_at_offset.y": {
-        "value": 1.4
+        "value": 2.0250000000000004
        },
        "cam_breath_enabled": {
         "value": true
        },
        "cam_breath_intensity": {
-        "value": 0.08
+        "value": 0.1
        },
        "cam_breath_type": {
         "value": "perlin"
@@ -110,8 +284,8 @@
       }
      },
      {
-      "start_time": 4.5,
-      "duration": 4.5,
+      "start_time": 9.5,
+      "duration": 4,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -135,7 +309,7 @@
           "value": 13
          },
          {
-          "time": 4.5,
+          "time": 4,
           "value": 15
          }
         ]
@@ -144,11 +318,11 @@
         "keyframes": [
          {
           "time": 0,
-          "value": 0.6
+          "value": 1.0
          },
          {
-          "time": 4.5,
-          "value": 1.0
+          "time": 4,
+          "value": 2.5
          }
         ]
        },
@@ -159,7 +333,7 @@
           "value": 5
          },
          {
-          "time": 4.5,
+          "time": 4,
           "value": 3
          }
         ]
@@ -177,13 +351,13 @@
           "value": 70
          },
          {
-          "time": 4.5,
-          "value": 74
+          "time": 4,
+          "value": 76
          }
         ]
        },
        "look_at_offset.y": {
-        "value": 7.0
+        "value": 8.0
        },
        "cam_breath_enabled": {
         "value": true
@@ -197,8 +371,95 @@
       }
      },
      {
-      "start_time": 9,
-      "duration": 6,
+      "start_time": 13.5,
+      "duration": 3.5,
+      "objects": {
+       "position_mode": {
+        "value": "relative"
+       },
+       "position_space": {
+        "value": "base"
+       },
+       "position_origin": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "facing_source": {
+        "value": "entity"
+       },
+       "facing_entity": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "position.x": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 11
+         },
+         {
+          "time": 3.5,
+          "value": 9
+         }
+        ]
+       },
+       "position.y": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 10
+         },
+         {
+          "time": 3.5,
+          "value": 10.5
+         }
+        ]
+       },
+       "position.z": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 2
+         },
+         {
+          "time": 3.5,
+          "value": 0.8
+         }
+        ]
+       },
+       "look_at": {
+        "value": "entity"
+       },
+       "look_at_selector": {
+        "value": "@e[type=minecraft:armor_stand,tag=eco_ancla_f2,limit=1]"
+       },
+       "fov": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 52
+         },
+         {
+          "time": 3.5,
+          "value": 46
+         }
+        ]
+       },
+       "look_at_offset.y": {
+        "value": 10.5
+       },
+       "cam_breath_enabled": {
+        "value": true
+       },
+       "cam_breath_intensity": {
+        "value": 0.05
+       },
+       "cam_breath_type": {
+        "value": "perlin"
+       }
+      }
+     },
+     {
+      "start_time": 17,
+      "duration": 3,
       "objects": {
        "position_mode": {
         "value": "relative"
@@ -222,7 +483,7 @@
           "value": 20
          },
          {
-          "time": 6,
+          "time": 3,
           "value": 18
          }
         ]
@@ -234,7 +495,7 @@
           "value": 9
          },
          {
-          "time": 6,
+          "time": 3,
           "value": 7
          }
         ]
@@ -246,7 +507,7 @@
           "value": -12
          },
          {
-          "time": 6,
+          "time": 3,
           "value": 12
          }
         ]
@@ -264,22 +525,13 @@
           "value": 72
          },
          {
-          "time": 6,
+          "time": 3,
           "value": 72
          }
         ]
        },
        "look_at_offset.y": {
         "value": 5.0
-       },
-       "cam_breath_enabled": {
-        "value": true
-       },
-       "cam_breath_intensity": {
-        "value": 0.03
-       },
-       "cam_breath_type": {
-        "value": "perlin"
        }
       }
      }
@@ -290,7 +542,7 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 15,
+      "duration": 20,
       "objects": {
        "aspect_ratio": {
         "value": 2.35
@@ -306,11 +558,11 @@
           "value": 1.0
          },
          {
-          "time": 14.0,
+          "time": 19.0,
           "value": 1.0
          },
          {
-          "time": 15,
+          "time": 20,
           "value": 0.0
          }
         ]
@@ -324,6 +576,37 @@
     "clips": [
      {
       "start_time": 0.0,
+      "duration": 0.5,
+      "objects": {
+       "layer_type": {
+        "value": "fade"
+       },
+       "color": {
+        "value": "#FFFFFF"
+       },
+       "z_index": {
+        "value": 60
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.12,
+          "value": 0.85
+         },
+         {
+          "time": 0.5,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.0,
       "duration": 0.6,
       "objects": {
        "layer_type": {
@@ -354,7 +637,7 @@
       }
      },
      {
-      "start_time": 4.5,
+      "start_time": 9.5,
       "duration": 0.9,
       "objects": {
        "layer_type": {
@@ -385,17 +668,26 @@
       }
      },
      {
-      "start_time": 9.0,
-      "duration": 0.9,
+      "start_time": 0.15,
+      "duration": 1.6,
       "objects": {
        "layer_type": {
-        "value": "fade"
+        "value": "subtitle"
        },
-       "color": {
-        "value": "#7FE8FF"
+       "text": {
+        "value": "§eFASE 2 SUPERADA"
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.4
+       },
+       "font_scale": {
+        "value": 2.6
        },
        "z_index": {
-        "value": 60
+        "value": 100
        },
        "opacity": {
         "keyframes": [
@@ -404,11 +696,15 @@
           "value": 0.0
          },
          {
-          "time": 0.12,
-          "value": 0.85
+          "time": 0.4,
+          "value": 1.0
          },
          {
-          "time": 0.9,
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
           "value": 0.0
          }
         ]
@@ -416,7 +712,51 @@
       }
      },
      {
-      "start_time": 0.6,
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§eHeraldo del Eco: No... todavía no."
+       },
+       "x": {
+        "value": 0.5
+       },
+       "y": {
+        "value": 0.86
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 100
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.86,
       "objects": {
        "layer_type": {
@@ -460,8 +800,8 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -492,55 +832,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§eHeraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5
-       },
-       "y": {
-        "value": 0.86
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 100
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
           "time": 3.0,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -548,14 +844,14 @@
       }
      },
      {
-      "start_time": 12.4,
-      "duration": 2.5,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§eFASE 3\n§eEl Heraldo Despierto"
+        "value": "§eFASE 3 · VIDA DOBLE\n§eEl Heraldo Despierto"
        },
        "x": {
         "value": 0.5
@@ -580,11 +876,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -597,7 +893,40 @@
     "type": "ADJUST",
     "clips": [
      {
-      "start_time": 1.0,
+      "start_time": 0,
+      "duration": 5,
+      "objects": {
+       "saturation": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.6,
+          "value": -0.6
+         }
+        ]
+       },
+       "contrast": {
+        "value": 0.2
+       },
+       "exposure": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.3
+         },
+         {
+          "time": 0.5,
+          "value": -0.1
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 6.0,
       "duration": 0.6,
       "objects": {
        "invert": {
@@ -619,7 +948,7 @@
       }
      },
      {
-      "start_time": 2.5,
+      "start_time": 7.5,
       "duration": 0.6,
       "objects": {
        "invert": {
@@ -641,8 +970,8 @@
       }
      },
      {
-      "start_time": 4.5,
-      "duration": 1.6,
+      "start_time": 9.5,
+      "duration": 1.4,
       "objects": {
        "invert": {
         "keyframes": [
@@ -652,7 +981,7 @@
          },
          {
           "time": 0.25,
-          "value": 0.7
+          "value": 0.6
          },
          {
           "time": 0.6,
@@ -660,10 +989,10 @@
          },
          {
           "time": 0.85,
-          "value": 0.5
+          "value": 0.4
          },
          {
-          "time": 1.6,
+          "time": 1.4,
           "value": 0.0
          }
         ]
@@ -675,11 +1004,11 @@
           "value": 0.0
          },
          {
-          "time": 0.8,
-          "value": 0.35
+          "time": 0.7,
+          "value": 0.5
          },
          {
-          "time": 1.6,
+          "time": 1.4,
           "value": 0.0
          }
         ]
@@ -687,14 +1016,14 @@
       }
      },
      {
-      "start_time": 6.1,
-      "duration": 8.9,
+      "start_time": 10.9,
+      "duration": 9.1,
       "objects": {
        "saturation": {
-        "value": -0.25
+        "value": -0.2
        },
        "contrast": {
-        "value": 0.3
+        "value": 0.25
        }
       }
      }
@@ -705,45 +1034,57 @@
     "clips": [
      {
       "start_time": 0,
-      "duration": 15,
+      "duration": 20,
       "objects": {
        "command": {
         "keyframes": [
          {
+          "time": 0.05,
+          "value": "/playsound minecraft:block.beacon.deactivate master @s ~ ~ ~ 1.0 0.6"
+         },
+         {
           "time": 0.1,
-          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
+          "value": "/playsound minecraft:entity.wither.hurt hostile @s ~ ~ ~ 0.9 0.5"
          },
          {
-          "time": 0.6,
-          "value": "/playsound elegidos:voz.f3a voice @s ~ ~ ~ 1.0 1.0"
+          "time": 1.8,
+          "value": "/playsound minecraft:entity.warden.heartbeat hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 4.5,
-          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
+          "time": 2.0,
+          "value": "/playsound elegidos:voz.c2 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
           "time": 5.0,
+          "value": "/playsound minecraft:entity.wither.spawn hostile @s ~ ~ ~ 0.8 1.2"
+         },
+         {
+          "time": 5.6,
+          "value": "/playsound elegidos:voz.f3a voice @s ~ ~ ~ 1.0 1.0"
+         },
+         {
+          "time": 9.5,
+          "value": "/playsound minecraft:entity.generic.explode hostile @s ~ ~ ~ 1.0 0.6"
+         },
+         {
+          "time": 10.0,
           "value": "/playsound minecraft:entity.warden.emerge hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 5.2,
+          "time": 13.4,
           "value": "/playsound elegidos:voz.h07 voice @s ~ ~ ~ 1.0 1.0"
          },
          {
-          "time": 8.6,
+          "time": 13.5,
           "value": "/playsound minecraft:entity.ender_dragon.growl hostile @s ~ ~ ~ 1.0 0.5"
          },
          {
-          "time": 9.2,
+          "time": 14.0,
           "value": "/playsound minecraft:entity.illusioner.prepare_mirror hostile @s ~ ~ ~ 1.0 0.7"
          },
          {
-          "time": 9.4,
-          "value": "/playsound elegidos:voz.h08 voice @s ~ ~ ~ 1.0 1.0"
-         },
-         {
-          "time": 12.4,
-          "value": "/playsound minecraft:block.amethyst_block.resonate master @s ~ ~ ~ 1.0 0.5"
+          "time": 17.2,
+          "value": "/playsound minecraft:block.anvil.land master @s ~ ~ ~ 0.8 0.5"
          }
         ]
        }
@@ -755,7 +1096,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2 SUPERADA"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.39653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: No... todavía no."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.86,
       "objects": {
        "layer_type": {
@@ -799,8 +1228,8 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -831,55 +1260,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
           "time": 3.0,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -887,14 +1272,14 @@
       }
      },
      {
-      "start_time": 12.4,
-      "duration": 2.5,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0FASE 3 · VIDA DOBLE\n§0El Heraldo Despierto"
        },
        "x": {
         "value": 0.49809
@@ -919,11 +1304,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -936,7 +1321,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2 SUPERADA"
+       },
+       "x": {
+        "value": 0.50191
+       },
+       "y": {
+        "value": 0.39653
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: No... todavía no."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.858
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.86,
       "objects": {
        "layer_type": {
@@ -980,8 +1453,8 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1012,55 +1485,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.858
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
           "time": 3.0,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -1068,14 +1497,14 @@
       }
      },
      {
-      "start_time": 12.4,
-      "duration": 2.5,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0FASE 3 · VIDA DOBLE\n§0El Heraldo Despierto"
        },
        "x": {
         "value": 0.50191
@@ -1100,11 +1529,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -1117,7 +1546,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2 SUPERADA"
+       },
+       "x": {
+        "value": 0.49809
+       },
+       "y": {
+        "value": 0.40347
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: No... todavía no."
+       },
+       "x": {
+        "value": 0.4989
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.86,
       "objects": {
        "layer_type": {
@@ -1161,8 +1678,8 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1193,55 +1710,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.4989
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
           "time": 3.0,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -1249,14 +1722,14 @@
       }
      },
      {
-      "start_time": 12.4,
-      "duration": 2.5,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0FASE 3 · VIDA DOBLE\n§0El Heraldo Despierto"
        },
        "x": {
         "value": 0.49809
@@ -1281,11 +1754,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 2.6,
           "value": 0.0
          }
         ]
@@ -1298,7 +1771,95 @@
     "type": "OVERLAY",
     "clips": [
      {
-      "start_time": 0.6,
+      "start_time": 0.15,
+      "duration": 1.6,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0FASE 2 SUPERADA"
+       },
+       "x": {
+        "value": 0.50191
+       },
+       "y": {
+        "value": 0.40347
+       },
+       "font_scale": {
+        "value": 2.6
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 1.2000000000000002,
+          "value": 1.0
+         },
+         {
+          "time": 1.6,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 2.0,
+      "duration": 2.9,
+      "objects": {
+       "layer_type": {
+        "value": "subtitle"
+       },
+       "text": {
+        "value": "§0Heraldo del Eco: No... todavía no."
+       },
+       "x": {
+        "value": 0.5011
+       },
+       "y": {
+        "value": 0.862
+       },
+       "font_scale": {
+        "value": 1.5
+       },
+       "z_index": {
+        "value": 99
+       },
+       "opacity": {
+        "keyframes": [
+         {
+          "time": 0,
+          "value": 0.0
+         },
+         {
+          "time": 0.4,
+          "value": 1.0
+         },
+         {
+          "time": 2.5,
+          "value": 1.0
+         },
+         {
+          "time": 2.9,
+          "value": 0.0
+         }
+        ]
+       }
+      }
+     },
+     {
+      "start_time": 5.6,
       "duration": 3.86,
       "objects": {
        "layer_type": {
@@ -1342,8 +1903,8 @@
       }
      },
      {
-      "start_time": 5.2,
-      "duration": 3.6,
+      "start_time": 13.4,
+      "duration": 3.4,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1374,55 +1935,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
-          "value": 1.0
-         },
-         {
-          "time": 3.6,
-          "value": 0.0
-         }
-        ]
-       }
-      }
-     },
-     {
-      "start_time": 9.4,
-      "duration": 3.0,
-      "objects": {
-       "layer_type": {
-        "value": "subtitle"
-       },
-       "text": {
-        "value": "§0Heraldo del Eco: Espejos... despierten."
-       },
-       "x": {
-        "value": 0.5011
-       },
-       "y": {
-        "value": 0.862
-       },
-       "font_scale": {
-        "value": 1.5
-       },
-       "z_index": {
-        "value": 99
-       },
-       "opacity": {
-        "keyframes": [
-         {
-          "time": 0,
-          "value": 0.0
-         },
-         {
-          "time": 0.4,
-          "value": 1.0
-         },
-         {
-          "time": 2.6,
-          "value": 1.0
-         },
-         {
           "time": 3.0,
+          "value": 1.0
+         },
+         {
+          "time": 3.4,
           "value": 0.0
          }
         ]
@@ -1430,14 +1947,14 @@
       }
      },
      {
-      "start_time": 12.4,
-      "duration": 2.5,
+      "start_time": 17.2,
+      "duration": 2.6,
       "objects": {
        "layer_type": {
         "value": "subtitle"
        },
        "text": {
-        "value": "§0FASE 3\n§0El Heraldo Despierto"
+        "value": "§0FASE 3 · VIDA DOBLE\n§0El Heraldo Despierto"
        },
        "x": {
         "value": 0.50191
@@ -1462,11 +1979,11 @@
           "value": 1.0
          },
          {
-          "time": 2.1,
+          "time": 2.2,
           "value": 1.0
          },
          {
-          "time": 2.5,
+          "time": 2.6,
           "value": 0.0
          }
         ]

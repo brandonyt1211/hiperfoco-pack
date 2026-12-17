@@ -9,9 +9,6 @@ scoreboard players set #pcarga eco_t 0
 scoreboard players set #lluvia eco_t 0
 scoreboard players set #ecos eco_t 150
 scoreboard players reset #dijo3 eco_var
-function elegidos:fase2/preparar
-effect give @a[distance=..64] minecraft:resistance 17 4 true
-icinematics play elegidos/jefe_fase3 @a[distance=..64]
 bossbar set elegidos:jefe color red
 schedule function elegidos:fase2/glitch 1s
 schedule function elegidos:fase2/glitch2 50t

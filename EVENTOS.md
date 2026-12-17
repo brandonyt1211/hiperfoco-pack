@@ -4,49 +4,28 @@ Todo viene en el mod `extra/mods/elegidos-del-caos.jar`, que el launcher instala
 
 Los comandos son para administradores (op). Ayuda en el juego: `/function elegidos:ayuda`.
 
-## 0. Probar antes de elegir el lugar
-
-Reproduce la cinemática **solo para ti, donde estás parado y hacia donde miras**: no marca puntos, no mueve a nadie ni cambia el clima. Prueba en varios sitios y quédate con el que mejor se vea.
-
-| Comando | Duración |
-| --- | --- |
-| `/function elegidos:prueba/despertar` | 40 s (la cámara te enfoca a ti al final) |
-| `/function elegidos:prueba/jefe` | 47 s (historia del jefe, el zombi bebé perdido, el jefe sale rompiendo el suelo, lo agarra y lo convierte en cubo error; nada ataca y todo se borra solo) |
-| `/function elegidos:prueba/fase2` | 28 s (el jefe de la fase 1 cae: «FASE 1 SUPERADA», se dobla entre glitches y se rompe; sale el **Heraldo Quebrado**, del alto de un gólem; nada ataca) |
-| `/function elegidos:prueba/fase3` | 36 s (el Quebrado cae: «FASE 2 SUPERADA»; sube el titán con «¡VIDA DOBLE!», libera a los Espejos y uno lanza la Dimensión espejo; nada ataca) |
-| `/function elegidos:prueba/voz` | 12 s: prueba rápida de las voces (narrador, Kenji_Nak, Heraldo fase 1 y fase 2) |
-| `/function elegidos:prueba/victoria` | 32 s (el titán cae de rodillas, dice «Volveré», abre un portal y se retira por él; luego la cinemática de victoria) |
-
-Las pruebas se pueden saltar manteniendo la tecla de saltar cinemática.
-
-## 1. Marcar los lugares (una sola vez)
+## Episodio 1 (Santuario)
 
 | Comando | Qué hace |
 | --- | --- |
-| `/function elegidos:puntos/santuario` | Marca el Santuario donde estás parado. Mira hacia la escena: las cámaras se orientan con tu mirada. |
-| `/function elegidos:puntos/arena` | Marca la arena del jefe (ponla en la montaña; se puede volver a marcar cuando quieras). El centro es el punto donde estás; el jefe sale 4 bloques delante. |
+| `/function elegidos:puntos/santuario` | Marca el Santuario donde estás parado, mirando hacia la escena. |
+| `/function elegidos:evento/despertar` | Lleva a todos al Santuario y pone la cinemática del episodio 1 (la cámara se queda en Kenji_Nak cuando habla). |
 
-Cada punto es un soporte de armadura invisible (las cámaras lo siguen) y deja su chunk siempre cargado. Los puntos marcados con la versión anterior se convierten solos.
+## Evento del jefe, en orden
 
-## 2. Activar los eventos
+| Paso | Comando | Qué pasa |
+| --- | --- | --- |
+| 1 | `/function elegidos:puntos/arena` | En el centro de la montaña, mirando hacia donde quieres que salga el jefe. Una vez; se puede volver a marcar. |
+| 2 | `/function elegidos:evento/aviso` | En el pueblo, con todos mirándote. Cinemática de 12 s centrada en ti mientras hablas (y un plano de los jugadores). Al terminar: coordenadas, **waypoint de JourneyMap** en el chat, rayo magenta en la montaña y distancia en pantalla. |
+| 3 | *(solo)* | Cuando alguien pisa el centro, todos quedan reunidos frente al lugar y empieza la presentación: el Heraldo sale del suelo, agarra al zombi bebé y lo borra. Diálogo y **fase 1**. |
+| 4 | *(solo)* | Al vaciar la barra: cinemática de 20 s. Todos quedan **reunidos delante del jefe, mirándolo**; la cámara está en él mientras habla; se rompe y sale el **Heraldo Quebrado** (fase 2). |
+| 5 | *(solo)* | Igual al vaciar la fase 2: sube el titán con **vida doble** y los Espejos (fase 3). |
+| 6 | *(solo)* | Al bajar de 60 en la fase 3: cae de rodillas, todos reunidos delante, cámara en él mientras dice «¡VOLVERÉ!», se va por un portal; luego la victoria (la cámara en los jugadores) y la recompensa. |
+| — | `/function elegidos:evento/cancelar` | Detiene todo y deja listo para volver a empezar desde el paso 2. |
 
-**Orden del evento del jefe (nuevo):**
+**Probar todo seguido (tú solo):** paso 1 y 2, luego `/function elegidos:prueba/llegar` (te lleva al centro y despierta al jefe) y, en cada fase, `/function elegidos:prueba/saltar_fase` (le deja casi sin vida para ver el cambio enseguida). Para pelear de verdad hay que estar en supervivencia.
 
-1. `/function elegidos:puntos/arena` en el centro de la montaña (una vez).
-2. Reúne a todos en el pueblo central (spawn) y escribe `/function elegidos:evento/aviso`: título «⚠ AMENAZA LOCALIZADA», Kenji_Nak dice «Escuchen todos. Encontramos una amenaza en las montañas.» y «Les marqué el lugar en el mapa…». En el chat salen las coordenadas y un **waypoint de JourneyMap para clicar**. En la arena se levanta un rayo magenta visible desde lejos y cada jugador ve en la barra cuántos bloques le faltan.
-3. Al llegar no hay nada, solo un zombi bebé perdido. Cuando alguien pisa el centro (5 bloques), arranca solo: cinemática, el Heraldo sale del suelo, agarra al zombi, lo borra y empieza la fase 1.
-4. Fase 1 → al vaciar su barra: animación de fase vencida → fase 2 (Quebrado) → animación de fase vencida → fase 3 (titán, vida doble, Espejos y esbirros) → «¡VOLVERÉ!» y victoria.
-
-`/function elegidos:amenaza/cancelar` quita el aviso, el rayo y el arranque automático.
-
-
-| Comando | Qué pasa |
-| --- | --- |
-| `/function elegidos:evento/despertar` | Aviso en pantalla, a los 3 s **todos los jugadores se teletransportan al Santuario** y empieza la cinemática del episodio 1 (40 s). Al revelar a quien activó el evento, cae la noche con tormenta. Al final vuelve el día. |
-| `/function elegidos:evento/jefe` | (Forma antigua, sin viaje) aviso, a los 3 s **todos van a la arena**, cinemática y combate. |
-| `/function elegidos:jefe/cancelar` | Detiene el combate y quita al jefe. |
-
-Quien escribe el comando es el «director»: la cámara del despertar lo enfoca a él y los efectos únicos salen de él. Los espectadores no se mueven. Solo ven la cinemática quienes estén cerca del punto (48 bloques en el Santuario, 64 en la arena); como el evento los teletransporta, son todos.
+Las cinemáticas antiguas de prueba y el `evento/jefe` antiguo se borraron.
 
 ## 3. El jefe: Heraldo del Eco
 

@@ -1,0 +1,22 @@
+# (sigue fase/caer, ya mirando a los jugadores)
+tp @s ~ ~ ~ ~ 0
+function elegidos:fase2/preparar
+tag @s add eco_cayendo
+function elegidos:ataque/c8
+kill @e[type=minecraft:vex,tag=eco_minion]
+kill @e[type=minecraft:marker,tag=eco_marca]
+# los jugadores quedan reunidos delante, mirándolo (más lejos antes del titán)
+execute if score #fase eco_var matches 1 positioned ^ ^ ^9 run spreadplayers ~ ~ 1 4 false @a[distance=..90]
+execute if score #fase eco_var matches 2 positioned ^ ^ ^14 run spreadplayers ~ ~ 1 5 false @a[distance=..90]
+execute as @a[distance=..90] at @s run tp @s ~ ~ ~ facing entity @e[tag=eco_cayendo,limit=1] feet
+effect give @a[distance=..90] minecraft:resistance 30 4 true
+execute if score #fase eco_var matches 1 run icinematics play elegidos/jefe_fase2 @a[distance=..90]
+execute if score #fase eco_var matches 2 run icinematics play elegidos/jefe_fase3 @a[distance=..90]
+playsound minecraft:block.glass.break hostile @a ~ ~ ~ 2 0.5
+particle minecraft:flash ~ ~1.2 ~ 0 0 0 0 1 force
+particle minecraft:dust 1 0 0.86 2 ~ ~1.2 ~ 0.6 0.9 0.6 0 120 force
+particle minecraft:dust 0 0 0 2 ~ ~1.2 ~ 0.6 0.9 0.6 0 80 force
+scoreboard players set #caer_t eco_t 0
+function elegidos:fase/drenar
+schedule function elegidos:fase/espasmo 6t
+schedule function elegidos:fase/transformar 100t

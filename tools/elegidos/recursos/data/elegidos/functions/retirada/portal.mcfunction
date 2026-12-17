@@ -4,7 +4,6 @@ execute as @e[type=minecraft:giant,tag=eco_vencido] at @s rotated ~ 0 positioned
 execute as @e[type=minecraft:giant,tag=eco_vencido] at @s run tp @e[type=minecraft:block_display,tag=eco_portal_nuevo] ~ ~ ~ ~ 0
 execute as @e[type=minecraft:giant,tag=eco_vencido] at @s rotated ~ 0 run tp @e[type=minecraft:block_display,tag=eco_portal_marco,tag=eco_portal_nuevo] ^ ^2.05 ^-7 ~ 0
 execute as @e[type=minecraft:giant,tag=eco_vencido] at @s rotated ~ 0 run tp @e[type=minecraft:block_display,tag=eco_portal_cara,tag=eco_portal_nuevo] ^ ^2.05 ^-6.8 ~ 0
-execute as @e[type=minecraft:giant,tag=eco_vencido,tag=eco_prueba_obj] run tag @e[type=minecraft:block_display,tag=eco_portal_nuevo] add eco_prueba_obj
 tag @e[tag=eco_portal_nuevo] remove eco_portal_nuevo
 execute as @e[type=minecraft:giant,tag=eco_vencido] at @s run playsound minecraft:block.end_portal.spawn hostile @a[distance=..80] ~ ~ ~ 2 0.6
 execute as @e[type=minecraft:giant,tag=eco_vencido] at @s run playsound minecraft:block.portal.trigger hostile @a[distance=..80] ~ ~ ~ 2 0.7
