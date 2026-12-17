@@ -417,7 +417,7 @@
      },
      {
       "start_time": 0.6,
-      "duration": 3.6,
+      "duration": 3.86,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -448,11 +448,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.46,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.86,
           "value": 0.0
          }
         ]
@@ -756,7 +756,7 @@
     "clips": [
      {
       "start_time": 0.6,
-      "duration": 3.6,
+      "duration": 3.86,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -787,11 +787,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.46,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.86,
           "value": 0.0
          }
         ]
@@ -937,7 +937,7 @@
     "clips": [
      {
       "start_time": 0.6,
-      "duration": 3.6,
+      "duration": 3.86,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -968,11 +968,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.46,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.86,
           "value": 0.0
          }
         ]
@@ -1118,7 +1118,7 @@
     "clips": [
      {
       "start_time": 0.6,
-      "duration": 3.6,
+      "duration": 3.86,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1149,11 +1149,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.46,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.86,
           "value": 0.0
          }
         ]
@@ -1299,7 +1299,7 @@
     "clips": [
      {
       "start_time": 0.6,
-      "duration": 3.6,
+      "duration": 3.86,
       "objects": {
        "layer_type": {
         "value": "subtitle"
@@ -1330,11 +1330,11 @@
           "value": 1.0
          },
          {
-          "time": 3.2,
+          "time": 3.46,
           "value": 1.0
          },
          {
-          "time": 3.6,
+          "time": 3.86,
           "value": 0.0
          }
         ]
