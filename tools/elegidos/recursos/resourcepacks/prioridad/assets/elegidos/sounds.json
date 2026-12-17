@@ -99,56 +99,6 @@
    }
   ]
  },
- "voz.h01": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h01",
-    "stream": true
-   }
-  ]
- },
- "voz.h02": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h02",
-    "stream": true
-   }
-  ]
- },
- "voz.h03": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h03",
-    "stream": true
-   }
-  ]
- },
- "voz.h04": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h04",
-    "stream": true
-   }
-  ]
- },
- "voz.h05": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h05",
-    "stream": true
-   }
-  ]
- },
  "voz.h06": {
   "category": "voice",
   "subtitle": "elegidos.voz.heraldo",
@@ -179,46 +129,6 @@
    }
   ]
  },
- "voz.h09": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h09",
-    "stream": true
-   }
-  ]
- },
- "voz.h10": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h10",
-    "stream": true
-   }
-  ]
- },
- "voz.h11": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h11",
-    "stream": true
-   }
-  ]
- },
- "voz.h12": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h12",
-    "stream": true
-   }
-  ]
- },
  "voz.h13": {
   "category": "voice",
   "subtitle": "elegidos.voz.heraldo",
@@ -245,26 +155,6 @@
   "sounds": [
    {
     "name": "elegidos:voz/h15",
-    "stream": true
-   }
-  ]
- },
- "voz.h16": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h16",
-    "stream": true
-   }
-  ]
- },
- "voz.h17": {
-  "category": "voice",
-  "subtitle": "elegidos.voz.heraldo",
-  "sounds": [
-   {
-    "name": "elegidos:voz/h17",
     "stream": true
    }
   ]
@@ -335,6 +225,186 @@
   "sounds": [
    {
     "name": "elegidos:voz/h18",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h01": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h01",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h02": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h02",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h03": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h03",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h04": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h04",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h05": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h05",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h09": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h09",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h10": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h10",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h11": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h11",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h12": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h12",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h16": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h16",
+    "stream": true
+   }
+  ]
+ },
+ "voz.h17": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/h17",
+    "stream": true
+   }
+  ]
+ },
+ "voz.c1": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/c1",
+    "stream": true
+   }
+  ]
+ },
+ "voz.f2a": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/f2a",
+    "stream": true
+   }
+  ]
+ },
+ "voz.c2": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/c2",
+    "stream": true
+   }
+  ]
+ },
+ "voz.f3a": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/f3a",
+    "stream": true
+   }
+  ]
+ },
+ "voz.f3b": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.heraldo",
+  "sounds": [
+   {
+    "name": "elegidos:voz/f3b",
+    "stream": true
+   }
+  ]
+ },
+ "voz.k04": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.kenji",
+  "sounds": [
+   {
+    "name": "elegidos:voz/k04",
+    "stream": true
+   }
+  ]
+ },
+ "voz.k05": {
+  "category": "voice",
+  "subtitle": "elegidos.voz.kenji",
+  "sounds": [
+   {
+    "name": "elegidos:voz/k05",
     "stream": true
    }
   ]
