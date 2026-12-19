@@ -1,0 +1,37 @@
+{
+  "id": "montana",
+  "require": {
+    "type": "permission",
+    "permission": "hiperfoco.montana",
+    "operator": 2
+  },
+  "literals": [
+    {
+      "id": "crear",
+      "executes": [
+        {
+          "command": "function montana_caos:crear",
+          "op_level": 4
+        }
+      ]
+    },
+    {
+      "id": "deshacer",
+      "executes": [
+        {
+          "command": "function montana_caos:deshacer",
+          "op_level": 4
+        }
+      ]
+    },
+    {
+      "id": "estado",
+      "executes": [
+        {
+          "command": "execute if entity @e[type=marker,tag=montana_centro] run tellraw @s {\"text\":\"Hay una monta\u00f1a creada (centro registrado).\",\"color\":\"light_purple\"}",
+          "op_level": 4
+        }
+      ]
+    }
+  ]
+}
